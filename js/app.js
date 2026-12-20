@@ -5,6 +5,15 @@ const APP = { data: null, state: null, activeDay: 0, refreshTimer: null };
 const MODE_ICON = { walk: '🚶', taxi: '🚕', metro: '🚇', maglev: '🚄' };
 const MODE_LABEL = { walk: '步行', taxi: '打車', metro: '地鐵', maglev: '磁浮' };
 
+// 霜晶主題：六角雪花（stroke 用 currentColor，配色交給 CSS）
+const FLAKE_ARM = '<path d="M12 2v20M9.2 4.6 12 7.4l2.8-2.8M9.2 19.4 12 16.6l2.8 2.8"/>';
+function flakeSVG(cls) {
+  return `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g>${FLAKE_ARM}</g><g transform="rotate(60 12 12)">${FLAKE_ARM}</g><g transform="rotate(120 12 12)">${FLAKE_ARM}</g></svg>`;
+}
+function hexFlakeSVG(cls) {
+  return `<svg class="${cls}" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><path class="hex" d="M14 1.5 25 7.8v12.4L14 26.5 3 20.2V7.8Z"/><g transform="translate(5.5 5.5) scale(.71)"><g>${FLAKE_ARM}</g><g transform="rotate(60 12 12)">${FLAKE_ARM}</g><g transform="rotate(120 12 12)">${FLAKE_ARM}</g></g></svg>`;
+}
+
 document.addEventListener('DOMContentLoaded', init);
 // Capture lazy-image failures too; no inline handlers or broken-image icons.
 document.addEventListener('error', (event) => {
@@ -95,8 +104,13 @@ function renderHeader() {
   const m = APP.data.meta;
   document.getElementById('app-title').textContent = m.title;
   document.title = m.title;
-  document.getElementById('app-sub').textContent =
-    [m.dateRange, m.people ? `${m.people}人` : '', m.hotel].filter(Boolean).join(' · ');
+  const n = APP.data.days.length;
+  const span = n > 1 ? `${n} 天 ${n - 1} 夜` : '';
+  const range = String(m.dateRange || '').replace(/\s*–\s*/, ' – ');
+  const rest = [span, m.people ? `${m.people}人` : '', m.hotel].filter(Boolean).join(' · ');
+  // 手機把日期與其餘資訊拆兩行（CSS 控制）
+  document.getElementById('app-sub').innerHTML =
+    esc(range) + (rest ? `<span class="sub-sep"> · </span><span class="sub-rest">${esc(rest)}</span>` : '');
 }
 
 // sessionStorage 安全存取（隱私模式下存取可能 throw）
@@ -167,7 +181,7 @@ function renderTabs() {
     btn.setAttribute('role', 'tab');
     btn.dataset.idx = i;
     const isToday = APP.state.mode === 'during' && APP.state.dayIndex === i;
-    btn.innerHTML = `<span class="tab-day">D${d.day}</span><span class="tab-date">${d.date.slice(5).replace('-', '/')}</span>${isToday ? '<span class="tab-dot" title="今天" aria-hidden="true"></span>' : ''}`;
+    btn.innerHTML = `<span class="tab-day">D${d.day}${isToday ? flakeSVG('tab-flake') + '<span class="sr-only">（今天）</span>' : ''}</span><span class="tab-date">${d.date.slice(5).replace('-', '/')}</span>`;
     btn.addEventListener('click', () => selectTab(i, { scroll: true }));
     nav.appendChild(btn);
   });
@@ -208,6 +222,17 @@ function bannerHTML() {
   }
   if (s.mode === 'after') {
     return `<div class="banner banner--after">✈️ 旅程已結束，感謝這趟美好的回憶 ♥</div>`;
+  }
+  if (s.mode === 'during') {
+    const d = APP.data.days[s.dayIndex];
+    if (!d) return '';
+    const cur = d.items[s.currentItemIndex];
+    const nxt = d.items[s.nextItemIndex];
+    const what = cur ? `正在：${cur.name}` : nxt ? `下一站：${nxt.name}` : '';
+    const short = cur ? cur.name : nxt ? `下一站 ${nxt.name}` : '';
+    const clock = s.today && s.today.label ? s.today.label : '';
+    return `<div class="live" role="status">${flakeSVG('live-flake')}<span class="live-pill">旅程中</span>
+      <span class="live-text"><span class="live-full">${esc([`Day ${d.day}`, `${clockName()}時間 ${clock}`, what].filter(Boolean).join(' ・ '))}</span><span class="live-short">${esc([clock, short].filter(Boolean).join(' ・ '))}</span></span></div>`;
   }
   return '';
 }
@@ -252,26 +277,36 @@ function renderDay(dayIndex) {
 
 function spotRow(it, state) {
   const label = it.timeLabel || (it.time ? `${clockName()} ${fmt12(it.time)}` : '時間依現場通知');
-  const time = `<span class="spot-time">${esc(label)}</span>`;
+  const hasClock = /^\d{1,2}:\d{2}$/.test(String(it.time || ''));
+  const clock = hasClock ? it.time : '';
+  const sub = it.timeEstimated ? '預估' : (it.timeLabel && hasClock ? it.timeLabel : (hasClock ? clockName() : label));
   const mapUrl = googleDirectionsUrl(it.map, 'taxi');
   const nav = mapUrl
     ? `<a class="btn-nav" href="${esc(mapUrl)}" target="_blank" rel="noopener">導航 ↗</a>`
     : '';
-  const badge = state === 'state-current'
-    ? '<span class="now-badge">時刻參考</span>'
-    : state === 'state-next' ? '<span class="next-badge">下個定時</span>' : '';
+  const chip = state === 'state-current'
+    ? '<span class="chip chip--now">● 現在</span>'
+    : state === 'state-next' ? '<span class="chip chip--next">下一站</span>' : '';
   const imageKind = it.image && it.imageRepresentative
     ? '<span class="image-kind">示意／周邊</span>' : '';
+  const node = state === 'state-current' ? hexFlakeSVG('tl-node tl-node--now') : flakeSVG('tl-node');
   return `
     <li class="tl-item tl-spot ${state}">
-      <div class="tl-rail" aria-hidden="true"><span class="tl-node"></span></div>
+      <div class="tl-time" title="${esc(label)}">
+        <span class="sr-only">${esc(label)}</span>
+        ${clock ? `<span class="tl-clock" aria-hidden="true">${esc(clock)}</span>` : ''}
+        <span class="tl-time-sub" aria-hidden="true">${esc(sub)}</span>
+        ${chip ? `<span class="tl-time-chip" aria-hidden="true">${chip}</span>` : ''}
+      </div>
+      <div class="tl-rail" aria-hidden="true">${node}</div>
       <article class="card">
-        <div class="card-media">${mediaHTML(it)}${time}${imageKind}</div>
+        <div class="card-media">${mediaHTML(it)}${imageKind}</div>
         <div class="card-body">
           <div class="card-head">
-            <h3 class="card-title">${esc(it.name)} ${badge}</h3>
+            <h3 class="card-title">${esc(it.name)}</h3>
             ${nav}
           </div>
+          ${chip ? `<p class="card-chip">${chip}</p>` : ''}
           ${it.stay ? `<p class="spot-stay">⏱ 預計停留 <b>${esc(it.stay)}</b></p>` : ''}
           ${it.intro ? `<p class="card-intro">${esc(it.intro)}</p>` : ''}
         </div>

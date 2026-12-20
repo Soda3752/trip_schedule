@@ -1,0 +1,270 @@
+/* 霜晶 v2b（冰晶＋廣安大橋）主題：覆寫 style.css 的外觀，不改資料與時間判斷。
+   配色字級取自 Figma「釜山冬戀 主題重設計／方向1 霜晶 v2b」。 */
+:root {
+  --f-bg: #edf2f8;
+  --f-navy: #0f2a4a;
+  --f-ink: #0f2744;
+  --f-text: #4a607c;
+  --f-muted: #5a6f8a;
+  --f-faint: #7a8da6;
+  --f-line: #d5e1ed;
+  --f-rail: #c9d9ea;
+  --f-ice: #9cc7ea;
+  --f-accent: #3f7cb8;
+  --f-now: #5fa8e0;
+  --f-live: #dcebf8;
+  --f-chip: #e4eef8;
+  --f-chip-ink: #2f5f92;
+  --f-nav: #edf3fa;
+  --f-shadow: 0 8px 24px rgba(15, 42, 74, .06);
+  --f-time-w: 64px;
+  --f-node-w: 28px;
+  --f-gap: 18px;
+  font-family: "Noto Sans TC", "DM Sans", sans-serif;
+}
+html { scroll-padding-top: 104px; }
+body { background: var(--f-bg); color: var(--f-ink); }
+:focus-visible, button:focus, a:focus { outline-color: var(--f-accent); }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---- 頁首：Banner＋雪花徽章標題 ---- */
+.topbar {
+  position: relative;
+  top: auto;
+  z-index: 20;
+  padding: max(44px, env(safe-area-inset-top)) max(20px, calc((100vw - 1152px) / 2)) 78px;
+  background: var(--f-navy) url("../images/busan/banner-desktop.jpg") right center / cover no-repeat;
+  transform: none;
+}
+.topbar::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: linear-gradient(90deg, var(--f-ice), #ffffff); }
+body.head-collapsed .topbar, body.head-collapsed .tabbar { transform: none; }
+.topbar-inner { position: relative; max-width: 1152px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand-badge { flex: 0 0 auto; width: 56px; height: 56px; }
+.brand-hex { fill: #1e4a7a; }
+.brand-badge .flake { fill: none; stroke: #cfe6f8; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.brand-text { min-width: 0; }
+.topbar-eyebrow { margin: 0 0 2px; color: var(--f-ice); font-size: 12px; font-weight: 700; letter-spacing: .04em; }
+.topbar-title { color: #ffffff; font-size: 34px; font-weight: 900; line-height: 1.25; }
+.topbar-sub { margin: 14px 0 0; color: #b9cce2; font-size: 14px; line-height: 1.6; max-width: none; }
+.topbar-updated { color: #b9cce2; }
+
+/* 飯店・電話・地址：細框膠囊 */
+.topbar .trip-hotel { margin: 16px 0 0; padding: 0; border-top: 0; color: #e6f0fa; }
+.topbar .trip-hotel > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 6px 18px 6px 16px;
+  border: 1px solid rgba(156, 199, 234, .45);
+  border-radius: 20px;
+  color: #e6f0fa;
+  font-size: 13px;
+  font-weight: 500;
+  list-style: none;
+}
+.topbar .trip-hotel > summary::-webkit-details-marker { display: none; }
+.topbar .trip-hotel > summary::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 14px;
+  height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239cc7ea' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg%3E%3Cpath d='M12 2v20M9.2 4.6 12 7.4l2.8-2.8M9.2 19.4 12 16.6l2.8 2.8'/%3E%3C/g%3E%3Cg transform='rotate(60 12 12)'%3E%3Cpath d='M12 2v20M9.2 4.6 12 7.4l2.8-2.8M9.2 19.4 12 16.6l2.8 2.8'/%3E%3C/g%3E%3Cg transform='rotate(120 12 12)'%3E%3Cpath d='M12 2v20M9.2 4.6 12 7.4l2.8-2.8M9.2 19.4 12 16.6l2.8 2.8'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+}
+.topbar .trip-hotel[open] { max-width: 760px; padding: 0 0 8px; }
+.topbar .trip-hotel[open] > summary { margin-bottom: 8px; background: rgba(15, 42, 74, .55); }
+.topbar .trip-hotel-item, .topbar .trip-hotel > p { padding-left: 4px; padding-right: 4px; }
+.topbar .trip-hotel[open] { background: linear-gradient(rgba(15, 42, 74, .82), rgba(15, 42, 74, .82)); border-radius: 16px; }
+
+/* ---- 分頁列：白底圓角，選中深藍＋雪花 ---- */
+.tabbar {
+  position: sticky;
+  top: 8px;
+  z-index: 25;
+  gap: 6px;
+  width: calc(100% - 32px);
+  max-width: 880px;
+  min-height: 0;
+  margin: -32px auto 0;
+  padding: 7px;
+  border: 1px solid var(--f-line);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(15, 42, 74, .06);
+  transform: none;
+}
+.tab {
+  flex: 1 0 auto;
+  min-width: 64px;
+  min-height: 56px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--f-text);
+}
+.tab-day { display: inline-flex; align-items: center; gap: 4px; font-size: 15px; line-height: 18px; }
+.tab-date { font-size: 11px; font-weight: 400; line-height: 15px; margin-top: 2px; }
+.tab.is-active { background: var(--f-navy); border-color: var(--f-navy); color: #ffffff; }
+.tab-flake { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; color: var(--f-accent); }
+.tab.is-active .tab-flake { color: var(--f-ice); }
+.tab:focus, .tab:focus-visible { outline-color: var(--f-accent); }
+
+/* ---- 內容 ---- */
+.content { max-width: 916px; padding: 20px 18px 12px; }
+.live, .banner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 32px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--f-live);
+  color: var(--f-navy);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.banner--after { background: var(--f-live); color: var(--f-navy); }
+.live-flake { flex: 0 0 auto; width: 18px; height: 18px; fill: none; stroke: var(--f-navy); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.live-pill { flex: 0 0 auto; padding: 2px 10px; border-radius: 10px; background: var(--f-navy); color: #ffffff; font-size: 12px; font-weight: 700; }
+.live-text { min-width: 0; flex: 1 1 200px; }
+.live-short { display: none; }
+
+.day-head { margin: 0 0 8px; }
+.day-kicker { color: var(--f-accent); font-size: 13px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.day-title { margin: 4px 0 0; color: var(--f-ink); font-size: 28px; font-weight: 900; line-height: 1.4; }
+.content > .note { margin: 0 0 4px; padding: 0; border: 0; background: none; color: var(--f-muted); font-size: 13px; line-height: 1.7; }
+
+/* 今日餐食：三格卡（D1 有宵夜則四格） */
+.trip-day { margin: 20px 0 8px; padding: 0; border-top: 0; }
+.meals { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.meal { display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 12px 15px 13px; border: 1px solid var(--f-line); border-radius: 14px; background: rgba(255, 255, 255, .7); }
+.meal-k { color: var(--f-accent); font-size: 12px; font-weight: 700; line-height: 1.4; }
+.meal-v { color: var(--f-ink); font-size: 14px; line-height: 1.55; }
+.trip-day details { margin-top: 6px; }
+.trip-day summary { color: var(--f-text); font-size: 13px; font-weight: 700; }
+.trip-day .trip-source { color: var(--f-faint); }
+
+/* ---- 時間軸：左側時刻＋雪花節點，卡片左圖右文 ---- */
+.timeline { margin: 32px 0 0; }
+.tl-item {
+  display: grid;
+  grid-template-columns: var(--f-time-w) var(--f-node-w) minmax(0, 1fr);
+  grid-template-areas: "time rail card";
+  column-gap: var(--f-gap);
+}
+.tl-spot { padding-bottom: 22px; }
+.tl-time { grid-area: time; display: flex; flex-direction: column; align-items: flex-end; padding-top: 4px; text-align: right; min-width: 0; }
+.tl-clock { color: var(--f-ink); font-size: 22px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; font-family: "DM Sans", "Noto Sans TC", sans-serif; }
+.tl-time-sub { margin-top: 6px; color: var(--f-faint); font-size: 11px; line-height: 1.4; overflow-wrap: anywhere; }
+.tl-time-chip { display: none; }
+.tl-rail { grid-area: rail; }
+.tl-rail::before { left: calc(var(--f-node-w) / 2 - 1px); top: 0; bottom: 0; background: var(--f-rail); }
+.timeline > :first-child .tl-rail::before { top: 14px; }
+.timeline > :last-child .tl-rail::before { bottom: auto; height: 14px; }
+.timeline > :only-child .tl-rail::before { display: none; }
+.tl-node { position: absolute; left: 5px; top: 7px; width: 18px; height: 18px; padding: 0; border: 0; border-radius: 0; background: var(--f-bg); fill: none; stroke: var(--f-ice); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; box-shadow: none; }
+.tl-node--now { left: 0; top: 2px; width: 28px; height: 28px; background: none; stroke: #ffffff; stroke-width: 2.6; }
+.tl-node--now .hex { fill: var(--f-accent); stroke: none; }
+.card { grid-area: card; display: grid; grid-template-columns: 280px minmax(0, 1fr); border: 1px solid var(--f-line); border-radius: 18px; background: #ffffff; box-shadow: var(--f-shadow); }
+.card-media { min-height: 200px; background: var(--f-chip); }
+.media-img { width: 100%; height: 100%; min-height: 200px; }
+.card-body { padding: 20px 22px; }
+.card-head { flex-wrap: nowrap; gap: 12px; }
+.card-title { flex: 1 1 auto; color: var(--f-ink); font-size: 18px; font-weight: 700; line-height: 1.45; }
+.card-intro { margin: 12px 0 0; color: var(--f-text); font-size: 14px; line-height: 1.7; }
+.card-chip { margin: 10px 0 0; }
+.btn-nav { min-width: 72px; min-height: 40px; padding: 6px 14px; border: 1px solid var(--f-line); border-radius: 12px; background: var(--f-nav); color: var(--f-navy); font-size: 13px; }
+.chip { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+.chip--now { background: var(--f-now); color: #ffffff; }
+.chip--next { background: var(--f-chip); color: var(--f-chip-ink); }
+.image-kind { color: var(--f-ink); }
+.spot-stay b { color: var(--f-navy); }
+
+.state-past .card { opacity: .62; }
+.state-current .card { border: 2px solid var(--f-now); box-shadow: 0 10px 28px rgba(63, 124, 184, .18); }
+.state-current .card-title { color: var(--f-ink); }
+.state-next .tl-node, .state-past .tl-node, .state-upcoming .tl-node { border: 0; background: var(--f-bg); box-shadow: none; }
+.state-current .tl-node { border: 0; background: none; box-shadow: none; }
+/* 滑鼠點選不留焦點框；鍵盤操作仍顯示 */
+.tab:focus:not(:focus-visible), .btn-nav:focus:not(:focus-visible) { outline: none; }
+
+/* 交通列（目前釜山資料沒有，保留排版） */
+.tl-transit .tl-rail { grid-area: rail; }
+.tl-transit .transit-chip { grid-area: card; }
+
+/* 小提醒／交通 */
+.notes { margin: 8px 0 0 calc(var(--f-time-w) + var(--f-node-w) + 2 * var(--f-gap)); }
+.note { border-color: var(--f-line); border-radius: 14px; color: var(--f-text); }
+.note strong { color: var(--f-ink); }
+
+/* 資訊分頁：同一套霜晶表面 */
+.info-block { border-color: var(--f-line); border-radius: 18px; box-shadow: var(--f-shadow); }
+.info-h { color: var(--f-ink); }
+.info-table thead th { background: var(--f-navy); }
+.hotel-item { border-color: var(--f-line); }
+.hotel-status { color: var(--f-chip-ink); background: var(--f-chip); border-color: var(--f-line); }
+
+.now-fab { border-color: var(--f-navy); background: var(--f-navy); box-shadow: 0 6px 18px rgba(15, 42, 74, .25); }
+.footer { color: var(--f-muted); }
+.footer a { color: var(--f-navy); }
+@media (hover: hover) {
+  .tab:not(.is-active):hover { background: var(--f-nav); }
+  .btn-nav:hover { background: #dfe9f5; border-color: var(--f-accent); }
+  .now-fab:hover { background: #1e4a7a; }
+}
+
+/* 中等寬度：照片縮窄 */
+@media (max-width: 900px) {
+  .card { grid-template-columns: 220px minmax(0, 1fr); }
+}
+
+/* 手機：時刻移到卡片上方一列，卡片改上圖下文 */
+@media (max-width: 640px) {
+  html { scroll-padding-top: 96px; }
+  .topbar { padding: max(28px, env(safe-area-inset-top)) 20px 64px; background-image: url("../images/busan/banner-mobile.jpg"); background-position: right top; }
+  .brand { gap: 12px; }
+  .brand-badge { width: 46px; height: 46px; }
+  .topbar-eyebrow { font-size: 11px; }
+  .topbar-title { font-size: 26px; }
+  .topbar-sub { margin-top: 12px; font-size: 13px; text-shadow: 0 1px 6px rgba(15, 42, 74, .8); }
+  .sub-sep { display: none; }
+  .sub-rest { display: block; }
+  .tabbar { width: calc(100% - 32px); margin-top: -28px; padding: 6px; gap: 4px; }
+  .tab { flex: 0 0 auto; min-width: 58px; padding: 6px 10px; }
+  .content { padding: 18px 16px 12px; }
+  .live { margin-bottom: 26px; gap: 8px; }
+  .live-flake { display: none; }
+  .live-full { display: none; }
+  .live-short { display: inline; }
+  .day-title { font-size: 22px; }
+  .meals { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .meal { flex-direction: row; align-items: baseline; gap: 14px; padding: 12px 15px; }
+  .meal-k { flex: 0 0 auto; }
+  .timeline { margin-top: 26px; }
+  .tl-item { grid-template-columns: 24px minmax(0, 1fr); grid-template-areas: "rail time" "rail card"; column-gap: 12px; }
+  .tl-time { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; padding: 0 0 8px; text-align: left; }
+  .tl-clock { font-size: 18px; }
+  .tl-time-sub { margin-top: 0; }
+  .tl-time-chip { display: inline-block; }
+  .card-chip { display: none; }
+  .tl-rail::before { left: 11px; }
+  .tl-node { left: 3px; top: 3px; }
+  .tl-node--now { left: -2px; top: -2px; }
+  .timeline > :first-child .tl-rail::before { top: 12px; }
+  .card { display: block; }
+  .card-media { min-height: 0; }
+  .media-img { height: clamp(160px, 44vw, 220px); min-height: 0; }
+  .card-body { padding: 16px 18px 18px; }
+  .card-head { flex-wrap: wrap; }
+  .card-title { flex-basis: 140px; font-size: 17px; }
+  .notes { margin-left: 36px; }
+}
+@media (max-width: 360px) {
+  .topbar-title { font-size: 23px; }
+  .tab { min-width: 54px; padding: 6px 8px; }
+}

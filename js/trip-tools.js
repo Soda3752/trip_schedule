@@ -33,7 +33,7 @@
    const hotels=hotelList(guide);
    box.innerHTML=`<summary>${escape(guide.hotelSummary||'返飯店・電話・地址')}</summary>${hotels.map((h,i)=>`<div class="trip-hotel-item"><p><strong>${escape(h.nights?h.nights+'｜':'')}${escape(h.name)}</strong>${h.status?`（${escape(h.status)}）`:''}</p>${h.address?`<p>${escape(h.address)}</p>`:''}<div class="trip-actions">${h.address?link(api.hotelNavigationUrl(h),'導航回飯店'):''}${h.phone?`<a href="tel:${escape(h.phone.replace(/[^+\d]/g,''))}">${escape(h.phone)}</a>`:''}${h.address?`<button type="button" data-copy-address="${i}">複製地址</button>`:''}</div>${h.taxi?`<p lang="${escape(h.taxiLang||'ko')}">${escape(h.taxi)}</p>`:''}${h.source?`<p class="trip-source">${link(h.source,'地址／電話來源')}${h.homepage?' · '+link(h.homepage,'飯店官網'):''}</p>`:''}</div>`).join('')}<p data-copy-status role="status"></p><p data-offline-status role="status">${escape(offline)}</p><p>離線只提供已儲存的本站內容；外部地圖導航、天氣、航班動態需網路。電話需電信訊號。</p>`;
    box.addEventListener('toggle',()=>{if(typeof syncTopbarHeight==='function')syncTopbarHeight();});
-   const header=document.querySelector('.topbar');if(header){header.append(box);if(typeof syncTopbarHeight==='function')syncTopbarHeight();}else content.before(box);
+   const header=document.querySelector('.topbar-inner')||document.querySelector('.topbar');if(header){header.append(box);if(typeof syncTopbarHeight==='function')syncTopbarHeight();}else content.before(box);
   }
   if(content.querySelector('[data-trip-panel]'))return;
   const panel=document.createElement('section');panel.className='trip-tools trip-day';panel.dataset.tripPanel='';
@@ -41,11 +41,15 @@
    panel.innerHTML=`<h3>官方資訊與緊急協助</h3><p>${escape(guide.emergency)}</p><div class="trip-links">${guide.official.map(x=>link(x.url,x.label)).join('')}</div><h3>行李清單保存</h3><p>僅在這台裝置保存勾選狀態，不蒐集姓名、證件或任何個資。可跨分頁同步；若瀏覽器拒絕儲存，僅本頁暫存。</p><button type="button" data-clear-checks>清除行李勾選狀態</button><p data-storage-status role="status"></p>`;
   }else{
    const day=state.data.days[state.activeDay],details=day&&guide.days.find(d=>d.day===day.day);if(!details)return;
-   panel.innerHTML=`<h3>今日餐食與提醒</h3><p>${escape(details.meals)}</p><details><summary>重要提醒／集合與分流</summary><ul>${details.reminders.map(x=>`<li>${escape(x)}</li>`).join('')}</ul></details><p class="trip-source">${escape(guide.mealSource)} ${link('data/itinerary.json','公開行程資料')}</p>`;
+   panel.innerHTML=`<h3 class="sr-only">今日餐食與提醒</h3>${mealsHTML(details.meals)}<details><summary>重要提醒／集合與分流</summary><ul>${details.reminders.map(x=>`<li>${escape(x)}</li>`).join('')}</ul></details><p class="trip-source">${escape(guide.mealSource)} ${link('data/itinerary.json','公開行程資料')}</p>`;
   }
   const timeline=content.querySelector('.timeline'),heading=content.querySelector('.day-head');
   if(timeline)timeline.before(panel);else if(heading)heading.after(panel);else content.prepend(panel);
  }
+ // 「早餐：飯店｜午餐：…」拆成餐食小卡；格式不符時退回原文
+ function mealsHTML(text){const parts=String(text||'').split('｜').map(x=>{const i=x.indexOf('：');return i>0?[x.slice(0,i).trim(),x.slice(i+1).trim()]:null;});
+  if(!parts.length||parts.some(x=>!x))return `<p>${escape(text)}</p>`;
+  return `<div class="meals">${parts.map(([k,v])=>`<div class="meal"><span class="meal-k">${escape(k)}</span><span class="meal-v">${escape(v)}</span></div>`).join('')}</div>`;}
  function status(text){offline=text;document.querySelectorAll('[data-offline-status]').forEach(el=>el.textContent=text);if(typeof syncTopbarHeight==='function')syncTopbarHeight();}
  async function worker(){
   if(!('serviceWorker' in navigator)||!/^https?:$/.test(location.protocol)){status('此環境無法準備離線內容；請保持網路連線。');return;}
