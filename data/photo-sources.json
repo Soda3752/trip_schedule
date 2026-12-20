@@ -16,6 +16,22 @@
     "changes": "Used as supplied (600x450), not resized."
   },
   {
+    "keyword": "航班起飛",
+    "pageUrl": "https://soda3752.github.io/okinawa_trip/",
+    "imageUrl": "https://soda3752.github.io/okinawa_trip/images/busan/flight-departure.jpg",
+    "license": "Soda 提供",
+    "licenseUrl": "https://soda3752.github.io/okinawa_trip/",
+    "credit": "來源：Soda 提供",
+    "caption": "示意：航班起飛",
+    "isRepresentative": true,
+    "relativePath": "images/busan/flight-departure.jpg",
+    "width": 500,
+    "height": 340,
+    "mimeType": "image/jpeg",
+    "sha256": "ec1dfdacccc7067c010e3242f835de2566eee477d5b5eeaf5f453fce017c0a8a",
+    "changes": "Used as supplied (500x340), not resized."
+  },
+  {
     "keyword": "釜山金海國際機場",
     "pageUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Gimhae_International_Airport.jpg",
