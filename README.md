@@ -51,4 +51,4 @@ node --test tests/*.test.js
 
 ## 部署
 
-`main` 推送觸發 `.github/workflows/deploy.yml`，網站為 `https://soda3752.github.io/okinawa_trip/`（沿用原網址）。改之前的沖繩版標在 tag `okinawa-final`。
+`main` 推送觸發 `.github/workflows/deploy.yml`，網站為 `https://soda3752.github.io/trip_schedule/`（repo 已改名為 `Soda3752/trip_schedule`，舊網址 okinawa_trip 不會轉址）。改之前的沖繩版標在 tag `okinawa-final`。
