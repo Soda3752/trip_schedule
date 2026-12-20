@@ -241,19 +241,19 @@
   },
   {
     "keyword": "韓國美妝店",
-    "pageUrl": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2020-04-17_22.17.43_%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg/3840px-2020-04-17_22.17.43_%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg",
-    "license": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-    "licenseUrl": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81",
-    "credit": "來源：Wikipedia（ko）條目圖片",
+    "pageUrl": "https://soda3752.github.io/okinawa_trip/",
+    "imageUrl": "https://soda3752.github.io/okinawa_trip/images/busan/cosmetics-shop.jpg",
+    "license": "Soda 提供",
+    "licenseUrl": "https://soda3752.github.io/okinawa_trip/",
+    "credit": "來源：Soda 提供",
     "caption": "示意：韓國美妝店（非行程指定店家）",
     "isRepresentative": true,
     "relativePath": "images/busan/cosmetics-shop.jpg",
-    "width": 1280,
-    "height": 960,
+    "width": 772,
+    "height": 517,
     "mimeType": "image/jpeg",
-    "sha256": "667997536049bc44dacf5e8b7ab61c15fcb0f79452e727aa2e3cdd9c6f9c334c",
-    "changes": "Resized to maximum 1280 pixels and JPEG compressed."
+    "sha256": "7c2424c6b7a6e3f7e1519d063f4a8fc1be79630cf94507e9fdf80ff4a7170841",
+    "changes": "Supplied 800x540; white border trimmed to 772x517."
   },
   {
     "keyword": "安東燉粉絲雞",

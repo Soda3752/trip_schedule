@@ -440,14 +440,14 @@
      "image": "images/busan/cosmetics-shop.jpg",
      "imageCaption": "示意：韓國美妝店（非行程指定店家）",
      "imageAlt": "示意：韓國美妝店（非行程指定店家）",
-     "imageCredit": "來源：Wikipedia（ko）條目圖片",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81",
-     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81",
+     "imageCredit": "來源：Soda 提供",
+     "imageLicense": "Soda 提供",
+     "imageSourceUrl": "https://soda3752.github.io/okinawa_trip/",
+     "imageLicenseUrl": "https://soda3752.github.io/okinawa_trip/",
      "imageRepresentative": true,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 1280,
-     "imageHeight": 960
+     "imageChanges": "Supplied 800x540; white border trimmed to 772x517.",
+     "imageWidth": 772,
+     "imageHeight": 517
     },
     {
      "type": "spot",
