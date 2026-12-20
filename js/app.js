@@ -175,7 +175,7 @@ function renderTabs() {
   info.className = 'tab tab--info';
   info.setAttribute('role', 'tab');
   info.dataset.idx = 'info';
-  info.innerHTML = `<span class="tab-day" aria-hidden="true">ℹ️</span><span class="tab-date">資訊</span>`;
+  info.innerHTML = `<span class="tab-day">資訊</span><span class="tab-date">Info</span>`;
   info.addEventListener('click', () => selectTab('info', { scroll: true }));
   nav.appendChild(info);
 }
@@ -324,10 +324,10 @@ function notesHTML(day) {
 function renderInfo() {
   const info = APP.data.info;
   const tableRows = info.transportTable.map(
-    (r) => `<tr><td>${esc(r.from)}</td><td>${esc(r.method)}</td><td>${esc(r.cost)}</td><td>${esc(r.note)}</td></tr>`
+    (r) => `<tr><td data-label="路段">${esc(r.from)}</td><td data-label="方式">${esc(r.method)}</td><td data-label="費用">${esc(r.cost)}</td><td data-label="備註">${esc(r.note)}</td></tr>`
   ).join('');
   const budgetRows = info.budget.map(
-    (r) => `<tr><td>${esc(r.item)}</td><td class="num">${esc(r.perPerson)}</td><td>${esc(r.note)}</td></tr>`
+    (r) => `<tr><td data-label="項目">${esc(r.item)}</td><td class="num" data-label="安排">${esc(r.perPerson)}</td><td data-label="備註">${esc(r.note)}</td></tr>`
   ).join('');
   const checklist = info.checklist.map((c) => `<li><label><input type="checkbox"> ${esc(c)}</label></li>`).join('');
   const didi = info.didiGuide.map((c) => `<li>${esc(c)}</li>`).join('');
@@ -336,6 +336,7 @@ function renderInfo() {
 
   const hotels = (info.hotels || []).map((h) => `
       <li class="hotel-item">
+        ${h.image ? `<img class="hotel-img" src="${esc(h.image)}" alt="${esc(h.imageAlt || h.name)}" loading="lazy">` : ''}
         <strong>${esc(h.nights)}｜${esc(h.name)}</strong>
         ${h.status ? `<span class="hotel-status">${esc(h.status)}</span>` : ''}
         ${h.address ? `<p>地址：${esc(h.address)}</p>` : ''}
@@ -344,7 +345,7 @@ function renderInfo() {
         ${h.address ? `<a class="btn-nav" href="${esc(googleDirectionsUrl({ keyword: h.address }, 'taxi'))}" target="_blank" rel="noopener">導航 ↗</a>` : ''}
       </li>`).join('');
   const costRows = (info.costs || []).map(
-    (r) => `<tr><td>${esc(r.item)}</td><td class="num">${esc(r.amount)}</td><td>${esc(r.note)}</td></tr>`
+    (r) => `<tr><td data-label="項目">${esc(r.item)}</td><td class="num" data-label="金額">${esc(r.amount)}</td><td data-label="說明">${esc(r.note)}</td></tr>`
   ).join('');
 
   document.getElementById('content').innerHTML = `

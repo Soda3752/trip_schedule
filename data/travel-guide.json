@@ -11,7 +11,9 @@
    "taxi": "지앤비호텔로 가 주세요. 주소는 부산광역시 중구 흑교로 19입니다.",
    "taxiLang": "ko",
    "source": "https://www.ktriptips.com/kor/stay/2509838",
-   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。",
+   "image": "images/busan/gnb-hotel.jpg",
+   "imageAlt": "釜山 GNB 飯店外觀"
   },
   {
    "key": "connect",
@@ -61,7 +63,9 @@
    "taxiLang": "ko",
    "source": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
    "homepage": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
-   "note": "地址與電話來自飯店官網。"
+   "note": "地址與電話來自飯店官網。",
+   "image": "images/busan/ramada-encore-busan-station.jpg",
+   "imageAlt": "周邊示意：釜山站（RAMADA ENCORE 位於釜山站附近）"
   }
  ],
  "mealSource": "東南旅遊 GFG0000037023 參考行程；價格為原文參考價，實際依領隊確認。",
