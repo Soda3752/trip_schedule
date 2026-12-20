@@ -235,7 +235,9 @@ body.head-collapsed .topbar, body.head-collapsed .tabbar { transform: none; }
   .sub-sep { display: none; }
   .sub-rest { display: block; }
   .tabbar { width: calc(100% - 32px); margin-top: -28px; padding: 6px; gap: 4px; }
-  .tab { flex: 0 0 auto; min-width: 58px; padding: 6px 10px; }
+  /* ≥375：6 格平分全部看得到 */
+  .tab { flex: 1 1 0; min-width: 0; padding: 6px 2px; }
+  .topbar .trip-hotel > summary .sum-extra { display: none; }
   .content { padding: 18px 16px 12px; }
   .live { margin-bottom: 26px; gap: 8px; }
   .live-flake { display: none; }
@@ -264,7 +266,12 @@ body.head-collapsed .topbar, body.head-collapsed .tabbar { transform: none; }
   .card-title { flex-basis: 140px; font-size: 17px; }
   .notes { margin-left: 36px; }
 }
-@media (max-width: 360px) {
+/* <375（如 320）：分頁列橫向捲動，右側淡出提示還有內容 */
+@media (max-width: 374px) {
   .topbar-title { font-size: 23px; }
-  .tab { min-width: 54px; padding: 6px 8px; }
+  .tab { flex: 0 0 auto; min-width: 54px; padding: 6px 8px; }
+  .tabbar:not(.is-scroll-end) {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+  }
 }

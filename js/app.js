@@ -192,6 +192,15 @@ function renderTabs() {
   info.innerHTML = `<span class="tab-day">資訊</span><span class="tab-date">Info</span>`;
   info.addEventListener('click', () => selectTab('info', { scroll: true }));
   nav.appendChild(info);
+  // 窄螢幕分頁列可橫向捲動：捲到最右時拿掉右側淡出提示
+  if (!nav.classList || !nav.dataset) return;
+  const syncFade = () => nav.classList.toggle('is-scroll-end', nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 2);
+  if (!nav.dataset.fadeBound) {
+    nav.dataset.fadeBound = '1';
+    nav.addEventListener('scroll', syncFade, { passive: true });
+    window.addEventListener('resize', syncFade, { passive: true });
+  }
+  syncFade();
 }
 
 function selectTab(idx, opts = {}) {
@@ -279,7 +288,7 @@ function spotRow(it, state) {
   const label = it.timeLabel || (it.time ? `${clockName()} ${fmt12(it.time)}` : '時間依現場通知');
   const hasClock = /^\d{1,2}:\d{2}$/.test(String(it.time || ''));
   const clock = hasClock ? it.time : '';
-  const sub = it.timeEstimated ? '預估' : (it.timeLabel && hasClock ? it.timeLabel : (hasClock ? clockName() : label));
+  const sub = it.timeEstimated ? '預估' : hasClock ? otherZone(it.timeLabel, clock) : label;
   const mapUrl = googleDirectionsUrl(it.map, 'taxi');
   const nav = mapUrl
     ? `<a class="btn-nav" href="${esc(mapUrl)}" target="_blank" rel="noopener">導航 ↗</a>`
@@ -312,6 +321,13 @@ function spotRow(it, state) {
         </div>
       </article>
     </li>`;
+}
+
+// 非預估時刻：大字已顯示當地時間，小字只留另一地時間（例「台灣 16:15」）；沒有另一地就寫當地時鐘名稱
+function otherZone(timeLabel, clock) {
+  const zones = String(timeLabel || '').match(/[^\s（）()]+\s*\d{1,2}:\d{2}/g) || [];
+  const other = zones.find((z) => !z.endsWith(clock));
+  return other ? other.replace(/\s+/, ' ') : `${clockName()}時間`;
 }
 
 function transitRow(it, state) {
