@@ -1,6 +1,6 @@
 /* Public site files only. CI stamps this token; no forced reload or skipWaiting. */
 'use strict';
-const CACHE='okinawa-trip-__BUILD_VERSION__';
+const CACHE='busan-trip-__BUILD_VERSION__';
 const BASE=self.registration.scope;
 const MANIFEST=new URL('offline-assets.json',BASE).href;
 function assetURLs(manifest){
@@ -24,7 +24,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
  await cache.put(MANIFEST,response);
 })()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
- for(const name of await caches.keys())if(name.startsWith('okinawa-trip-')&&name!==CACHE)await caches.delete(name);
+ for(const name of await caches.keys())if((name.startsWith('busan-trip-')||name.startsWith('okinawa-trip-'))&&name!==CACHE)await caches.delete(name);
  await self.clients.claim();
 })()));
 self.addEventListener('message',event=>{if(event.data&&event.data.type==='STATUS')event.waitUntil((async()=>{const complete=await ready();if(event.source)event.source.postMessage({type:'STATUS',ready:complete,version:'__BUILD_VERSION__'});})());});

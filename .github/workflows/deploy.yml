@@ -42,7 +42,7 @@ jobs:
       - name: Stamp build version & bust caches
         run: |
           VERSION="${GITHUB_SHA::8}"
-          BUILT_AT="$(TZ=Asia/Tokyo date '+%Y-%m-%d %H:%M 日本時間')"
+          BUILT_AT="$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M 韓國時間')"
           # build-info.json：前端以 no-store 抓取，version 用於偵測新版、builtAt 顯示「最後更新」
           echo "{\"builtAt\":\"$BUILT_AT\",\"version\":\"$VERSION\"}" > build-info.json
           cat build-info.json

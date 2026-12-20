@@ -1,27 +1,154 @@
 {
-  "hotel": {
-    "name": "Daiwa Roynet Hotel Naha Omoromachi（非 PREMIER）",
-    "address": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-    "phone": "098-862-4555",
-    "taxi": "ダイワロイネットホテル那覇おもろまちまでお願いします。住所は那覇市おもろまち1-1-12です。プレミアではありません。",
-    "source": "https://daiwaroynet.jp/ko/naha-omoromachi/assets/hotel_brochure.pdf",
-    "homepage": "https://www.daiwaroynet.jp/naha-omoromachi/"
+ "hotelSummary": "飯店・電話・地址（說明會確認）",
+ "hotels": [
+  {
+   "key": "gnb",
+   "nights": "第 1–3 晚（1/25–1/27）四選一",
+   "name": "釜山 GNB 飯店｜GNB Hotel",
+   "status": "說明會確認",
+   "address": "부산광역시 중구 흑교로 19",
+   "phone": "+82-507-1330-5556",
+   "taxi": "지앤비호텔로 가 주세요. 주소는 부산광역시 중구 흑교로 19입니다.",
+   "taxiLang": "ko",
+   "source": "https://www.ktriptips.com/kor/stay/2509838",
+   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
   },
-  "mealSource": "公開行程／京王國際旅行社《沖繩悠遊5日》旅遊手冊整理；實際依領隊確認。",
-  "days": [
-    {"day":1,"meals":"早餐：自理｜午餐：自理｜晚餐：團體包含餐","reminders":["CI310：10/5 台灣 10:00 起飛、日本 12:40 抵達；非即時航班狀態。","行程卡的預估時刻皆為日本時間，時間僅供參考；不是手冊原訂時刻或即時路況，實際依領隊通知或自行安排調整。"]},
-    {"day":2,"meals":"早餐：飯店｜午餐：INO 自助餐｜晚餐：EBISU","reminders":["蝦蝦飯是行程停留點，不替代手冊的 INO 午餐。","行程卡的預估時刻皆為日本時間，時間僅供參考；不是手冊原訂時刻或即時路況，實際依領隊通知或自行安排調整。"]},
-    {"day":3,"meals":"早餐：飯店｜午餐：自理｜晚餐：18:30 Goen","reminders":["參加浮潛：7 名參加者，14:00 開始、預計 16:30 結束；依天候及教練指示調整。","不參加浮潛：美國村自由活動；接回暫以日本 17:00 作規劃預估，時間僅供參考；集合精確時間、地點需向領隊確認，不是已確認集合通知。","兩組會合後依手冊 18:00 回飯店，18:30 Goen 晚餐。晚餐後遊覽車服務結束，自行安排回飯店交通；日本 20:30 返店為規劃預估，時間僅供參考，依實際用餐與交通自行調整。","行程卡的預估時刻皆為日本時間，時間僅供參考；不是手冊原訂時刻或即時路況，實際依領隊通知或自行安排調整。"]},
-    {"day":4,"meals":"早餐：飯店｜午餐：自理｜晚餐：自理","reminders":["全日自由活動，無團體旅遊車；以下兩條為選擇建議，不是固定行程。","市區輕鬆路線（自選）：飯店 → 預估 10:00 國際通／市場本通 → 預估 13:30 新都心 DFS → 飯店；日本時間僅供參考，可自行調整或省略景點。","獨立較遠路線：預估日本 15:30 Ashibinaa Outlet 為備選，可替代市區下午活動，不必全走，也不是 DFS 後的固定續站；自行確認交通、營業資訊及返店方式，時間僅供參考，不承諾車程或車資。","行程卡的預估時刻皆為日本時間，時間僅供參考；不是手冊原訂時刻或即時路況，實際依領隊通知或自行安排調整。"]},
-    {"day":5,"meals":"早餐：飯店｜午餐：機上餐","reminders":["10:50 大廳集合並完成退房；11:00 離開飯店；11:30 抵達機場。早餐後整理行李，勿安排會影響退房的遠程活動。","CI311：10/9 日本 13:40 起飛、台灣 14:10 抵達；非即時航班狀態。"]}
-  ],
-  "official": [
-    {"label":"沖繩官方天氣預報（即時資料需連網）","url":"https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000"},
-    {"label":"沖繩氣象台颱風資訊","url":"https://www.jma-net.go.jp/okinawa/typhoon/information/index.html"},
-    {"label":"中華航空官方航班動態（查 CI310／CI311）","url":"https://www.china-airlines.com/cn/en/fly/flight-status/index"},
-    {"label":"Visit Japan Web 官方入境申報","url":"https://www.vjw.digital.go.jp/"},
-    {"label":"Visit Japan Web 官方服務說明","url":"https://services.digital.go.jp/en/visit-japan-web/"},
-    {"label":"JNTO 旅客安全資訊與 Hotline 說明","url":"https://www.jnto.go.jp/projects/visitor-support/safetravelinfo.html"}
-  ],
-  "emergency":"緊急警察：110；火警／救護：119。Japan Visitor Hotline：050-3816-2787，全年 24 小時，支援英／中／韓語；提供旅客協助，非緊急派遣或訂位服務。"
+  {
+   "key": "connect",
+   "nights": "第 1–3 晚（1/25–1/27）四選一",
+   "name": "釜山 CONNECT 飯店｜Connect Busan Hotel & Residence",
+   "status": "說明會確認",
+   "address": "부산광역시 중구 대교로 115-1",
+   "phone": "+82-51-466-7890",
+   "taxi": "커넥트 호텔로 가 주세요. 주소는 부산광역시 중구 대교로 115-1입니다.",
+   "taxiLang": "ko",
+   "source": "https://mom-mom.net/travel/properties/64f80cf8acd3f742aa51bf38",
+   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+  },
+  {
+   "key": "central7",
+   "nights": "第 1–3 晚（1/25–1/27）四選一",
+   "name": "西面 CENTRAL7 飯店｜Central Seven Hotel by Kwon Busan Seomyeon",
+   "status": "說明會確認",
+   "address": "부산광역시 부산진구 중앙대로 777",
+   "phone": "+82-51-930-1100",
+   "taxi": "센트럴세븐호텔로 가 주세요. 주소는 부산광역시 부산진구 중앙대로 777입니다.",
+   "taxiLang": "ko",
+   "source": "https://mom-mom.net/travel/properties/64f80bacacd3f742aa51a65e",
+   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+  },
+  {
+   "key": "sonomoon",
+   "nights": "第 1–3 晚（1/25–1/27）四選一",
+   "name": "海雲台 SONOMOON（Sono Moon）｜Sono Moon Haeundae",
+   "status": "說明會確認",
+   "address": "부산광역시 해운대구 해운대해변로237번길 12",
+   "phone": "+82-51-772-7001",
+   "taxi": "소노문 해운대로 가 주세요. 주소는 부산광역시 해운대구 해운대해변로237번길 12입니다.",
+   "taxiLang": "ko",
+   "source": "https://www.ktriptips.com/kor/stay/3543041",
+   "homepage": "https://www.sonohotelsresorts.com",
+   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+  },
+  {
+   "key": "ramada",
+   "nights": "第 4 晚（1/28）",
+   "name": "釜山站 RAMADA ENCORE｜Ramada Encore by Wyndham Busan Station",
+   "status": "升等一晚・說明會確認",
+   "address": "부산광역시 동구 중앙대로196번길 10",
+   "phone": "+82-51-922-0000",
+   "taxi": "라마다 앙코르 부산역으로 가 주세요. 주소는 부산광역시 동구 중앙대로196번길 10입니다.",
+   "taxiLang": "ko",
+   "source": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
+   "homepage": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
+   "note": "地址與電話來自飯店官網。"
+  }
+ ],
+ "mealSource": "東南旅遊 GFG0000037023 參考行程；價格為原文參考價，實際依領隊確認。",
+ "days": [
+  {
+   "day": 1,
+   "meals": "早餐：自理｜午餐：自理｜晚餐：自理｜宵夜：每房一份炸雞＋飲料",
+   "reminders": [
+    "LJ586：1/25 台灣 16:15 起飛、韓國 19:35 抵達；非即時航班狀態。",
+    "機場集合時間為預估，以說明會與領隊通知為準。",
+    "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
+   ]
+  },
+  {
+   "day": 2,
+   "meals": "早餐：飯店｜午餐：雪場自理｜晚餐：明倫進士韓式烤肉吃到飽 ₩21,900",
+   "reminders": [
+    "滑雪場請自備禦寒衣物並穿球鞋。",
+    "門票已含雪橇、雪杖、雪鞋。",
+    "租借：雪衣＋雪褲約 ₩25,000／套、護目鏡約 ₩15,000、安全帽約 ₩15,000；手套約 ₩25,000，只能購買不可租借。",
+    "若天候因素滑雪場關閉，改去釜山樂天世界遊樂園。",
+    "天空膠囊列車遇天候不佳、公休等因素，改搭海雲台海岸列車。",
+    "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
+   ]
+  },
+  {
+   "day": 3,
+   "meals": "早餐：飯店｜午餐：馬鈴薯燉豬骨鍋 ₩12,000｜晚餐：長腳蟹吃到飽＋蟹膏炒飯＋自助吧 ₩39,000",
+   "reminders": [
+    "SPA LAND 汗蒸幕：7 歲以下兒童不可進入（現場退 ₩20,000／人），8–12 歲需同性別大人陪同。",
+    "Outlet 集合時間以領隊通知為準。",
+    "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
+   ]
+  },
+  {
+   "day": 4,
+   "meals": "早餐：飯店｜午餐：安東粉絲燉雞 ₩12,000｜晚餐：自理（方便逛街）",
+   "reminders": [
+    "彩妝保養品店預計停留約 1～1.5 小時，可自由選購。",
+    "南浦洞一帶晚餐自理；集合時間與地點以領隊通知為準。",
+    "第四晚升等釜山站 RAMADA ENCORE 或同級（說明會確認）。",
+    "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
+   ]
+  },
+  {
+   "day": 5,
+   "meals": "早餐：飯店｜午餐：機上套餐｜晚餐：—",
+   "reminders": [
+    "LJ585：1/29 韓國 14:00 起飛、台灣 15:15 抵達；非即時航班狀態。",
+    "轉接插頭返國時交還領隊。",
+    "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
+   ]
+  }
+ ],
+ "official": [
+  {
+   "label": "韓國氣象廳 天氣預報（首頁，進去選釜山）",
+   "url": "https://www.weather.go.kr/w/index.do"
+  },
+  {
+   "label": "韓國氣象廳 氣候平年值（查釜山 1 月）",
+   "url": "https://data.kma.go.kr/climate/average30Years/selectAverage30YearsList.do"
+  },
+  {
+   "label": "真航空 出到達/航班動態（繁中）",
+   "url": "https://www.jinair.com/ready/flightInquiry?snsLang=zh_TW&ctrCd=TWN"
+  },
+  {
+   "label": "韓國觀光公社 中文（簡體）",
+   "url": "https://chinese.visitkorea.or.kr/"
+  },
+  {
+   "label": "韓國觀光公社 中文（繁體）",
+   "url": "https://big5chinese.visitkorea.or.kr/"
+  },
+  {
+   "label": "外交部領事事務局 韓國頁面（駐釜山辦事處）",
+   "url": "https://www.boca.gov.tw/sp-foof-countrycp-03-2-aff61-03-1.html"
+  },
+  {
+   "label": "外交部領事事務局 全球資訊網",
+   "url": "https://www.boca.gov.tw/"
+  },
+  {
+   "label": "駐釜山辦事處官網",
+   "url": "https://www.roc-taiwan.org/krpus/"
+  }
+ ],
+ "emergency": "警察 112；火警／救護 119。觀光翻譯熱線 1330（支援中文，語音選單按 4；境外撥 +82-2-1330）。駐韓國台北代表部釜山辦事處：韓國釜山廣域市中區中央大路70號東遠大樓9樓 (48941)，電話 +82-51-463-7965；急難救助 +82-10-4537-7961 (僅限急難、僅中文)。"
 }

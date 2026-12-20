@@ -16,7 +16,7 @@ test('missing imagery renders intentional coastal texture, not invented location
   assert.match(html, /class="media-ph coastal-texture"/);
   assert.match(html, /class="coastal-wave"[^>]*aria-hidden="true"/);
   assert.match(html, /海邊 &lt;散步&gt; &amp; 小店/);
-  assert.match(html, /旅程筆記 · 2026/);
+  assert.match(html, /旅程筆記/);
   assert.doesNotMatch(html, /style=|hsl\(|<img/);
 });
 test('timeline ornament is hidden from assistive technology', () => {

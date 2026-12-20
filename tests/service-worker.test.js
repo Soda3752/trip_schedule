@@ -13,12 +13,12 @@ function worker(assets=['index.html','data/travel-guide.json'],failed=null,redir
 test('precache validates whole manifest, STATUS is exact, own-cache activation, network fallback only same origin',async()=>{
  const w=worker();assert.equal((await w.status()).ready,false);
  await w.lifecycle('install');assert.equal((await w.status()).ready,true);
- await w.caches.open('unrelated-cache');await w.caches.open('okinawa-trip-old');
- await w.lifecycle('activate');assert.ok(w.claimed);assert.ok(w.stores.has('unrelated-cache'));assert.ok(!w.stores.has('okinawa-trip-old'));
+ await w.caches.open('unrelated-cache');await w.caches.open('okinawa-trip-old');await w.caches.open('busan-trip-old');
+ await w.lifecycle('activate');assert.ok(w.claimed);assert.ok(w.stores.has('unrelated-cache'));assert.ok(!w.stores.has('okinawa-trip-old'));assert.ok(!w.stores.has('busan-trip-old'));
  w.setOffline();assert.match(await (await w.request('https://example.test/okinawa_trip/data/travel-guide.json?v=123')).text(),/PUBLIC/);
  assert.match(await (await w.request('https://example.test/okinawa_trip/day-five','navigate')).text(),/index.html/);
  assert.equal(await w.request('https://maps.google.com/','navigate'),null);
- const cache=await w.caches.open([...w.stores.keys()].find(k=>k.startsWith('okinawa-trip-')));const entry=w.stores.get([...w.stores.keys()].find(k=>k.startsWith('okinawa-trip-')));entry.delete('https://example.test/okinawa_trip/data/travel-guide.json');assert.equal((await w.status()).ready,false);
+ const cache=await w.caches.open([...w.stores.keys()].find(k=>k.startsWith('busan-trip-')));const entry=w.stores.get([...w.stores.keys()].find(k=>k.startsWith('busan-trip-')));entry.delete('https://example.test/okinawa_trip/data/travel-guide.json');assert.equal((await w.status()).ready,false);
 });
 
 test('failed precache never declares ready; external and traversal entries reject install',async()=>{

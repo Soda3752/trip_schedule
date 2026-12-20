@@ -1,4 +1,4 @@
-// 沖繩悠遊 — 主程式：載入資料、tab 切換、時間軸渲染、參考行程高亮
+// 釜山冬戀 — 主程式：載入資料、tab 切換、時間軸渲染、參考行程高亮
 
 const APP = { data: null, state: null, activeDay: 0, refreshTimer: null };
 
@@ -15,7 +15,7 @@ document.addEventListener('error', (event) => {
 }, true);
 
 async function init() {
-  fillIntroClock(); // 資料尚未載入時預設日本 UTC+9
+  fillIntroClock(); // 資料尚未載入時預設韓國 UTC+9
   if (await checkFreshVersion()) return; // 偵測到新版 → 已觸發強制重載，停止後續初始化
   try {
     const res = await fetch('data/itinerary.json', { cache: 'no-store' });
@@ -128,7 +128,7 @@ async function checkFreshVersion() {
   return false;
 }
 
-// 最後更新時間（由 CI 部署時產生的 build-info.json，日本 UTC+9）
+// 最後更新時間（由 CI 部署時產生的 build-info.json，韓國 UTC+9）
 async function renderUpdatedAt() {
   const el = document.getElementById('app-updated');
   if (!el) return;
@@ -243,7 +243,7 @@ function renderDay(dayIndex) {
       <div class="day-kicker">Day ${day.day} · ${day.date.slice(5).replace('-', '/')}（${day.weekday}）</div>
       <h2 class="day-title">${esc(day.title)}</h2>
     </header>
-    <p class="note">日本時間 · 時間僅供參考；「預估」為概略安排，實際依領隊、交通與天候調整。高亮只代表參考時段，不是實際位置；自由日景點可自行取捨。</p>
+    <p class="note">${esc(clockName())}時間 · 時間僅供參考；「預估」為概略安排，實際依領隊、交通與天候調整。高亮只代表參考時段，不是實際位置；自由活動可自行取捨。</p>
     <ol class="timeline">${rows}</ol>
     ${notesHTML(day)}
   `;
@@ -251,7 +251,7 @@ function renderDay(dayIndex) {
 }
 
 function spotRow(it, state) {
-  const label = it.timeLabel || (it.time ? `日本 ${fmt12(it.time)}` : '時間依現場通知');
+  const label = it.timeLabel || (it.time ? `${clockName()} ${fmt12(it.time)}` : '時間依現場通知');
   const time = `<span class="spot-time">${esc(label)}</span>`;
   const mapUrl = googleDirectionsUrl(it.map, 'taxi');
   const nav = mapUrl
@@ -307,7 +307,7 @@ function mediaHTML(it) {
   }
   // 抽象海岸紋理不是景點照片；配色由 CSS 統一管理。
   return `<div class="media-ph coastal-texture">
-      <span class="media-ph-hint">旅程筆記 · 2026</span>
+      <span class="media-ph-hint">旅程筆記${tripYear() ? ` · ${tripYear()}` : ''}</span>
       <span class="media-ph-name">${esc(it.name)}</span>
       <svg class="coastal-wave" viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 16 Q50 0 100 16 T200 16 T300 16 T400 16" /></svg>
     </div>`;
@@ -334,8 +334,32 @@ function renderInfo() {
   const notes = info.notes.map((c) => `<li>${esc(c)}</li>`).join('');
   const apps = info.apps.map((a) => `<li><strong>${esc(a.name)}</strong> — ${esc(a.use)}</li>`).join('');
 
+  const hotels = (info.hotels || []).map((h) => `
+      <li class="hotel-item">
+        <strong>${esc(h.nights)}｜${esc(h.name)}</strong>
+        ${h.status ? `<span class="hotel-status">${esc(h.status)}</span>` : ''}
+        ${h.address ? `<p>地址：${esc(h.address)}</p>` : ''}
+        ${h.phone ? `<p>電話：<a href="tel:${esc(h.phone.replace(/[^+\d]/g, ''))}">${esc(h.phone)}</a></p>` : ''}
+        ${h.note ? `<p class="hotel-note">${esc(h.note)}</p>` : ''}
+        ${h.address ? `<a class="btn-nav" href="${esc(googleDirectionsUrl({ keyword: h.address }, 'taxi'))}" target="_blank" rel="noopener">導航 ↗</a>` : ''}
+      </li>`).join('');
+  const costRows = (info.costs || []).map(
+    (r) => `<tr><td>${esc(r.item)}</td><td class="num">${esc(r.amount)}</td><td>${esc(r.note)}</td></tr>`
+  ).join('');
+
   document.getElementById('content').innerHTML = `
     <header class="day-head"><h2 class="day-title">實用資訊</h2></header>
+    ${hotels ? `<section class="info-block">
+      <h3 class="info-h">🏨 ${esc(info.hotelsTitle || '飯店資訊')}</h3>
+      <ul class="hotel-list">${hotels}</ul>
+    </section>` : ''}
+    ${costRows ? `<section class="info-block">
+      <h3 class="info-h">💰 ${esc(info.costsTitle || '費用與小費')}</h3>
+      <div class="table-wrap"><table class="info-table">
+        <thead><tr><th>項目</th><th>金額</th><th>說明</th></tr></thead>
+        <tbody>${costRows}</tbody>
+      </table></div>
+    </section>` : ''}
     <section class="info-block">
       <h3 class="info-h">🚌 交通總覽・每天怎麼移動</h3>
       <div class="table-wrap"><table class="info-table">
@@ -359,7 +383,7 @@ function renderInfo() {
       <ul class="bullet">${didi}</ul>
     </section>
     <section class="info-block">
-      <h3 class="info-h">☀️ ${esc(info.notesTitle || '沖繩旅遊注意事項')}</h3>
+      <h3 class="info-h">❄️ ${esc(info.notesTitle || '旅遊注意事項')}</h3>
       <ul class="bullet">${notes}</ul>
     </section>
     <section class="info-block">
@@ -427,6 +451,15 @@ function fmt12(t) {
 }
 
 // ---- utils ----
+// 旅程當地時鐘名稱（例：「韓國」），用於時間標籤與說明。
+function clockName() {
+  return (APP.data && APP.data.meta && APP.data.meta.clockName) || '當地';
+}
+
+function tripYear() {
+  return APP.data && APP.data.days && APP.data.days[0] ? APP.data.days[0].date.slice(0, 4) : '';
+}
+
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }

@@ -1,957 +1,868 @@
 {
-  "meta": {
-    "title": "沖繩悠遊 5 日 · 4 夜",
-    "subtitle": "京王國際旅行社・手冊參考行程，依導遊與天候調整",
-    "dateRange": "2026/10/05–10/09",
-    "hotel": "那霸歌町大和ROYNET飯店",
-    "timezone": "+09:00",
-    "source": "京王國際旅行社《沖繩悠遊5日》旅遊手冊"
-  },
-  "coords": {},
-  "days": [
+ "meta": {
+  "title": "釜山冬戀 5 日",
+  "subtitle": "東南旅遊參考行程・預估時刻僅供參考，依領隊與天候調整",
+  "dateRange": "2027/01/25–01/29",
+  "hotel": "住宿說明會確認",
+  "timezone": "+09:00",
+  "clockName": "韓國",
+  "source": "東南旅遊 GFG0000037023《台中真航【釜山冬戀伊甸滑雪】五日》商品頁（1/25 出發團）"
+ },
+ "coords": {},
+ "days": [
+  {
+   "day": 1,
+   "date": "2027-01-25",
+   "weekday": "一",
+   "title": "台中出發・抵達釜山・宵夜炸雞",
+   "items": [
     {
-      "day": 1,
-      "date": "2026-10-05",
-      "weekday": "一",
-      "title": "啟程・糸滿魚市場・瀨長島・PARCO CITY",
-      "items": [
-        {
-          "type": "spot",
-          "time": "08:00",
-          "name": "台中機場集合",
-          "image": "images/okinawa/a-taichung-t2.jpg",
-          "intro": "台中機場第二航廈，中華航空團體櫃檯集合；實際櫃檯請依現場看板確認。",
-          "timeLabel": "台灣 07:00（日本 08:00）",
-          "map": {
-            "keyword": "台中國際機場 第二航廈",
-            "city": "台中"
-          },
-          "imageCaption": "台中國際機場第二航廈內部（2025 年）",
-          "imageAlt": "台中國際機場第二航廈內部（2025 年）",
-          "imageCredit": "Saimmx / Wikimedia Commons / CC0 1.0",
-          "imageLicense": "CC0 1.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:20250808_150839_Taichung_Airport_T2_terminal.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "11:00",
-          "name": "CI310 台中起飛",
-          "image": "images/okinawa/a-taichung-t2.jpg",
-          "intro": "中華航空 CI310：RMQ 台中 10:00（台灣時間）出發，OKA 那霸 12:40（日本時間）抵達。",
-          "timeLabel": "台灣 10:00（日本 11:00）",
-          "map": {
-            "keyword": "台中國際機場",
-            "city": "台中"
-          },
-          "imageCaption": "台中國際機場第二航廈內部（2025 年；與第二航廈項目共用同一張實景照片）",
-          "imageAlt": "台中國際機場第二航廈內部（2025 年；與第二航廈項目共用同一張實景照片）",
-          "imageCredit": "Saimmx / Wikimedia Commons / CC0 1.0",
-          "imageLicense": "CC0 1.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:20250808_150839_Taichung_Airport_T2_terminal.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "12:40",
-          "name": "CI310 抵達那霸",
-          "image": "images/okinawa/a-naha-airport.jpg",
-          "intro": "抵達時間為日本時間；辦理入境並領取行李。",
-          "timeLabel": "日本 12:40",
-          "map": {
-            "keyword": "那覇空港",
-            "city": "沖繩"
-          },
-          "imageCaption": "那覇空港國內線離境大廳（2011 年）",
-          "imageAlt": "那覇空港國內線離境大廳（2011 年）",
-          "imageCredit": "Mk2010 / Wikimedia Commons / CC BY-SA 3.0",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naha_Airport_Departure_Lobby.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "13:30",
-          "name": "離開那霸機場",
-          "image": "images/okinawa/a-naha-airport.jpg",
-          "intro": "離開機場前往糸滿魚市場；手冊未列市場的獨立抵達時間。",
-          "map": {
-            "keyword": "那覇空港",
-            "city": "沖繩"
-          },
-          "imageCaption": "那覇空港國內線離境大廳（2011 年）",
-          "imageAlt": "那覇空港國內線離境大廳（2011 年）",
-          "imageCredit": "Mk2010 / Wikimedia Commons / CC BY-SA 3.0",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naha_Airport_Departure_Lobby.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "14:00",
-          "timeEstimated": true,
-          "name": "糸滿魚市場",
-          "image": "images/okinawa/a-itoman-osakana-center.jpg",
-          "intro": "依手冊順序前往糸滿魚市場；停留與抵達時間以現場通知為準。",
-          "timeLabel": "預估14:00（時間僅供參考）",
-          "map": {
-            "keyword": "糸満市お魚センター",
-            "city": "沖繩"
-          },
-          "imageCaption": "糸満漁業協同組合お魚センター外觀（2010 年）",
-          "imageAlt": "糸満漁業協同組合お魚センター外觀（2010 年）",
-          "imageCredit": "Kugel / Wikimedia Commons / CC BY-SA 3.0",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Osakana_Center%2C_Itoman.JPG",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "15:00",
-          "timeEstimated": true,
-          "name": "瀨長島海風露台",
-          "image": "images/okinawa/a-umikaji-terrace.jpg",
-          "intro": "午後前往瀨長島海風露台；實際時間由導遊確認。",
-          "timeLabel": "預估15:00（時間僅供參考）",
-          "map": {
-            "keyword": "瀬長島 ウミカジテラス",
-            "city": "沖繩"
-          },
-          "imageCaption": "瀬長島ウミカジテラス外觀（2017 年）",
-          "imageAlt": "瀬長島ウミカジテラス外觀（2017 年）",
-          "imageCredit": "Kugel~commonswiki / Wikimedia Commons / CC BY-SA 4.0",
-          "imageLicense": "CC BY-SA 4.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Umikaji_Terrace_Senagajima.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "16:15",
-          "timeEstimated": true,
-          "name": "PARCO CITY",
-          "image": "images/okinawa/a-parco-city.jpg",
-          "intro": "接續前往 PARCO CITY；依手冊順序提供規劃預估，實際抵達與停留以導遊通知為準。",
-          "timeLabel": "預估16:15（時間僅供參考）",
-          "map": {
-            "keyword": "サンエー 浦添西海岸 PARCO CITY",
-            "city": "沖繩"
-          },
-          "imageCaption": "サンエー浦添西海岸 PARCO CITY 計程車乘車處夜景（2025 年）",
-          "imageAlt": "サンエー浦添西海岸 PARCO CITY 計程車乘車處夜景（2025 年）",
-          "imageCredit": "Naha Mama Pavilionz / Wikimedia Commons / CC0 1.0",
-          "imageLicense": "CC0 1.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:JP_%E6%97%A5%E6%9C%AC_Japan_%E6%B2%96%E7%B9%A9_OKINAWA_Parco_City_Mall_taxi_stand_night_January_2025_R12S.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Cropped 180 pixels from bottom to remove camera date/time imprint; JPEG re-encoded at quality 95. Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 902
-        },
-        {
-          "type": "spot",
-          "time": "18:30",
-          "name": "晚餐・福州園",
-          "image": "images/okinawa/b-fukushuen.jpg",
-          "intro": "手冊安排：魚＆日式南蠻炸雞套餐，晚餐包含於行程。",
-          "map": {
-            "keyword": "福州園 那覇",
-            "city": "沖繩"
-          },
-          "imageCaption": "那覇福州園實景：中式園林的龍柱與庭園景觀，並非晚餐或餐廳照片。",
-          "imageAlt": "那覇福州園實景：中式園林的龍柱與庭園景觀，並非晚餐或餐廳照片。",
-          "imageCredit": "LordAmeth",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_pillars_at_Fukushuen.JPG",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 960,
-          "imageHeight": 1280
-        },
-        {
-          "type": "spot",
-          "time": "20:00",
-          "name": "飯店入住",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "四晚皆住宿於 Daiwa Roynet Hotel Naha Omoromachi 那霸歌町大和ROYNET飯店。辦理入住後休息。",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        }
-      ],
-      "tips": "早餐、午餐自理；晚餐包含。日本比台灣快 1 小時，集合與台中起飛時間已明確標示台灣時間。行程為手冊參考，依導遊、天候與交通調整。預估時刻為日本時間，時間僅供參考，不是手冊原訂時刻或即時路況；實際依導遊通知或自由活動安排調整。",
-      "transport": "依旅行社安排移動；各段車程及未列出的集合時刻請以導遊現場通知為準。"
+     "type": "spot",
+     "time": "15:15",
+     "timeEstimated": true,
+     "timeLabel": "預估台灣 14:15（韓國 15:15，時間僅供參考）",
+     "name": "台中清泉崗機場集合",
+     "intro": "領隊於機場協助辦理登機。集合時間為依航班推估，正式時間以說明會與領隊通知為準。",
+     "image": "images/busan/taichung-airport.jpg",
+     "imageCaption": "台中國際機場第二航廈內部（2025 年）",
+     "imageAlt": "台中國際機場第二航廈內部（2025 年）",
+     "imageCredit": "Saimmx / Wikimedia Commons / CC0 1.0",
+     "imageLicense": "CC0 1.0",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:20250808_150839_Taichung_Airport_T2_terminal.jpg",
+     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "imageRepresentative": false,
+     "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "台中國際機場",
+      "city": "台中"
+     }
     },
     {
-      "day": 2,
-      "date": "2026-10-06",
-      "weekday": "二",
-      "title": "古宇利島・海洋博公園・美麗海水族館",
-      "items": [
-        {
-          "type": "spot",
-          "time": "09:00",
-          "name": "飯店出發",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "享用飯店早餐後出發，前往許田道之驛。",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "10:15",
-          "timeEstimated": true,
-          "name": "許田道之驛",
-          "image": "images/okinawa/b-kyoda.jpg",
-          "intro": "飯店出發後的首站；手冊未列獨立抵達時間。",
-          "timeLabel": "預估10:15（時間僅供參考）",
-          "map": {
-            "keyword": "道の駅 許田",
-            "city": "沖繩"
-          },
-          "imageCaption": "道の駅許田實景，沖繩名護市。",
-          "imageAlt": "道の駅許田實景，沖繩名護市。",
-          "imageCredit": "Kugel~commonswiki",
-          "imageLicense": "CC BY-SA 4.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Michinoeki_Kyoda_202108_01.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 960,
-          "imageHeight": 640
-        },
-        {
-          "type": "spot",
-          "time": "11:15",
-          "timeEstimated": true,
-          "name": "古宇利島・心形岩",
-          "image": "images/okinawa/b-kouri-heart-rock.jpg",
-          "intro": "上午前往古宇利島與心形岩，時間以現場安排為準。",
-          "timeLabel": "預估11:15（時間僅供參考）",
-          "map": {
-            "keyword": "古宇利島 ハートロック",
-            "city": "沖繩"
-          },
-          "imageCaption": "古宇利島ティーヌ浜的ハートロック心形岩實景。",
-          "imageAlt": "古宇利島ティーヌ浜的ハートロック心形岩實景。",
-          "imageCredit": "Kugel~commonswiki",
-          "imageLicense": "CC BY-SA 4.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Heart-shaped_rocks_at_Kouri_Island_202006.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 960,
-          "imageHeight": 640
-        },
-        {
-          "type": "spot",
-          "time": "12:00",
-          "timeEstimated": true,
-          "name": "古宇利島蝦蝦飯專門店",
-          "image": "images/okinawa/b-garlic-shrimp-representative.jpg",
-          "intro": "手冊列為停留點；不是本日包含的午餐，午餐安排為海洋博公園 INO 自助餐。",
-          "timeLabel": "預估12:00（時間僅供參考）",
-          "map": {
-            "keyword": "古宇利島 蝦蝦飯",
-            "city": "沖繩"
-          },
-          "imageCaption": "【代表性餐點照片，非古宇利島蝦蝦飯店家】夏威夷 Haleiwa 的奶油蒜香蝦飯，用作相關蒜香蝦飯料理示意。",
-          "imageAlt": "【代表性餐點照片，非古宇利島蝦蝦飯店家】夏威夷 Haleiwa 的奶油蒜香蝦飯，用作相關蒜香蝦飯料理示意。",
-          "imageCredit": "Zheng Zhou",
-          "imageLicense": "CC BY-SA 4.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Butter_Garlic_Shrimp_(with_rice),_Haleiwa,_Hawaii.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "imageRepresentative": true,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 960,
-          "imageHeight": 720
-        },
-        {
-          "type": "spot",
-          "time": "13:00",
-          "name": "午餐・海洋博公園 INO 自助餐",
-          "image": "images/okinawa/b-ocean-expo-park.jpg",
-          "intro": "手冊安排的包含午餐：海洋博公園 INO 自助餐。",
-          "map": {
-            "keyword": "海洋博公園 INO",
-            "city": "沖繩"
-          },
-          "imageCaption": "【園區環境照片，非 INO 餐廳內景】沖繩海洋博公園實景，作為 INO 所在園區的環境介紹。",
-          "imageAlt": "【園區環境照片，非 INO 餐廳內景】沖繩海洋博公園實景，作為 INO 所在園區的環境介紹。",
-          "imageCredit": "Abasaa",
-          "imageLicense": "Public domain (author release)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ocean_Expo_Park.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": true,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 960,
-          "imageHeight": 720
-        },
-        {
-          "type": "spot",
-          "time": "14:00",
-          "timeEstimated": true,
-          "name": "美麗海水族館",
-          "image": "images/okinawa/b-churaumi-whale-shark.jpg",
-          "intro": "午後參觀美麗海水族館，門票已安排；入館與集合時間由導遊確認。",
-          "timeLabel": "預估14:00（時間僅供參考）",
-          "map": {
-            "keyword": "沖縄美ら海水族館",
-            "city": "沖繩"
-          },
-          "imageCaption": "沖縄美ら海水族館內鯨鯊與水槽實景。",
-          "imageAlt": "沖縄美ら海水族館內鯨鯊與水槽實景。",
-          "imageCredit": "pelican from Tokyo, Japan",
-          "imageLicense": "CC BY-SA 2.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Whale_Shark_-_Churaumi_aquarium,_Okinawa,_Japan.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 960,
-          "imageHeight": 643
-        },
-        {
-          "type": "spot",
-          "time": "18:00",
-          "name": "晚餐・EBISU 阿古豬涮涮鍋放題",
-          "image": "images/okinawa/c-shabu-shabu.jpg",
-          "intro": "手冊安排：EBISU 阿古豬涮涮鍋放題；未指定分店，請依導遊安排。",
-          "map": {
-            "keyword": "EBISU あぐー 沖縄",
-            "city": "沖繩"
-          },
-          "imageCaption": "涮涮鍋示意，非指定餐廳照片（京都牛肉涮涮鍋，非 EBISU 或阿古豬）",
-          "imageAlt": "涮涮鍋示意，非指定餐廳照片（京都牛肉涮涮鍋，非 EBISU 或阿古豬）",
-          "imageCredit": "jimg944 / Wikimedia Commons",
-          "imageLicense": "CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Shabu-shabu-01.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "imageRepresentative": true,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "19:30",
-          "name": "返回飯店",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "返回那霸歌町大和ROYNET飯店休息。",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        }
-      ],
-      "tips": "早餐為飯店早餐，午餐為 INO 自助餐，晚餐為 EBISU 阿古豬涮涮鍋放題。水族館門票已安排；行程依當地確認、天候與交通調整。預估時刻為日本時間，時間僅供參考，不是手冊原訂時刻或即時路況；實際依導遊通知或自由活動安排調整。",
-      "transport": "跟隨旅行社安排；未列出的車程、到達及集合時間由導遊確認。"
+     "type": "spot",
+     "time": "17:15",
+     "timeLabel": "台灣 16:15（韓國 17:15）",
+     "name": "LJ586 台中起飛",
+     "intro": "真航空 LJ586：台中 RMQ 16:15（台灣時間）起飛，預計 19:35（韓國時間）抵達釜山 PUS。非即時航班狀態。",
+     "image": "images/busan/taichung-airport.jpg",
+     "imageCaption": "台中國際機場第二航廈內部（2025 年）",
+     "imageAlt": "台中國際機場第二航廈內部（2025 年）",
+     "imageCredit": "Saimmx / Wikimedia Commons / CC0 1.0",
+     "imageLicense": "CC0 1.0",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:20250808_150839_Taichung_Airport_T2_terminal.jpg",
+     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "imageRepresentative": false,
+     "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "台中國際機場",
+      "city": "台中"
+     }
     },
     {
-      "day": 3,
-      "date": "2026-10-07",
-      "weekday": "三",
-      "title": "達磨寺・來客夢・美國村・青洞浮潛",
-      "items": [
-        {
-          "type": "spot",
-          "time": "08:30",
-          "name": "飯店出發",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "飯店早餐後出發。",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "09:00",
-          "name": "西來院達磨寺",
-          "image": "images/okinawa/c-sairai-in.jpg",
-          "intro": "手冊安排參訪西來院達磨寺。",
-          "map": {
-            "keyword": "西来院 達磨寺 沖縄",
-            "city": "沖繩"
-          },
-          "imageCaption": "那霸西來院（達磨寺）實景",
-          "imageAlt": "那霸西來院（達磨寺）實景",
-          "imageCredit": "運動会プロテインパワー / Wikimedia Commons",
-          "imageLicense": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sairai-in,_Naha.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "10:00",
-          "timeEstimated": true,
-          "name": "永旺夢樂城沖繩來客夢",
-          "image": "images/okinawa/c-aeon-rycom.jpg",
-          "intro": "上午接續前往來客夢，實際停留時間以導遊通知為準。",
-          "timeLabel": "預估10:00（時間僅供參考）",
-          "map": {
-            "keyword": "イオンモール沖縄ライカム",
-            "city": "沖繩"
-          },
-          "imageCaption": "永旺夢樂城沖繩來客夢入口實景",
-          "imageAlt": "永旺夢樂城沖繩來客夢入口實景",
-          "imageCredit": "Kugel~commonswiki / Wikimedia Commons",
-          "imageLicense": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:AEON_Mall_Okinawa_Rycom_01.JPG",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "12:15",
-          "timeEstimated": true,
-          "name": "美國村・琉球工房",
-          "image": "images/okinawa/c-american-village.jpg",
-          "intro": "接續前往美國村與琉球工房，午餐自理。未參加浮潛者留在美國村。",
-          "timeLabel": "預估12:15（時間僅供參考）",
-          "map": {
-            "keyword": "美浜アメリカンビレッジ 琉球工房",
-            "city": "沖繩"
-          },
-          "imageCaption": "美浜美國村街區實景，非琉球工房店內照片（攝於 2011 年）",
-          "imageAlt": "美浜美國村街區實景，非琉球工房店內照片（攝於 2011 年）",
-          "imageCredit": "Abasaa / Wikimedia Commons",
-          "imageLicense": "Public domain",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mihama_Town_Resort_American_Village_1.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": true,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "14:00",
-          "name": "青洞浮潛（參加者 7 名）",
-          "image": "images/okinawa/c-cape-maeda.jpg",
-          "intro": "手冊列浮潛參加者 7 名，並不代表全團人數。活動須依天候與教練判斷；未參加者留在美國村。請帶泳裝、毛巾與防滑涼鞋。",
-          "map": {
-            "keyword": "沖縄 青の洞窟",
-            "city": "沖繩"
-          },
-          "imageCaption": "沖繩真榮田岬、青洞周邊景色，非洞內或水下照片",
-          "imageAlt": "沖繩真榮田岬、青洞周邊景色，非洞內或水下照片",
-          "imageCredit": "Arichika Taniguchi / Wikimedia Commons",
-          "imageLicense": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%9C%9F%E6%A0%84%E7%94%B0%E5%B2%AC_-_panoramio.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": true,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 193
-        },
-        {
-          "type": "spot",
-          "time": "16:30",
-          "name": "浮潛預計結束",
-          "image": "images/okinawa/c-cape-maeda.jpg",
-          "intro": "手冊預計 16:30 結束，實際依天候與教練安排；不是保證結束時間。",
-          "timeLabel": "預計 16:30（依天候／教練調整）",
-          "map": {
-            "keyword": "沖縄 青の洞窟",
-            "city": "沖繩"
-          },
-          "imageCaption": "沖繩真榮田岬、青洞周邊景色，非洞內或水下照片",
-          "imageAlt": "沖繩真榮田岬、青洞周邊景色，非洞內或水下照片",
-          "imageCredit": "Arichika Taniguchi / Wikimedia Commons",
-          "imageLicense": "CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%9C%9F%E6%A0%84%E7%94%B0%E5%B2%AC_-_panoramio.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": true,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 193
-        },
-        {
-          "type": "spot",
-          "time": "17:00",
-          "timeEstimated": true,
-          "name": "返回美國村接未參加者",
-          "image": "images/okinawa/c-american-village.jpg",
-          "intro": "浮潛之後返回美國村，接回未參加浮潛的同行者；集合時間請依現場通知。",
-          "timeLabel": "預估17:00（時間僅供參考）",
-          "map": {
-            "keyword": "美浜アメリカンビレッジ",
-            "city": "沖繩"
-          },
-          "imageCaption": "美浜美國村街區實景（攝於 2011 年）",
-          "imageAlt": "美浜美國村街區實景（攝於 2011 年）",
-          "imageCredit": "Abasaa / Wikimedia Commons",
-          "imageLicense": "Public domain",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mihama_Town_Resort_American_Village_1.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "18:00",
-          "name": "返回飯店",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "手冊安排先返回飯店。",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "18:30",
-          "name": "晚餐・五苑烤肉放題",
-          "image": "images/okinawa/d-yakiniku-food.jpg",
-          "intro": "晚餐為五苑烤肉放題；餐後遊覽車服務結束，需自行返回飯店。未指定餐廳分店。",
-          "map": {
-            "keyword": "焼肉 五苑 沖縄",
-            "city": "沖繩"
-          },
-          "imageCaption": "燒肉餐點示意，非指定分店",
-          "imageAlt": "燒肉餐點示意，非指定分店",
-          "imageCredit": "Hajime NAKANO / Wikimedia Commons (originally Flickr), CC BY 2.0; unchanged",
-          "imageLicense": "CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yakiniku_meat.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-          "imageRepresentative": true,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 640,
-          "imageHeight": 480
-        },
-        {
-          "type": "spot",
-          "time": "20:30",
-          "timeEstimated": true,
-          "name": "餐後自行返回飯店",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "遊覽車服務於晚餐後結束；請自行安排回飯店交通，並確認同行者都已安全返回。",
-          "timeLabel": "預估20:30（時間僅供參考）",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        }
-      ],
-      "tips": "早餐為飯店早餐；午餐自理；晚餐為五苑烤肉放題。浮潛有天候限制，未參加者留在美國村；參加者人數不等於全團人數。預估時刻為日本時間，時間僅供參考，不是手冊原訂時刻或即時路況；實際依導遊通知或自由活動安排調整。",
-      "transport": "白天依旅行社安排。晚餐後遊覽車結束，自行返回飯店；不推定車程或費用。"
+     "type": "spot",
+     "time": "19:35",
+     "timeLabel": "韓國 19:35",
+     "name": "抵達釜山金海機場",
+     "intro": "辦理入境、領取行李後與領隊會合，搭遊覽車前往飯店。",
+     "image": "images/busan/gimhae-airport.jpg",
+     "imageCaption": "釜山金海國際機場",
+     "imageAlt": "釜山金海國際機場",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "김해국제공항",
+      "city": "釜山"
+     }
     },
     {
-      "day": 4,
-      "date": "2026-10-08",
-      "weekday": "四",
-      "title": "全日自由活動・自選散策（非固定行程）",
-      "items": [
-        {
-          "type": "spot",
-          "time": "08:00",
-          "timeEstimated": true,
-          "name": "飯店早餐・自由活動",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "本日全日自由活動，無團體旅遊車。飯店早餐包含；午餐與晚餐自理。",
-          "timeLabel": "預估08:00（時間僅供參考）",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "10:00",
-          "timeEstimated": true,
-          "name": "建議選項・國際通與市場本通",
-          "image": "images/okinawa/d-kokusai-street.jpg",
-          "intro": "僅為手冊自選建議，不是已確認的團體景點或必走順序。預估時段僅供規劃，交通、停留與用餐自行安排。",
-          "timeLabel": "預估10:00（時間僅供參考）",
-          "map": {
-            "keyword": "国際通り 市場本通り 那覇",
-            "city": "沖繩"
-          },
-          "imageCaption": "那霸國際通街景（2009 年照片；非市場本通內部）",
-          "imageAlt": "那霸國際通街景（2009 年照片；非市場本通內部）",
-          "imageCredit": "663highland / Wikimedia Commons, CC BY 2.5; Wikimedia 1280px thumbnail, no crop",
-          "imageLicense": "CC BY 2.5 — https://creativecommons.org/licenses/by/2.5/",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Kokusai-dori02ss3200.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.5/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 853
-        },
-        {
-          "type": "spot",
-          "time": "13:30",
-          "timeEstimated": true,
-          "name": "建議選項・新都心與 DFS",
-          "image": "images/okinawa/d-dfs-okinawa.jpg",
-          "intro": "僅為自由活動建議，非固定行程；可依興趣選擇，預估時段不代表已安排參訪或購物。",
-          "timeLabel": "預估13:30（時間僅供參考）",
-          "map": {
-            "keyword": "DFS 沖縄 那覇 新都心",
-            "city": "沖繩"
-          },
-          "imageCaption": "那霸新都心 DFS／T Galleria 沖繩建築外觀（2008 年照片，非機場免稅店）",
-          "imageAlt": "那霸新都心 DFS／T Galleria 沖繩建築外觀（2008 年照片，非機場免稅店）",
-          "imageCredit": "Taisyo / Wikimedia Commons, CC BY-SA 3.0; original photograph, unchanged",
-          "imageLicense": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:DFS_GALLERIA_OKINAWA01.JPG",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "15:30",
-          "timeEstimated": true,
-          "name": "建議選項・ASHIBINAA Outlet",
-          "image": "images/okinawa/d-ashibinaa-outlet.jpg",
-          "intro": "位於豐見城，屬自選備選，可替代市區下午活動；不必全走，並非 DFS 後必走行程。預估時段僅供規劃，交通與時間自行安排。",
-          "timeLabel": "預估15:30（時間僅供參考）",
-          "map": {
-            "keyword": "沖縄アウトレットモール あしびなー 豊見城",
-            "city": "沖繩"
-          },
-          "imageCaption": "豐見城市沖繩 Outlet Mall Ashibinaa（あしびなー）實景（2009 年照片）",
-          "imageAlt": "豐見城市沖繩 Outlet Mall Ashibinaa（あしびなー）實景（2009 年照片）",
-          "imageCredit": "Abasaa (あばさー) / Wikimedia Commons; public domain; unchanged",
-          "imageLicense": "Public domain (PD-self), worldwide release by copyright holder",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Okinawa_Outlet_Mall_Ashibinaa.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1024,
-          "imageHeight": 768
-        }
-      ],
-      "tips": "無團體旅遊車；飯店早餐包含，午餐與晚餐自理。以上僅為建議，非固定路線。攜帶飯店卡、手機與日圓，結伴並以單軌電車或計程車安全返店。預估時刻為日本時間，時間僅供參考，不是手冊原訂時刻或即時路況；實際依導遊通知或自由活動安排調整。",
-      "transport": "自行安排單軌電車、計程車等交通；請先確認目的地與回程方式，票價及車資以現場為準。"
+     "type": "spot",
+     "time": "21:00",
+     "timeEstimated": true,
+     "timeLabel": "預估21:00（時間僅供參考）",
+     "name": "入住飯店（四選一，說明會確認）",
+     "intro": "前三晚住釜山 GNB／釜山 CONNECT／西面 CENTRAL7／海雲台 SONOMOON 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。",
+     "image": "images/busan/hotel-night.jpg",
+     "imageCaption": "示意：海雲台海水浴場（前三晚飯店四選一，非指定飯店）",
+     "imageAlt": "示意：海雲台海水浴場（前三晚飯店四選一，非指定飯店）",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Haeundae_Beach",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Haeundae_Beach",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 815
     },
     {
-      "day": 5,
-      "date": "2026-10-09",
-      "weekday": "五",
-      "title": "退房・那霸機場・返回台中",
-      "items": [
-        {
-          "type": "spot",
-          "time": "10:50",
-          "name": "完成退房・大廳集合",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "請先完成退房，攜帶所有行李至大廳集合。",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "11:00",
-          "name": "飯店出發",
-          "image": "images/okinawa/a-daiwa-naha-omoromachi.jpg",
-          "intro": "依手冊安排離開飯店，前往那霸機場。",
-          "map": {
-            "keyword": "〒900-0006 沖縄県那覇市おもろまち1-1-12",
-            "city": "沖繩"
-          },
-          "imageCaption": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageAlt": "Daiwa Roynet Hotel Naha Omoromachi 飯店建築外觀（2017 年；非 Premier 分館）",
-          "imageCredit": "Abasaa / あばさー / Wikimedia Commons / Public domain (PD-self)",
-          "imageLicense": "Public domain (PD-self)",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Daiwa_Roynet_Hotel_Naha_Omoromachi.JPG",
-          "imageLicenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "11:30",
-          "name": "抵達那霸機場",
-          "image": "images/okinawa/a-naha-airport.jpg",
-          "intro": "準備辦理中華航空 CI311 登機手續。",
-          "map": {
-            "keyword": "那覇空港",
-            "city": "沖繩"
-          },
-          "imageCaption": "那覇空港國內線離境大廳（2011 年）",
-          "imageAlt": "那覇空港國內線離境大廳（2011 年）",
-          "imageCredit": "Mk2010 / Wikimedia Commons / CC BY-SA 3.0",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naha_Airport_Departure_Lobby.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "13:40",
-          "name": "CI311 那霸起飛",
-          "image": "images/okinawa/a-naha-airport.jpg",
-          "intro": "中華航空 CI311：OKA 那霸 13:40（日本時間）起飛，RMQ 台中 14:10（台灣時間）抵達。",
-          "timeLabel": "日本 13:40",
-          "map": {
-            "keyword": "那覇空港",
-            "city": "沖繩"
-          },
-          "imageCaption": "那覇空港國內線離境大廳（2011 年）",
-          "imageAlt": "那覇空港國內線離境大廳（2011 年）",
-          "imageCredit": "Mk2010 / Wikimedia Commons / CC BY-SA 3.0",
-          "imageLicense": "CC BY-SA 3.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naha_Airport_Departure_Lobby.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        },
-        {
-          "type": "spot",
-          "time": "15:10",
-          "name": "CI311 抵達台中",
-          "image": "images/okinawa/a-taichung-t2.jpg",
-          "intro": "台中抵達為台灣 14:10，換算日本時間 15:10；網站時間判斷使用日本時間。",
-          "timeLabel": "台灣 14:10（日本 15:10）",
-          "map": {
-            "keyword": "台中國際機場",
-            "city": "台中"
-          },
-          "imageCaption": "台中國際機場第二航廈內部（2025 年；與第二航廈項目共用同一張實景照片）",
-          "imageAlt": "台中國際機場第二航廈內部（2025 年；與第二航廈項目共用同一張實景照片）",
-          "imageCredit": "Saimmx / Wikimedia Commons / CC0 1.0",
-          "imageLicense": "CC0 1.0",
-          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:20250808_150839_Taichung_Airport_T2_terminal.jpg",
-          "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-          "imageRepresentative": false,
-          "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
-          "imageWidth": 1280,
-          "imageHeight": 960
-        }
-      ],
-      "tips": "早餐為飯店早餐；午餐依航空公司安排。退房時確認所有行李與證件，航班時刻以航空公司及現場通知為準。",
-      "transport": "飯店至那霸機場依旅行社安排；11:00 出發、11:30 到機場是手冊行程時刻，不延伸推定其他車程。"
+     "type": "spot",
+     "time": "21:30",
+     "timeEstimated": true,
+     "timeLabel": "預估21:30（時間僅供參考）",
+     "name": "特別安排：宵夜炸雞＋飲料",
+     "intro": "每房一份炸雞＋飲料，恕不指定品牌，品牌與口味以實際提供為準。",
+     "image": "images/busan/fried-chicken.jpg",
+     "imageCaption": "示意：韓式炸雞（品牌不指定）",
+     "imageAlt": "示意：韓式炸雞（品牌不指定）",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Korean_fried_chicken",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Korean_fried_chicken",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 689
     }
-  ],
-  "info": {
-    "source": "京王國際旅行社《沖繩悠遊5日》旅遊手冊（2026-10-05 至 2026-10-09）；僅保留公開行程與實用資訊，敏感名單及分房資料不公開。",
-    "transportTable": [
-      {
-        "from": "Day 1–2",
-        "method": "旅行社安排交通",
-        "cost": "依團體安排",
-        "note": "未列車程不推定；請依導遊確認。"
-      },
-      {
-        "from": "Day 3 白天至晚餐",
-        "method": "旅行社安排交通",
-        "cost": "依團體安排",
-        "note": "餐後遊覽車服務結束，自行回飯店。"
-      },
-      {
-        "from": "Day 4 自由活動",
-        "method": "單軌電車／計程車等自選",
-        "cost": "自理・現場確認",
-        "note": "全日無團體旅遊車，建議景點非固定行程。"
-      },
-      {
-        "from": "Day 5 飯店 → 那霸機場",
-        "method": "旅行社安排交通",
-        "cost": "依團體安排",
-        "note": "11:00 飯店出發，11:30 那霸機場。"
-      }
-    ],
-    "budgetTitle": "餐食安排・自理項目（不推估金額）",
-    "budget": [
-      {
-        "item": "Day 1 餐食",
-        "perPerson": "早餐／午餐自理",
-        "note": "晚餐包含：福州園魚＆日式南蠻炸雞套餐。"
-      },
-      {
-        "item": "Day 2 餐食",
-        "perPerson": "依手冊安排",
-        "note": "飯店早餐；INO 自助午餐；EBISU 阿古豬涮涮鍋放題。蝦蝦飯為停留點，不另列為包含午餐。"
-      },
-      {
-        "item": "Day 3 餐食",
-        "perPerson": "午餐自理",
-        "note": "飯店早餐；晚餐五苑烤肉放題。"
-      },
-      {
-        "item": "Day 4 餐食",
-        "perPerson": "午餐／晚餐自理",
-        "note": "飯店早餐包含；自由活動交通與購物自理。"
-      },
-      {
-        "item": "Day 5 餐食",
-        "perPerson": "午餐依航空安排",
-        "note": "飯店早餐。"
-      },
-      {
-        "item": "其他自理項目",
-        "perPerson": "依實際使用",
-        "note": "洗衣、迷你吧、個人購物與自行交通；手冊未提供可公開的每人預算。"
-      }
-    ],
-    "checklist": [
-      "護照正本；Visit Japan Web QR 預先截圖、離線保存。",
-      "手冊行李參考：中華航空托運 1 件 23kg，三邊合計 158cm；實際依機票與航空公司規則。",
-      "手冊手提行李參考：1 件 7kg、56×36×23cm，另個人物品 40×30×15cm；實際依機票與航空公司規則。",
-      "行動電源、備用鋰電池僅限隨身攜帶；容量及其他限制請向航空公司確認。",
-      "隨身液體以每瓶不超過 100ml、透明夾鏈袋收納；實際安檢規則以機場公告為準。",
-      "浮潛用品：泳裝、毛巾、防滑涼鞋；活動以天候與教練判斷為準。",
-      "日本使用日圓、100V 與 A 型插頭；確認充電器支援 100–240V。",
-      "飯店卡、手機、日圓與個人常備用品；自由活動結伴並確認回程。"
-    ],
-    "transportGuideTitle": "自由活動・返店交通提醒",
-    "didiGuide": [
-      "Day 4 無團體旅遊車，單軌電車／計程車等交通自行安排；不提供未核實的班次或車資。",
-      "Day 3 晚餐後遊覽車服務結束，需自行返回飯店。",
-      "返店時可出示飯店卡或地址：Daiwa Roynet Hotel Naha Omoromachi 那霸歌町大和ROYNET飯店，〒900-0006 沖繩縣那霸市歌町1-1-12。",
-      "以 Google Maps 搜尋地點；地圖為關鍵字搜尋，請確認名稱與正確分店，餐廳分店以導遊通知為準。"
-    ],
-    "notesTitle": "沖繩旅遊注意事項・手冊參考",
-    "notes": [
-      "行程依京王國際旅行社旅遊手冊整理，僅為參考；導遊、當地確認、天候、交通與航班通知優先。未列精確時刻的項目不推定時間。",
-      "日本 UTC+9，比台灣 UTC+8 快 1 小時。網站判斷採日本時間；台中集合、起飛與返台抵達另標台灣時間。",
-      "四晚住宿：Daiwa Roynet Hotel Naha Omoromachi 那霸歌町大和ROYNET飯店；〒900-0006 沖繩縣那霸市歌町1-1-12。飯店公開電話：098-862-4555。",
-      "飯店客房、走廊與電梯禁菸；大廳 9F 指定吸菸室位置及使用方式依現場標示。洗衣與迷你吧自付。",
-      "手冊 10 月氣候參考約 19–31°C，不是當日天氣預報；出發前確認實際天候。",
-      "緊急電話：警察 110；消防／救護 119。",
-      "勿攜帶禁止入境的肉類、水果或植物；實際檢疫要求以官方公告為準。",
-      "免稅制度僅為手冊 2026 年 10 月參考（手冊提及 11 月 1 日新制度）；未核實最新政策，請以日本官方與店家公告為準。",
-      "自由活動攜帶飯店卡、手機與日圓，結伴並透過單軌電車或計程車安全返店。",
-      "資料來源：京王國際旅行社《沖繩悠遊5日》旅遊手冊；不公開旅客名單、私人聯絡方式或房間分配。"
-    ],
-    "apps": [
-      {
-        "name": "Google Maps",
-        "use": "目的地關鍵字搜尋、交通與返店路線；確認現場與分店。"
-      },
-      {
-        "name": "Visit Japan Web",
-        "use": "入境資料與 QR 準備；預先截圖供離線備用。"
-      }
-    ]
+   ],
+   "tips": "第一天晚上才抵達，隨身帶好禦寒外套，下機就會冷。行程卡時間除航班外皆為預估。",
+   "transport": "台中清泉崗 → 釜山金海（真航空 LJ586）；抵達後搭團體遊覽車到飯店。"
+  },
+  {
+   "day": 2,
+   "date": "2027-01-26",
+   "weekday": "二",
+   "title": "天空膠囊列車・青沙浦燈塔・伊甸園滑雪・西面",
+   "items": [
+    {
+     "type": "spot",
+     "time": "09:30",
+     "timeEstimated": true,
+     "timeLabel": "預估09:30（時間僅供參考）",
+     "name": "海雲台藍線公園 天空膠囊列車",
+     "intro": "搭乘紅、黃、綠、藍四色單節車廂（含單程），沿海雲台海岸線行駛。遇天候不佳、公休或其他因素，改搭海雲台海岸列車替代。",
+     "image": "images/busan/sky-capsule.jpg",
+     "imageCaption": "海雲台藍線公園天空膠囊列車",
+     "imageAlt": "海雲台藍線公園天空膠囊列車",
+     "imageCredit": "來源：Wikimedia Commons 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg",
+     "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "해운대 블루라인파크 미포정거장",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "10:30",
+     "timeEstimated": true,
+     "timeLabel": "預估10:30（時間僅供參考）",
+     "name": "青沙浦紅白燈塔",
+     "intro": "青沙浦港邊一紅一白的雙燈塔，是韓劇與廣告常見的拍攝地。",
+     "image": "images/busan/sky-capsule.jpg",
+     "imageCaption": "周邊示意：藍線公園天空膠囊列車（往青沙浦方向），非燈塔實景",
+     "imageAlt": "周邊示意：藍線公園天空膠囊列車（往青沙浦方向），非燈塔實景",
+     "imageCredit": "來源：Wikimedia Commons 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg",
+     "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "청사포 쌍둥이 등대",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "12:30",
+     "timeEstimated": true,
+     "timeLabel": "預估12:30（時間僅供參考）",
+     "name": "伊甸園山谷滑雪場（午餐自理）",
+     "intro": "門票已含雪橇、雪杖、雪鞋（防風衣依原文）。雪場內午餐自理。需依雪場規定著裝，雪衣褲等配備可現場租借；若因天候關閉，改去釜山樂天世界遊樂園。",
+     "image": "images/busan/eden-valley.jpg",
+     "imageCaption": "示意：韓國滑雪場雪道（非伊甸園山谷實景）",
+     "imageAlt": "示意：韓國滑雪場雪道（非伊甸園山谷實景）",
+     "imageCredit": "來源：Wikimedia Commons 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ski_slopes_of_YongPyong_Resort,_2013-03-10.jpg",
+     "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Ski_slopes_of_YongPyong_Resort,_2013-03-10.jpg",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed; center-cropped to 4:3.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "에덴밸리리조트",
+      "city": "梁山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "18:00",
+     "timeEstimated": true,
+     "timeLabel": "預估18:00（時間僅供參考）",
+     "name": "西面鬧區",
+     "intro": "以「西面 1 號街」為中心，酒吧、咖啡館與美食街聚集，晚餐後回飯店休息。",
+     "image": "images/busan/seomyeon.jpg",
+     "imageCaption": "釜山西面鬧區夜景",
+     "imageAlt": "釜山西面鬧區夜景",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%A9%B4_(%EB%B6%80%EC%82%B0)",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EC%84%9C%EB%A9%B4_(%EB%B6%80%EC%82%B0)",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1200,
+     "imageHeight": 795,
+     "map": {
+      "keyword": "서면 1번가",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "18:30",
+     "timeEstimated": true,
+     "timeLabel": "預估18:30（時間僅供參考）",
+     "name": "晚餐：明倫進士韓式烤肉吃到飽（₩21,900）",
+     "intro": "團體包含餐。原文價格 ₩21,900 為餐廳參考價；分店由領隊安排。",
+     "image": "images/busan/korean-bbq.jpg",
+     "imageCaption": "示意：韓式烤肉（非指定餐廳）",
+     "imageAlt": "示意：韓式烤肉（非指定餐廳）",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Korean_barbecue",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Korean_barbecue",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 853
+    },
+    {
+     "type": "spot",
+     "time": "20:30",
+     "timeEstimated": true,
+     "timeLabel": "預估20:30（時間僅供參考）",
+     "name": "返回飯店",
+     "intro": "前三晚住釜山 GNB／釜山 CONNECT／西面 CENTRAL7／海雲台 SONOMOON 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。",
+     "image": "images/busan/hotel-night.jpg",
+     "imageCaption": "示意：海雲台海水浴場（前三晚飯店四選一，非指定飯店）",
+     "imageAlt": "示意：海雲台海水浴場（前三晚飯店四選一，非指定飯店）",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Haeundae_Beach",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Haeundae_Beach",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 815
+    }
+   ],
+   "tips": "滑雪場請自備禦寒衣物並穿球鞋。雪衣褲約 ₩25,000／套、護目鏡約 ₩15,000、安全帽約 ₩15,000 可租借；手套約 ₩25,000／雙只能購買。",
+   "transport": "全日團體遊覽車；天空膠囊列車含單程。"
+  },
+  {
+   "day": 3,
+   "date": "2027-01-27",
+   "weekday": "三",
+   "title": "梵魚寺・SPA LAND 汗蒸幕・樂天 Outlet",
+   "items": [
+    {
+     "type": "spot",
+     "time": "09:00",
+     "timeEstimated": true,
+     "timeLabel": "預估09:00（時間僅供參考）",
+     "name": "梵魚寺",
+     "intro": "678 年創建，與海印寺、通度寺並列嶺南三大寺廟，位於金井山東側山腰。寺院內請放低音量。",
+     "image": "images/busan/beomeosa.jpg",
+     "imageCaption": "梵魚寺",
+     "imageAlt": "梵魚寺",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Beomeosa",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Beomeosa",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 1006,
+     "map": {
+      "keyword": "범어사",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "11:30",
+     "timeEstimated": true,
+     "timeLabel": "預估11:30（時間僅供參考）",
+     "name": "午餐：馬鈴薯燉豬骨鍋（₩12,000）",
+     "intro": "團體包含餐。原文價格 ₩12,000 為參考價；餐廳由領隊安排。",
+     "image": "images/busan/gamjatang.jpg",
+     "imageCaption": "示意：馬鈴薯燉豬骨湯（非指定餐廳）",
+     "imageAlt": "示意：馬鈴薯燉豬骨湯（非指定餐廳）",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EA%B0%90%EC%9E%90%ED%83%95",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EA%B0%90%EC%9E%90%ED%83%95",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 854
+    },
+    {
+     "type": "spot",
+     "time": "13:00",
+     "timeEstimated": true,
+     "timeLabel": "預估13:00（時間僅供參考）",
+     "name": "新世界 SPA LAND 汗蒸幕",
+     "intro": "韓式汗蒸幕與天然溫泉。7 歲以下兒童不可進入（現場退費 ₩20,000／人），8–12 歲需同性別大人陪同。",
+     "image": "images/busan/spa-land.jpg",
+     "imageCaption": "周邊示意：Centum City 夜景（SPA LAND 位於新世界 Centum City 內）",
+     "imageAlt": "周邊示意：Centum City 夜景（SPA LAND 位於新世界 Centum City 內）",
+     "imageCredit": "來源：Wikimedia Commons 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center_and_Centum_City_Skyline_at_Night.jpg",
+     "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Busan_Cinema_Center_and_Centum_City_Skyline_at_Night.jpg",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 848,
+     "map": {
+      "keyword": "신세계 스파랜드 센텀시티",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "16:00",
+     "timeEstimated": true,
+     "timeLabel": "預估16:00（時間僅供參考）",
+     "name": "樂天 Outlet 東釜山店",
+     "intro": "位於東釜山 OSIRIA 園區，500 多個品牌，另有樂天超市與美食區。",
+     "image": "images/busan/lotte-outlet-dongbusan.jpg",
+     "imageCaption": "示意：樂天百貨外觀（非東釜山 Outlet 實景）",
+     "imageAlt": "示意：樂天百貨外觀（非東釜山 Outlet 實景）",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 853,
+     "map": {
+      "keyword": "롯데프리미엄아울렛 동부산점",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "18:30",
+     "timeEstimated": true,
+     "timeLabel": "預估18:30（時間僅供參考）",
+     "name": "晚餐：長腳蟹吃到飽＋蟹膏炒飯＋自助吧（₩39,000）",
+     "intro": "團體包含餐。原文價格 ₩39,000 為參考價；餐廳由領隊安排。",
+     "image": "images/busan/king-crab.jpg",
+     "imageCaption": "示意：帝王蟹（非指定餐廳）",
+     "imageAlt": "示意：帝王蟹（非指定餐廳）",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EC%99%95%EA%B2%8C",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EC%99%95%EA%B2%8C",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 872
+    },
+    {
+     "type": "spot",
+     "time": "20:30",
+     "timeEstimated": true,
+     "timeLabel": "預估20:30（時間僅供參考）",
+     "name": "返回飯店",
+     "intro": "前三晚住釜山 GNB／釜山 CONNECT／西面 CENTRAL7／海雲台 SONOMOON 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。",
+     "image": "images/busan/hotel-night.jpg",
+     "imageCaption": "示意：海雲台海水浴場（前三晚飯店四選一，非指定飯店）",
+     "imageAlt": "示意：海雲台海水浴場（前三晚飯店四選一，非指定飯店）",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Haeundae_Beach",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Haeundae_Beach",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 815
+    }
+   ],
+   "tips": "汗蒸幕可帶一套換洗衣物；7 歲以下兒童不可進入。Outlet 集合時間以領隊通知為準。",
+   "transport": "全日團體遊覽車。"
+  },
+  {
+   "day": 4,
+   "date": "2027-01-28",
+   "weekday": "四",
+   "title": "甘川洞・彩妝店・超市・國際市場與南浦洞",
+   "items": [
+    {
+     "type": "spot",
+     "time": "09:00",
+     "timeEstimated": true,
+     "timeLabel": "預估09:00（時間僅供參考）",
+     "name": "甘川洞彩繪村",
+     "intro": "山坡上的彩色階梯村落，被稱為「釜山的馬丘比丘」。坡道與階梯多，請穿好走的鞋。",
+     "image": "images/busan/gamcheon.jpg",
+     "imageCaption": "甘川洞文化村",
+     "imageAlt": "甘川洞文化村",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 747,
+     "map": {
+      "keyword": "감천문화마을",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "11:00",
+     "timeEstimated": true,
+     "timeLabel": "預估11:00（時間僅供參考）",
+     "name": "韓流彩妝保養品店",
+     "intro": "店家專人介紹與試用，可依需求自由選購；預計停留約 1～1.5 小時。",
+     "image": "images/busan/cosmetics-shop.jpg",
+     "imageCaption": "示意：韓國美妝店（非行程指定店家）",
+     "imageAlt": "示意：韓國美妝店（非行程指定店家）",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960
+    },
+    {
+     "type": "spot",
+     "time": "12:30",
+     "timeEstimated": true,
+     "timeLabel": "預估12:30（時間僅供參考）",
+     "name": "午餐：安東粉絲燉雞（₩12,000）",
+     "intro": "團體包含餐。原文價格 ₩12,000 為參考價；餐廳由領隊安排。",
+     "image": "images/busan/jjimdak.jpg",
+     "imageCaption": "示意：安東燉雞（非指定餐廳）",
+     "imageAlt": "示意：安東燉雞（非指定餐廳）",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%8F%99%EC%B0%9C%EB%8B%AD",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EC%95%88%EB%8F%99%EC%B0%9C%EB%8B%AD",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960
+    },
+    {
+     "type": "spot",
+     "time": "13:30",
+     "timeEstimated": true,
+     "timeLabel": "預估13:30（時間僅供參考）",
+     "name": "超市採購",
+     "intro": "韓式零食、泡麵、伴手禮一次買齊。",
+     "image": "images/busan/supermarket.jpg",
+     "imageCaption": "示意：韓國大型超市（非行程指定店家）",
+     "imageAlt": "示意：韓國大型超市（非行程指定店家）",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Emart",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Emart",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 720
+    },
+    {
+     "type": "spot",
+     "time": "14:30",
+     "timeEstimated": true,
+     "timeLabel": "預估14:30（時間僅供參考）",
+     "name": "國際市場",
+     "intro": "韓戰後形成的老市場，服飾、皮件、生活用品與小吃都有，價格比一般便宜。",
+     "image": "images/busan/gukje-market.jpg",
+     "imageCaption": "釜山國際市場",
+     "imageAlt": "釜山國際市場",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 960,
+     "imageHeight": 1280,
+     "map": {
+      "keyword": "국제시장",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "15:30",
+     "timeEstimated": true,
+     "timeLabel": "預估15:30（時間僅供參考）",
+     "name": "南浦洞・光復洞・BIFF 廣場（晚餐自理）",
+     "intro": "光復洞時裝街與 BIFF 國際電影廣場步行可到，可找侯孝賢導演的手印銅盤；晚餐自理，集合時間與地點以領隊通知為準。",
+     "image": "images/busan/biff-square.jpg",
+     "imageCaption": "南浦洞 BIFF 廣場",
+     "imageAlt": "南浦洞 BIFF 廣場",
+     "imageCredit": "來源：Wikimedia Commons 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg",
+     "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:BIFF_Square_in_Busan.jpg",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "BIFF광장",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "19:30",
+     "timeEstimated": true,
+     "timeLabel": "預估19:30（時間僅供參考）",
+     "name": "入住 釜山站 RAMADA ENCORE（升等一晚）",
+     "intro": "第四晚升等釜山站 RAMADA ENCORE 或同級，說明會確認。",
+     "image": "images/busan/ramada-encore-busan-station.jpg",
+     "imageCaption": "周邊示意：釜山站（RAMADA ENCORE 位於釜山站附近）",
+     "imageAlt": "周邊示意：釜山站（RAMADA ENCORE 位於釜山站附近）",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Busan_Station",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Busan_Station",
+     "imageRepresentative": true,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 720,
+     "map": {
+      "keyword": "부산광역시 동구 중앙대로196번길 10",
+      "city": "釜山"
+     }
+    }
+   ],
+   "tips": "晚餐自理，可在南浦洞、BIFF 廣場一帶吃路邊攤。購物後記得集合時間。",
+   "transport": "白天團體遊覽車；南浦洞一帶步行逛街，晚上依領隊安排回飯店。"
+  },
+  {
+   "day": 5,
+   "date": "2027-01-29",
+   "weekday": "五",
+   "title": "白淺灘文化村・金海機場・返回台中",
+   "items": [
+    {
+     "type": "spot",
+     "time": "09:00",
+     "timeEstimated": true,
+     "timeLabel": "預估09:00（時間僅供參考）",
+     "name": "白淺灘文化村",
+     "intro": "影島海岸邊的文化村，由韓戰難民聚落整修成藝術村，可看海景。",
+     "image": "images/busan/huinnyeoul.jpg",
+     "imageCaption": "白淺灘文化村",
+     "imageAlt": "白淺灘文化村",
+     "imageCredit": "來源：Wikipedia（ko） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "흰여울문화마을",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "11:30",
+     "timeEstimated": true,
+     "timeLabel": "預估11:30（時間僅供參考）",
+     "name": "抵達金海機場",
+     "intro": "領隊協助辦理出境與託運。",
+     "image": "images/busan/gimhae-airport.jpg",
+     "imageCaption": "釜山金海國際機場",
+     "imageAlt": "釜山金海國際機場",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "김해국제공항",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "14:00",
+     "timeLabel": "韓國 14:00（台灣 13:00）",
+     "name": "LJ585 釜山起飛",
+     "intro": "真航空 LJ585：釜山 PUS 14:00（韓國時間）起飛，預計台灣時間 15:15 抵達台中。機上套餐。非即時航班狀態。",
+     "image": "images/busan/gimhae-airport.jpg",
+     "imageCaption": "釜山金海國際機場",
+     "imageAlt": "釜山金海國際機場",
+     "imageCredit": "來源：Wikipedia（en） 條目圖片",
+     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+     "imageSourceUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+     "imageRepresentative": false,
+     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "김해국제공항",
+      "city": "釜山"
+     }
+    },
+    {
+     "type": "spot",
+     "time": "16:15",
+     "timeLabel": "台灣 15:15（韓國 16:15）",
+     "name": "抵達台中清泉崗機場",
+     "intro": "平安返抵台中，旅程結束。",
+     "image": "images/busan/taichung-airport.jpg",
+     "imageCaption": "台中國際機場第二航廈內部（2025 年）",
+     "imageAlt": "台中國際機場第二航廈內部（2025 年）",
+     "imageCredit": "Saimmx / Wikimedia Commons / CC0 1.0",
+     "imageLicense": "CC0 1.0",
+     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:20250808_150839_Taichung_Airport_T2_terminal.jpg",
+     "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "imageRepresentative": false,
+     "imageChanges": "None; original image downloaded unchanged Resized to maximum 1280 pixels and JPEG compressed for mobile display.",
+     "imageWidth": 1280,
+     "imageHeight": 960,
+     "map": {
+      "keyword": "台中國際機場",
+      "city": "台中"
+     }
+    }
+   ],
+   "tips": "早上退房前檢查護照、轉接插頭（返國時交還領隊）與充電器。",
+   "transport": "團體遊覽車 → 金海機場 → 真航空 LJ585。"
   }
+ ],
+ "info": {
+  "source": "東南旅遊 GFG0000037023 商品頁（1/25 出發團 SUPP41270125A）；正確行程、班機與飯店以行前說明會資料為準。",
+  "hotelsTitle": "飯店資訊（說明會確認）",
+  "costsTitle": "費用與小費",
+  "costs": [
+   {
+    "item": "團費",
+    "amount": "NT$21,888／人",
+    "note": "1/25 出發團，雙人房兩人一室計價；單人房另加房差。"
+   },
+   {
+    "item": "訂金",
+    "amount": "NT$10,000／人",
+    "note": "報名時支付，餘款依旅行社通知。"
+   },
+   {
+    "item": "服務小費（不含）",
+    "amount": "NT$300 × 5 天 = NT$1,500／人",
+    "note": "團費不含領隊、司機、導遊小費；原文建議每日合計 NT$300。"
+   },
+   {
+    "item": "贈品：5GB 網卡",
+    "amount": "每人一張",
+    "note": "限佔床旅客；另贈行李束帶、文件收納拉鍊袋各一。"
+   },
+   {
+    "item": "贈品：轉接插頭",
+    "amount": "每人一只（借用）",
+    "note": "響應環保，回國時交還領隊；嬰兒、僅機票旅客不適用。"
+   },
+   {
+    "item": "保險",
+    "amount": "已含",
+    "note": "旅行業責任保險 500 萬＋意外醫療 20 萬；生病不屬責任險理賠範圍。"
+   }
+  ],
+  "transportTable": [
+   {
+    "from": "Day 1 台中 → 釜山",
+    "method": "真航空 LJ586＋團體遊覽車",
+    "cost": "已含",
+    "note": "台中 16:15 起飛（台灣時間），釜山 19:35 抵達（韓國時間）。"
+   },
+   {
+    "from": "Day 2 海雲台・滑雪場・西面",
+    "method": "團體遊覽車＋天空膠囊列車",
+    "cost": "已含（列車單程）",
+    "note": "天候不佳改搭海雲台海岸列車。"
+   },
+   {
+    "from": "Day 3 梵魚寺・SPA LAND・Outlet",
+    "method": "團體遊覽車",
+    "cost": "已含",
+    "note": "依領隊安排順序。"
+   },
+   {
+    "from": "Day 4 甘川洞・南浦洞",
+    "method": "團體遊覽車＋步行",
+    "cost": "已含",
+    "note": "南浦洞一帶自由逛、晚餐自理；集合時間依領隊通知。"
+   },
+   {
+    "from": "Day 5 釜山 → 台中",
+    "method": "團體遊覽車＋真航空 LJ585",
+    "cost": "已含",
+    "note": "釜山 14:00 起飛（韓國時間），台中 15:15 抵達（台灣時間）。"
+   }
+  ],
+  "budgetTitle": "每日餐食（含價格為原文參考價）",
+  "budget": [
+   {
+    "item": "Day 1",
+    "perPerson": "宵夜：炸雞＋飲料",
+    "note": "每房一份，品牌不指定；機場前餐食自理。"
+   },
+   {
+    "item": "Day 2",
+    "perPerson": "晚餐 ₩21,900",
+    "note": "早：飯店｜午：雪場自理｜晚：明倫進士韓式烤肉吃到飽。"
+   },
+   {
+    "item": "Day 3",
+    "perPerson": "午 ₩12,000・晚 ₩39,000",
+    "note": "早：飯店｜午：馬鈴薯燉豬骨鍋｜晚：長腳蟹吃到飽＋蟹膏炒飯＋自助吧。"
+   },
+   {
+    "item": "Day 4",
+    "perPerson": "午 ₩12,000・晚自理",
+    "note": "早：飯店｜午：安東粉絲燉雞｜晚：方便逛街自理。"
+   },
+   {
+    "item": "Day 5",
+    "perPerson": "機上套餐",
+    "note": "早：飯店｜午：機上套餐。"
+   }
+  ],
+  "checklist": [
+   "護照正本（效期請自行確認）",
+   "禦寒外套、毛帽、圍巾；滑雪日穿球鞋或防水橡膠底鞋",
+   "防水手套（雪場手套只能購買，約 ₩25,000）",
+   "牙刷、牙膏、拖鞋（韓國飯店響應環保多不提供）",
+   "個人常備藥（避免攜帶粉狀藥物）",
+   "充電器、行動電源（隨身攜帶，不可託運）",
+   "汗蒸幕換洗衣物",
+   "韓元現金或可海外刷卡的信用卡"
+  ],
+  "transportGuideTitle": "自由活動・返飯店提醒",
+  "didiGuide": [
+   "Day 4 南浦洞、國際市場、BIFF 廣場一帶自由逛，晚餐自理；集合時間與地點以領隊通知為準。",
+   "搭計程車時，把「資訊」分頁或頁首飯店區的韓文地址給司機看。",
+   "前三晚飯店四選一，實際入住哪間以說明會資料為準；第四晚升等釜山站 RAMADA ENCORE。",
+   "地圖為 Google Maps 關鍵字搜尋；在韓國步行導航可改用 Naver Map。"
+  ],
+  "notesTitle": "釜山冬季注意事項",
+  "notes": [
+   "韓國 UTC+9，比台灣快 1 小時。網站時間以韓國時間判斷，航班另標台灣時間。",
+   "除航班外，行程卡時刻都是依航班推估的「預估」時間，僅供參考，實際依領隊、交通與天候調整。",
+   "1 月釜山白天約 7–10°C、早晚約 0–3°C，海邊風大體感更冷（非官方氣候資料，出發前請看韓國氣象廳預報）。",
+   "冬季路面可能結冰，請穿防滑鞋；皮鞋、高跟鞋不適合。",
+   "韓國電壓 220V／60Hz，插頭 C／F 型（兩圓腳）；台灣電器請確認支援 220V。",
+   "韓國渡假村房內多無吹風機，可向櫃台或領隊借用。",
+   "團費不含領隊、司機、導遊服務小費，原文建議每日合計 NT$300。",
+   "行程中安排一站韓流彩妝保養品店，可依需求自由選購。",
+   "行程順序可能依飯店與交通調整，以行前說明會或最後確認資料為準。"
+  ],
+  "apps": [
+   {
+    "name": "Google Maps",
+    "use": "景點關鍵字搜尋、叫車時給司機看地點。"
+   },
+   {
+    "name": "Naver Map",
+    "use": "韓國當地步行與大眾運輸導航較準。"
+   },
+   {
+    "name": "Papago",
+    "use": "韓文翻譯、拍照翻譯菜單。"
+   }
+  ],
+  "hotels": [
+   {
+    "key": "gnb",
+    "nights": "第 1–3 晚（1/25–1/27）四選一",
+    "name": "釜山 GNB 飯店｜GNB Hotel",
+    "status": "說明會確認",
+    "address": "부산광역시 중구 흑교로 19",
+    "phone": "+82-507-1330-5556",
+    "taxi": "지앤비호텔로 가 주세요. 주소는 부산광역시 중구 흑교로 19입니다.",
+    "taxiLang": "ko",
+    "source": "https://www.ktriptips.com/kor/stay/2509838",
+    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   },
+   {
+    "key": "connect",
+    "nights": "第 1–3 晚（1/25–1/27）四選一",
+    "name": "釜山 CONNECT 飯店｜Connect Busan Hotel & Residence",
+    "status": "說明會確認",
+    "address": "부산광역시 중구 대교로 115-1",
+    "phone": "+82-51-466-7890",
+    "taxi": "커넥트 호텔로 가 주세요. 주소는 부산광역시 중구 대교로 115-1입니다.",
+    "taxiLang": "ko",
+    "source": "https://mom-mom.net/travel/properties/64f80cf8acd3f742aa51bf38",
+    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   },
+   {
+    "key": "central7",
+    "nights": "第 1–3 晚（1/25–1/27）四選一",
+    "name": "西面 CENTRAL7 飯店｜Central Seven Hotel by Kwon Busan Seomyeon",
+    "status": "說明會確認",
+    "address": "부산광역시 부산진구 중앙대로 777",
+    "phone": "+82-51-930-1100",
+    "taxi": "센트럴세븐호텔로 가 주세요. 주소는 부산광역시 부산진구 중앙대로 777입니다.",
+    "taxiLang": "ko",
+    "source": "https://mom-mom.net/travel/properties/64f80bacacd3f742aa51a65e",
+    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   },
+   {
+    "key": "sonomoon",
+    "nights": "第 1–3 晚（1/25–1/27）四選一",
+    "name": "海雲台 SONOMOON（Sono Moon）｜Sono Moon Haeundae",
+    "status": "說明會確認",
+    "address": "부산광역시 해운대구 해운대해변로237번길 12",
+    "phone": "+82-51-772-7001",
+    "taxi": "소노문 해운대로 가 주세요. 주소는 부산광역시 해운대구 해운대해변로237번길 12입니다.",
+    "taxiLang": "ko",
+    "source": "https://www.ktriptips.com/kor/stay/3543041",
+    "homepage": "https://www.sonohotelsresorts.com",
+    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   },
+   {
+    "key": "ramada",
+    "nights": "第 4 晚（1/28）",
+    "name": "釜山站 RAMADA ENCORE｜Ramada Encore by Wyndham Busan Station",
+    "status": "升等一晚・說明會確認",
+    "address": "부산광역시 동구 중앙대로196번길 10",
+    "phone": "+82-51-922-0000",
+    "taxi": "라마다 앙코르 부산역으로 가 주세요. 주소는 부산광역시 동구 중앙대로196번길 10입니다.",
+    "taxiLang": "ko",
+    "source": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
+    "homepage": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
+    "note": "地址與電話來自飯店官網。"
+   }
+  ]
+ }
 }

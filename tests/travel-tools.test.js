@@ -20,13 +20,16 @@ test('public storage API persists only checkbox IDs and survives denied storage'
 test('hotel navigation targets its full address in directions rather than booking/search',()=>{
  const guide=JSON.parse(fs.readFileSync(path.join(root,'data/travel-guide.json'),'utf8'));
  const tool=api(); assert.equal(typeof tool.hotelNavigationUrl,'function');
- const url=new URL(tool.hotelNavigationUrl(guide.hotel));
+ assert.equal(tool.hotelList(guide).length,5);
+ for(const hotel of tool.hotelList(guide)){
+ const url=new URL(tool.hotelNavigationUrl(hotel));
  assert.equal(url.pathname,'/maps/dir/');assert.equal(url.searchParams.get('api'),'1');
- assert.equal(url.searchParams.get('destination'),guide.hotel.address);
+ assert.equal(url.searchParams.get('destination'),hotel.address);
  assert.equal(url.searchParams.get('travelmode'),'driving');assert.equal(url.searchParams.has('query'),false);
  const launch=require('../js/maps-launch.js').buildLaunch(url.href,{userAgent:'iPhone'});
- assert.equal(new URL(launch.appUrl).searchParams.get('daddr'),guide.hotel.address);
+ assert.equal(new URL(launch.appUrl).searchParams.get('daddr'),hotel.address);
  assert.equal(new URL(launch.appUrl).searchParams.get('q'),null);
+ }
 });
 let chromium,browserPath;
 if(process.env.PLAYWRIGHT_BROWSERS_PATH){try{({chromium}=require('/opt/data/home/.npm/_npx/e41f203b7505f1fb/node_modules/playwright'));const full=chromium.executablePath();const shell=full.replace('/chromium-','/chromium_headless_shell-').replace('/chrome-linux64/chrome','/chrome-headless-shell-linux64/chrome-headless-shell');browserPath=[process.env.CHROMIUM_PATH,full,shell].find(p=>p&&fs.existsSync(p));if(!browserPath)chromium=null;}catch(_){}}
@@ -47,11 +50,11 @@ test('standalone public fixture integrates hotel, five days, info and reload/cro
  const beforeToggle=await page.evaluate(()=>window.synced);
  await page.locator('#trip-hotel summary').click();
  await page.waitForFunction(before=>window.synced>before,beforeToggle);
- assert.match(await page.locator('#trip-hotel').innerText(),/098-862-4555/);
+ assert.match(await page.locator('#trip-hotel').innerText(),/\+82-51-922-0000/);
  const colors=await page.locator('#trip-hotel').evaluate(el=>({text:getComputedStyle(el).color,link:getComputedStyle(el.querySelector('.trip-actions a')).color,bg:getComputedStyle(el.querySelector('.trip-actions a')).backgroundColor}));
  assert.equal(colors.text,'rgb(255, 255, 255)');
- assert.equal(colors.link,'rgb(18, 77, 85)');
- assert.equal(colors.bg,'rgb(255, 253, 248)');
+ assert.equal(colors.link,'rgb(23, 58, 107)');
+ assert.equal(colors.bg,'rgb(255, 255, 255)');
  assert.ok(await page.evaluate(()=>window.synced>=2));
  for(let day=0;day<5;day++){
  await page.evaluate(day=>display(day),day); await page.waitForSelector('[data-trip-panel]');
@@ -61,13 +64,13 @@ test('standalone public fixture integrates hotel, five days, info and reload/cro
  assert.equal(await page.locator('[data-trip-panel] details').evaluate(el=>el.open),false);
  await page.locator('[data-trip-panel] summary').click();
  }
- assert.match(await page.locator('[data-trip-panel]').innerText(),/10:50.*11:00.*11:30/s);
+ assert.match(await page.locator('[data-trip-panel]').innerText(),/LJ585.*14:00.*15:15/s);
  await page.evaluate(()=>display(2));await page.waitForSelector('[data-trip-panel]');await page.locator('[data-trip-panel] summary').click();
- assert.match(await page.locator('[data-trip-panel]').innerText(),/7.*14:00.*16:30.*需向領隊確認.*18:30.*自行/s);
+ assert.match(await page.locator('[data-trip-panel]').innerText(),/7 歲以下.*不可進入/s);
  await page.evaluate(()=>display(3));await page.waitForSelector('[data-trip-panel]');await page.locator('[data-trip-panel] summary').click();
- assert.match(await page.locator('[data-trip-panel]').innerText(),/無.*旅遊車.*DFS.*Outlet/s);
+ assert.match(await page.locator('[data-trip-panel]').innerText(),/彩妝.*1～1\.5 小時.*晚餐自理/s);
  await page.evaluate(()=>display('info'));await page.waitForSelector('[data-trip-panel]');
- assert.match(await page.locator('[data-trip-panel]').innerText(),/110.*119.*050-3816-2787/s);
+ assert.match(await page.locator('[data-trip-panel]').innerText(),/112.*119.*1330/s);
  await page.locator('.checklist input').check();
  const second=await context.newPage();await second.goto('http://travel.test/');
  await second.evaluate(()=>display('info'));await second.waitForSelector('[data-trip-panel]');

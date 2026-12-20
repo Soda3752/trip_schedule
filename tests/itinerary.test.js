@@ -6,104 +6,80 @@ const root = path.join(__dirname, '..');
 const raw = fs.readFileSync(path.join(root, 'data/itinerary.json'), 'utf8');
 const data = JSON.parse(raw);
 
-test('handbook contains exactly five Okinawa dates and Japanese timezone', () => {
-  assert.match(data.meta.title, /沖繩/);
+test('itinerary contains exactly five Busan dates and Korean timezone', () => {
+  assert.equal(data.meta.title, '釜山冬戀 5 日');
   assert.equal(data.meta.timezone, '+09:00');
-  assert.deepEqual(data.days.map(d => d.date), ['2026-10-05','2026-10-06','2026-10-07','2026-10-08','2026-10-09']);
+  assert.equal(data.meta.clockName, '韓國');
+  assert.deepEqual(data.days.map(d => d.date), ['2027-01-25','2027-01-26','2027-01-27','2027-01-28','2027-01-29']);
+  assert.deepEqual(data.days.map(d => d.weekday), ['一','二','三','四','五']);
   assert.deepEqual(data.days.map(d => d.day), [1,2,3,4,5]);
   assert.equal(data.meta.people, undefined);
 });
 
-test('Okinawa itinerary excludes private details and Shanghai content', () => {
-  for (const text of ['上海','亞朵','滴滴','分房表']) {
+test('Busan itinerary excludes private details and old destination content', () => {
+  for (const text of ['上海','亞朵','滴滴','分房表','沖繩','那霸','Okinawa','京王','e-Arrival']) {
     assert.ok(!raw.includes(text), 'Unexpected content: '+text);
   }
-  assert.doesNotMatch(raw, /\b09\d{2}[- ]?\d{6}\b|\b(?:070|080|090)[- ]\d{4}[- ]\d{4}\b/);
+  assert.doesNotMatch(raw, /\b09\d{2}[- ]?\d{6}\b|\b010[- ]?\d{4}[- ]?\d{4}\b/);
   for (const day of data.days) {
     for (const item of day.items) {
-      if (item.image) assert.ok(!/shanghai|atour/i.test(item.image));
-      if (item.time) assert.match(item.time, /^(?:[01]\d|2[0-3]):[0-5]\d$/);
+      if (item.image) assert.match(item.image, /^images\/busan\//);
+      assert.match(item.time, /^(?:[01]\d|2[0-3]):[0-5]\d$/);
     }
   }
 });
 
-test('all 15 previously untimed cards have explicitly labelled Japanese planning estimates', () => {
-  const expected = [
-    ['14:00', '15:00', '16:15'],
-    ['10:15', '11:15', '12:00', '14:00'],
-    ['10:00', '12:15', '17:00', '20:30'],
-    ['08:00', '10:00', '13:30', '15:30'],
-    []
-  ];
-  const estimated = data.days.flatMap(day => day.items.filter(item => item.timeEstimated === true));
-  assert.equal(estimated.length, 15);
-  assert.deepEqual(data.days.map(day => day.items.filter(item => item.timeEstimated === true).map(item => item.time)), expected);
-  for (const item of estimated) {
-    assert.equal(item.timeLabel, `預估${item.time}（時間僅供參考）`);
-  }
+test('flight times are fixed on the Korean clock with Taiwan times labelled', () => {
+  const fixed = data.days.map(day => day.items.filter(item => !item.timeEstimated).map(item => item.time));
+  assert.deepEqual(fixed, [['17:15','19:35'], [], [], [], ['14:00','16:15']]);
+  const d1 = data.days[0].items, d5 = data.days[4].items;
+  assert.match(d1[1].timeLabel, /台灣 16:15（韓國 17:15）/);
+  assert.match(d1[1].name, /LJ586/);
+  assert.match(d1[2].timeLabel, /韓國 19:35/);
+  assert.match(d5.at(-2).name, /LJ585/);
+  assert.match(d5.at(-2).timeLabel, /韓國 14:00（台灣 13:00）/);
+  assert.match(d5.at(-1).timeLabel, /台灣 15:15（韓國 16:15）/);
+});
+
+test('every other card is an explicitly labelled estimate and days stay chronological', () => {
   for (const day of data.days) {
-    assert.ok(day.items.every(item => item.time));
+    for (const item of day.items.filter(i => i.timeEstimated)) {
+      assert.match(item.timeLabel, /預估/);
+      assert.match(item.timeLabel, /時間僅供參考/);
+    }
     const times = day.items.map(item => item.time);
     assert.deepEqual(times, [...times].sort(), `Day ${day.day} stays chronological`);
   }
+  assert.match(data.days[0].items[0].timeLabel, /預估台灣 14:15（韓國 15:15/);
 });
 
-test('free-day estimates remain optional suggestions, not fixed appointments', () => {
-  const freeDay = data.days[3];
-  assert.ok(freeDay.items.every(item => item.timeEstimated === true && /時間僅供參考/.test(item.timeLabel)));
-  assert.match(JSON.stringify(freeDay), /無.*(?:車|用車)|未安排.*車/);
-  assert.match(freeDay.tips, /非固定路線/);
-  assert.match(freeDay.tips, /時間僅供參考/);
-  for (const item of freeDay.items.slice(1)) {
-    assert.match(item.name, /建議選項/);
-    assert.match(item.intro, /自選|可依興趣|可自行/);
-    assert.match(item.intro, /非固定|不是.*必走|備選/);
-  }
-  assert.match(freeDay.items.at(-1).intro, /備選.*(?:替代|取代).*市區下午/);
-  assert.match(freeDay.items.at(-1).intro, /不必全走/);
-});
-
-test('known appointments preserve source times on the Japanese clock', () => {
-  const times = data.days.map(day => day.items.filter(item => item.time && !item.timeEstimated).map(item => item.time));
-  assert.deepEqual(times, [
-    ['08:00','11:00','12:40','13:30','18:30','20:00'],
-    ['09:00','13:00','18:00','19:30'],
-    ['08:30','09:00','14:00','16:30','18:00','18:30'],
-    [],
-    ['10:50','11:00','11:30','13:40','15:10']
-  ]);
-  assert.match(data.days[0].items[0].timeLabel, /台灣 07:00/);
-  assert.match(data.days[0].items[1].timeLabel, /台灣 10:00/);
-  assert.match(data.days[4].items.at(-1).timeLabel, /台灣 14:10/);
-});
-
-test('daily guide distinguishes planning estimates from confirmed source appointments', () => {
-  const guide = JSON.parse(fs.readFileSync(path.join(root, 'data/travel-guide.json'), 'utf8'));
-  for (const day of guide.days.slice(0, 4)) {
-    assert.match(day.reminders.join(' '), /預估/);
-    assert.match(day.reminders.join(' '), /日本時間/);
-    assert.match(day.reminders.join(' '), /時間僅供參考/);
-  }
-  const day3 = guide.days[2].reminders.join(' ');
-  assert.match(day3, /17:00.*預估|預估.*17:00/);
-  assert.match(day3, /20:30.*預估|預估.*20:30/);
-  assert.match(day3, /集合.*(?:領隊|導遊).*確認/);
-  assert.match(day3, /自行.*回飯店/);
-  const day4 = guide.days[3].reminders.join(' ');
-  assert.match(day4, /無團體旅遊車/);
-  assert.match(day4, /不是固定行程/);
-  assert.match(day4, /10:00.*國際通.*13:30.*DFS/);
-  assert.match(day4, /15:30.*(?:備選|替代)/);
-  assert.match(day4, /不必全走/);
-});
-
-test('each day preserves the handbook principal stops', () => {
+test('each day keeps the tour principal stops and meal prices', () => {
   const expected = [
-    [/CI310/, /糸滿/, /瀨長島/, /PARCO CITY/, /福州園/],
-    [/許田/, /古宇利/, /心形岩/, /蝦蝦飯/, /INO/, /美麗海/, /EBISU/],
-    [/達磨寺/, /永旺/, /美國村/, /琉球工房/, /青洞/, /7/, /五苑/],
-    [/自由活動/, /國際通/, /DFS/, /ASHIBINAA/],
-    [/10:50/, /11:00/, /11:30/, /CI311/, /13:40/, /14:10/]
+    [/台中/, /LJ586/, /金海/, /炸雞/],
+    [/天空膠囊/, /海岸列車/, /青沙浦/, /伊甸園/, /樂天世界/, /西面/, /明倫進士/, /21,900/],
+    [/梵魚寺/, /12,000/, /SPA LAND/, /7 歲以下/, /樂天 Outlet/, /長腳蟹/, /39,000/],
+    [/甘川洞/, /彩妝/, /1～1\.5 小時/, /安東/, /12,000/, /超市/, /國際市場/, /南浦洞/, /光復洞/, /BIFF/, /自理/, /RAMADA ENCORE/],
+    [/白淺灘/, /金海/, /LJ585/, /台中/]
   ];
   expected.forEach((patterns, i) => patterns.forEach(pattern => assert.match(JSON.stringify(data.days[i]), pattern)));
+});
+
+test('hotels are marked as pending the briefing and the info tab carries fees', () => {
+  assert.match(data.meta.hotel, /說明會確認/);
+  const names = data.info.hotels.map(h => h.name).join(' ');
+  for (const n of [/GNB/, /CONNECT/, /CENTRAL7/i, /SONOMOON|Sono Moon/i, /RAMADA ENCORE/i]) assert.match(names, n);
+  assert.ok(data.info.hotels.every(h => /說明會確認/.test(h.status)));
+  const costs = JSON.stringify(data.info.costs);
+  for (const n of [/10,000/, /21,888/, /小費/, /5GB/, /轉接插頭/]) assert.match(costs, n);
+});
+
+test('ski, spa and sky capsule warnings appear in the day guide', () => {
+  const guide = JSON.parse(fs.readFileSync(path.join(root, 'data/travel-guide.json'), 'utf8'));
+  const d2 = guide.days[1].reminders.join(' '), d3 = guide.days[2].reminders.join(' ');
+  for (const n of [/禦寒/, /球鞋/, /雪橇.*雪杖.*雪鞋/, /25,000/, /15,000/, /手套.*只.*購買|手套.*僅.*購買|手套.*不可租借/, /樂天世界/, /海岸列車/]) assert.match(d2, n);
+  assert.match(d3, /7 歲以下.*不可進入/);
+  for (const day of guide.days) {
+    assert.match(day.meals, /早餐/);
+    assert.match(day.reminders.join(' '), /韓國時間/);
+  }
 });

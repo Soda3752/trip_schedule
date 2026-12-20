@@ -31,7 +31,7 @@ test('only valid HH:mm values participate in timed highlights', () => {
 test('null-image cards deliberately show trip notes rather than missing-image TODO', () => {
   const ctx = load();
   const html = ctx.mediaHTML({ image: null, name: '<沖繩 & 旅程>' });
-  assert.match(html, /旅程筆記 · 2026/);
+  assert.match(html, /旅程筆記/);
   assert.match(html, /&lt;沖繩 &amp; 旅程&gt;/);
   assert.ok(!html.includes('待補圖'));
 });
