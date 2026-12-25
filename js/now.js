@@ -1,6 +1,6 @@
 // 當前時間與「目前該在哪個景點」判斷
 // 依 meta.timezone 計算旅程牆上時間，預設 UTC+9（meta.timezone 可設定），與裝置時區無關。
-// 測試/Demo：用 ?now=2027-01-26T10:30 覆寫旅程當地時間。
+// 測試/Demo：用 ?now=2027-01-30T10:30 覆寫旅程當地時間。
 
 // { dateStr:'YYYY-MM-DD', minutes:當日分鐘數, h, mi, label }
 function tripNow(timezone = '+09:00') {

@@ -5,9 +5,12 @@ const path=require('node:path');
 const root=path.join(__dirname,'..');
 const data=JSON.parse(fs.readFileSync(path.join(root,'data/itinerary.json'),'utf8'));
 const cards=data.days.flatMap(day=>day.items.filter(item=>item.type==='spot'));
-test('every card has a verified local photo with attribution',()=>{
- assert.equal(cards.length,28);
- for(const card of cards){
+const undecidedHotel=card=>/入住飯店|返回飯店/.test(card.name);
+test('every card except the undecided hotel has a verified local photo with attribution',()=>{
+ assert.equal(cards.length,33);
+ assert.equal(cards.filter(undecidedHotel).length,4);
+ for(const card of cards.filter(undecidedHotel))assert.equal(card.image,undefined,card.name+' must not show a guessed hotel');
+ for(const card of cards.filter(card=>!undecidedHotel(card))){
   assert.equal(typeof card.image,'string',card.name+' missing photo');
   assert.match(card.image,/^images\/busan\/[a-z0-9_-]+\.(?:jpe?g|png|webp)$/i);
   const file=path.resolve(root,card.image);
@@ -28,7 +31,9 @@ test('photo licensing is consolidated behind one footer link and remains availab
  assert.doesNotMatch(html,/沖繩|那覇|Okinawa/);
  const assets=JSON.parse(fs.readFileSync(path.join(root,'offline-assets.json'),'utf8')).assets;
  assert.ok(assets.includes('photo-credits.html'));
- for(const card of cards)assert.ok(assets.includes(card.image),card.image+' not offline');
+ for(const card of cards.filter(card=>card.image))assert.ok(assets.includes(card.image),card.image+' not offline');
+ const used=new Set([...cards.map(card=>card.image),'images/busan/banner-desktop.jpg','images/busan/banner-mobile.jpg']);
+ for(const file of fs.readdirSync(path.join(root,'images/busan')))assert.ok(used.has('images/busan/'+file),file+' is no longer used');
  for(const a of assets)assert.ok(fs.existsSync(path.join(root,a==='./'?'index.html':a)),a+' missing');
 });
 test('representative photos are truthfully captioned rather than claimed as venue photos',()=>{

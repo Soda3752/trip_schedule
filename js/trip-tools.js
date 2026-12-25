@@ -1,7 +1,7 @@
 /* Public-only packing state. No traveller details are collected. */
 (function(root){
  'use strict';
- const KEY='busan-trip-checklist-v1';
+ const KEY='busan-trip-checklist-v2';
  function clean(value){const out={}; if(value&&typeof value==='object') Object.keys(value).forEach(k=>{if(/^packing-\d+$/.test(k)&&typeof value[k]==='boolean') out[k]=value[k];}); return out;}
  function readChecks(store){try{return clean(JSON.parse(store.getItem(KEY)||'{}'));}catch(_){return {};}}
  function writeChecks(store,value){try{store.setItem(KEY,JSON.stringify(clean(value)));return true;}catch(_){return false;}}

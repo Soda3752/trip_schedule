@@ -6,7 +6,7 @@ const vm = require('node:vm');
 const root = path.join(__dirname, '..');
 // Minimal DOM fixture exercises real init, tab click handlers, and renderers.
 // It is not a browser/layout engine and cannot verify pixels or overflow.
-function harness(data, search = '?now=2027-01-28T12:00') {
+function harness(data, search = '?now=2027-02-01T12:00') {
   class Element {
     constructor() { this.dataset = {}; this.children = []; this.listeners = {}; this.style = {}; this.attributes = {}; this.textContent = ''; this._html = ''; this.hidden = false;
       this.classList = { add() {}, toggle() {} }; }
@@ -53,9 +53,9 @@ test('Busan init and all six tab handlers render without errors or old destinati
     } else {
       assert.match(html, /實用資訊/);
       assert.match(html, /釜山/);
-      assert.match(html, /東南旅遊/);
-      assert.match(html, /21,888/);
-      assert.match(html, /RAMADA ENCORE/);
+      assert.match(html, /雄獅旅遊/);
+      assert.match(html, /26,900/);
+      assert.match(html, /Tower Hill/);
       assert.match(html, /說明會確認/);
     }
     if (i === 3) {

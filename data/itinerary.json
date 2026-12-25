@@ -1,872 +1,917 @@
 {
- "meta": {
-  "title": "釜山冬戀 5 日",
-  "subtitle": "東南旅遊參考行程・預估時刻僅供參考，依領隊與天候調整",
-  "dateRange": "2027/01/25–01/29",
-  "hotel": "住宿說明會確認",
-  "timezone": "+09:00",
-  "clockName": "韓國",
-  "source": "東南旅遊 GFG0000037023《台中真航【釜山冬戀伊甸滑雪】五日》商品頁（1/25 出發團）"
- },
- "coords": {},
- "days": [
-  {
-   "day": 1,
-   "date": "2027-01-25",
-   "weekday": "一",
-   "title": "台中出發・抵達釜山・宵夜炸雞",
-   "items": [
-    {
-     "type": "spot",
-     "time": "15:15",
-     "timeEstimated": true,
-     "timeLabel": "預估台灣 14:15（韓國 15:15，時間僅供參考）",
-     "name": "台中清泉崗機場集合",
-     "intro": "領隊於機場協助辦理登機。集合時間為依航班推估，正式時間以說明會與領隊通知為準。",
-     "image": "images/busan/taichung-airport.jpg",
-     "imageCaption": "台中國際機場招牌",
-     "imageAlt": "台中國際機場招牌",
-     "imageCredit": "來源：卡優新聞網 cardu.com.tw（Soda 提供）",
-     "imageLicense": "未逐一確認（Soda 提供；如需下架請聯絡）",
-     "imageSourceUrl": "https://www.cardu.com.tw/",
-     "imageLicenseUrl": "https://www.cardu.com.tw/",
-     "imageRepresentative": false,
-     "imageChanges": "Used as supplied (600x450), not resized.",
-     "imageWidth": 600,
-     "imageHeight": 450,
-     "map": {
-      "keyword": "台中國際機場",
-      "city": "台中"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "17:15",
-     "timeLabel": "台灣 16:15（韓國 17:15）",
-     "name": "LJ586 台中起飛",
-     "intro": "真航空 LJ586：台中 RMQ 16:15（台灣時間）起飛，預計 19:35（韓國時間）抵達釜山 PUS。非即時航班狀態。",
-     "image": "images/busan/flight-departure.jpg",
-     "imageCaption": "示意：航班起飛",
-     "imageAlt": "示意：航班起飛",
-     "imageCredit": "來源：Soda 提供",
-     "imageLicense": "Soda 提供",
-     "imageSourceUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageLicenseUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageRepresentative": true,
-     "imageChanges": "Used as supplied (500x340), not resized.",
-     "imageWidth": 500,
-     "imageHeight": 340,
-     "map": {
-      "keyword": "台中國際機場",
-      "city": "台中"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "19:35",
-     "timeLabel": "韓國 19:35",
-     "name": "抵達釜山金海機場",
-     "intro": "辦理入境、領取行李後與領隊會合，搭遊覽車前往飯店。",
-     "image": "images/busan/gimhae-airport.jpg",
-     "imageCaption": "釜山金海國際機場",
-     "imageAlt": "釜山金海國際機場",
-     "imageCredit": "來源：Wikipedia（en）條目圖片",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
-     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
-     "imageRepresentative": false,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 1280,
-     "imageHeight": 960,
-     "map": {
-      "keyword": "김해국제공항",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "21:00",
-     "timeEstimated": true,
-     "timeLabel": "預估21:00（時間僅供參考）",
-     "name": "入住飯店（四選一，說明會確認）",
-     "intro": "前三晚住釜山 GNB／釜山 CONNECT／西面 CENTRAL7／海雲台 SONOMOON 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。",
-     "image": "images/busan/gnb-hotel.jpg",
-     "imageCaption": "釜山 GNB 飯店外觀（前三晚四選一的第一間；實際入住以說明會為準）",
-     "imageAlt": "釜山 GNB 飯店外觀（前三晚四選一的第一間；實際入住以說明會為準）",
-     "imageCredit": "來源：韓國觀光公社（ktriptips 轉載）",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://www.ktriptips.com/kor/stay/2509838",
-     "imageLicenseUrl": "https://www.ktriptips.com/kor/stay/2509838",
-     "imageRepresentative": false,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 700,
-     "imageHeight": 467
-    },
-    {
-     "type": "spot",
-     "time": "21:30",
-     "timeEstimated": true,
-     "timeLabel": "預估21:30（時間僅供參考）",
-     "name": "特別安排：宵夜炸雞＋飲料",
-     "intro": "每房一份炸雞＋飲料，恕不指定品牌，品牌與口味以實際提供為準。",
-     "image": "images/busan/fried-chicken.jpg",
-     "imageCaption": "示意：韓式炸雞，恕不指定品牌",
-     "imageAlt": "示意：韓式炸雞，恕不指定品牌",
-     "imageCredit": "來源：Soda 提供",
-     "imageLicense": "Soda 提供",
-     "imageSourceUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageLicenseUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageRepresentative": true,
-     "imageChanges": "Used as supplied (650x433), not resized.",
-     "imageWidth": 650,
-     "imageHeight": 433
-    }
-   ],
-   "tips": "第一天晚上才抵達，隨身帶好禦寒外套，下機就會冷。行程卡時間除航班外皆為預估。",
-   "transport": "台中清泉崗 → 釜山金海（真航空 LJ586）；抵達後搭團體遊覽車到飯店。"
+  "meta": {
+    "title": "釜山冬戀 5 日",
+    "subtitle": "雄獅旅遊參考行程・預估時刻僅供參考，依領隊與天候調整",
+    "dateRange": "2027/01/29–02/02",
+    "hotel": "住宿說明會確認",
+    "timezone": "+09:00",
+    "clockName": "韓國",
+    "source": "雄獅旅遊 27JK129BXS-T《釜山｜冬季滑雪趣.海雲台雙列車體驗.五星海景汗蒸幕.LUGE斜坡滑車五日》商品頁（1/29 出發團）"
   },
-  {
-   "day": 2,
-   "date": "2027-01-26",
-   "weekday": "二",
-   "title": "天空膠囊列車・青沙浦燈塔・伊甸園滑雪・西面",
-   "items": [
+  "coords": {},
+  "days": [
     {
-     "type": "spot",
-     "time": "09:30",
-     "timeEstimated": true,
-     "timeLabel": "預估09:30（時間僅供參考）",
-     "name": "海雲台藍線公園 天空膠囊列車",
-     "intro": "搭乘紅、黃、綠、藍四色單節車廂（含單程），沿海雲台海岸線行駛。遇天候不佳、公休或其他因素，改搭海雲台海岸列車替代。",
-     "image": "images/busan/sky-capsule.jpg",
-     "imageCaption": "海雲台藍線公園天空膠囊列車",
-     "imageAlt": "海雲台藍線公園天空膠囊列車",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "해운대 블루라인파크 미포정거장",
-      "city": "釜山"
-     }
+      "day": 1,
+      "date": "2027-01-29",
+      "weekday": "五",
+      "title": "桃園出發・抵達釜山・西面",
+      "items": [
+        {
+          "type": "spot",
+          "time": "12:25",
+          "timeEstimated": true,
+          "timeLabel": "預估台灣 11:25（韓國 12:25，時間僅供參考）",
+          "name": "桃園國際機場集合",
+          "intro": "領隊於集合地點協助辦理登機與託運。集合時間為依航班推估，正式時間、航廈與地點以說明會資料為準；起飛前 1 小時停止辦理登機。",
+          "image": "images/busan/taoyuan-airport.jpg",
+          "imageCaption": "桃園國際機場第一航廈外觀（報到航廈以說明會為準）",
+          "imageAlt": "桃園國際機場第一航廈外觀（報到航廈以說明會為準）",
+          "imageCredit": "作者：毛貓大少爺／Wikimedia Commons",
+          "imageLicense": "CC BY-SA 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_International_Airport_-_Terminal_1.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 810,
+          "map": {
+            "keyword": "桃園國際機場",
+            "city": "桃園"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "14:25",
+          "timeLabel": "台灣 13:25（韓國 14:25）",
+          "name": "BX572 桃園起飛",
+          "intro": "釜山航空 BX572：桃園 TPE 13:25（台灣時間）起飛，預計 17:00（韓國時間）抵達釜山 PUS。不供機上餐。參考航班，以說明會資料為準；非即時航班狀態。",
+          "image": "images/busan/flight-departure.jpg",
+          "imageCaption": "示意：航班起飛",
+          "imageAlt": "示意：航班起飛",
+          "imageCredit": "來源：Soda 提供",
+          "imageLicense": "Soda 提供",
+          "imageSourceUrl": "https://soda3752.github.io/trip_schedule/",
+          "imageLicenseUrl": "https://soda3752.github.io/trip_schedule/",
+          "imageRepresentative": true,
+          "imageChanges": "Used as supplied (500x340), not resized.",
+          "imageWidth": 500,
+          "imageHeight": 340,
+          "map": {
+            "keyword": "桃園國際機場",
+            "city": "桃園"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "17:00",
+          "timeLabel": "韓國 17:00",
+          "name": "抵達釜山金海機場",
+          "intro": "辦理入境、領取行李後與領隊會合，搭遊覽車前往市區。",
+          "image": "images/busan/gimhae-airport.jpg",
+          "imageCaption": "釜山金海國際機場",
+          "imageAlt": "釜山金海國際機場",
+          "imageCredit": "來源：Wikipedia（en）條目圖片",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+          "imageLicenseUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+          "imageWidth": 1280,
+          "imageHeight": 960,
+          "map": {
+            "keyword": "김해국제공항",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "18:30",
+          "timeEstimated": true,
+          "timeLabel": "預估18:30（時間僅供參考）",
+          "name": "晚餐：釜山豬肉湯飯（₩10,000）",
+          "intro": "團體包含餐。原文餐標 ₩10,000／人；餐廳由領隊安排。",
+          "image": "images/busan/pork-soup-rice.jpg",
+          "imageCaption": "示意：豬肉湯飯（돼지국밥），非指定餐廳",
+          "imageAlt": "示意：豬肉湯飯（돼지국밥），非指定餐廳",
+          "imageCredit": "作者：chomjong／Wikimedia Commons",
+          "imageLicense": "CC BY 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dwaeji-gukbap_1.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 810
+        },
+        {
+          "type": "spot",
+          "time": "19:30",
+          "timeEstimated": true,
+          "timeLabel": "預估19:30（時間僅供參考）",
+          "name": "西面鬧區",
+          "intro": "以「西面 1 號街」為中心，咖啡館、酒吧與平價餐廳聚集，有「釜山明洞」之稱。下車參觀。",
+          "image": "images/busan/seomyeon.jpg",
+          "imageCaption": "西面 1 號街（서면1번가）",
+          "imageAlt": "西面 1 號街（서면1번가）",
+          "imageCredit": "來源：韓國觀光公社 VISITKOREA 景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=90581",
+          "imageLicenseUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=90581",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 699,
+          "imageHeight": 466,
+          "map": {
+            "keyword": "서면 1번가",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "21:00",
+          "timeEstimated": true,
+          "timeLabel": "預估21:00（時間僅供參考）",
+          "name": "入住飯店（說明會確認）",
+          "intro": "住 Arban City／Cotice／Busan City／Allzip Archive4H／Tower Hill 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。"
+        }
+      ],
+      "tips": "機上不供餐，午餐請先在桃園機場吃。韓國比台灣快 1 小時，落地後記得看韓國時間。",
+      "transport": "團體遊覽車：金海機場 → 西面 → 飯店。"
     },
     {
-     "type": "spot",
-     "time": "10:30",
-     "timeEstimated": true,
-     "timeLabel": "預估10:30（時間僅供參考）",
-     "name": "青沙浦紅白燈塔",
-     "intro": "青沙浦港邊一紅一白的雙燈塔，是韓劇與廣告常見的拍攝地。",
-     "image": "images/busan/cheongsapo-lighthouse.jpg",
-     "imageCaption": "青沙浦紅白雙燈塔（청사포 쌍둥이 등대）",
-     "imageAlt": "青沙浦紅白雙燈塔（청사포 쌍둥이 등대）",
-     "imageCredit": "來源：NOL World（Yanolja）景點頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://world.nol.com/en/content/pois/86bc6bc5-8c81-4748-ba6d-fee05cb0378c",
-     "imageLicenseUrl": "https://world.nol.com/en/content/pois/86bc6bc5-8c81-4748-ba6d-fee05cb0378c",
-     "imageRepresentative": false,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 1000,
-     "imageHeight": 667,
-     "map": {
-      "keyword": "청사포 쌍둥이 등대",
-      "city": "釜山"
-     }
+      "day": 2,
+      "date": "2027-01-30",
+      "weekday": "六",
+      "title": "採草莓・伊甸園滑雪・海景汗蒸幕・海雲台",
+      "items": [
+        {
+          "type": "spot",
+          "time": "09:00",
+          "timeEstimated": true,
+          "timeLabel": "預估09:00（時間僅供參考）",
+          "name": "採草莓體驗",
+          "intro": "在溫室裡自己採草莓，每人一個小杯子（約五顆）可帶走，另備小點心與水果。天候不佳無法採果時，改吃當季水果。",
+          "image": "images/busan/strawberry.jpg",
+          "imageCaption": "示意：溫室高架草莓，非行程指定農場",
+          "imageAlt": "示意：溫室高架草莓，非行程指定農場",
+          "imageCredit": "作者：Wilfredor／Wikimedia Commons",
+          "imageLicense": "CC0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Strawberries_on_raised_benches_in_a_greenhouse,_S%C3%A3o_Jos%C3%A9_dos_Pinhais.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 720
+        },
+        {
+          "type": "spot",
+          "time": "11:00",
+          "timeEstimated": true,
+          "timeLabel": "預估11:00（時間僅供參考）",
+          "name": "午餐：馬鈴薯豬骨湯（₩12,000）",
+          "intro": "團體包含餐。原文餐標 ₩12,000／人；餐廳由領隊安排。",
+          "image": "images/busan/gamjatang.jpg",
+          "imageCaption": "示意：馬鈴薯豬骨湯（감자탕），非指定餐廳",
+          "imageAlt": "示意：馬鈴薯豬骨湯（감자탕），非指定餐廳",
+          "imageCredit": "作者：travel oriented／Wikimedia Commons",
+          "imageLicense": "CC BY-SA 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Gamja-tang_5.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 721
+        },
+        {
+          "type": "spot",
+          "time": "12:30",
+          "timeEstimated": true,
+          "timeLabel": "預估12:30（時間僅供參考）",
+          "name": "伊甸園滑雪場",
+          "intro": "導遊與領隊協助穿裝備，先在初學者練習場練習。手套、護目鏡請自備或現場租買。行程標題寫含雪衣褲與安全帽，內文寫法不同，請向雄獅確認。",
+          "image": "images/busan/eden-valley.jpg",
+          "imageCaption": "伊甸園（Eden Valley）滑雪場雪道",
+          "imageAlt": "伊甸園（Eden Valley）滑雪場雪道",
+          "imageCredit": "來源：韓國觀光公社 VISITKOREA 景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97456",
+          "imageLicenseUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=97456",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 940,
+          "imageHeight": 445,
+          "map": {
+            "keyword": "에덴밸리리조트",
+            "city": "梁山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "16:30",
+          "timeEstimated": true,
+          "timeLabel": "預估16:30（時間僅供參考）",
+          "name": "Club D Oasis 海景汗蒸幕",
+          "intro": "位於海雲台 LCT 大樓。包含 5、6 樓三溫暖、汗蒸幕、清水堂與露天足湯；不含 4 樓水上樂園。",
+          "image": "images/busan/club-d-oasis.jpg",
+          "imageCaption": "Club D Oasis 戶外足湯區",
+          "imageAlt": "Club D Oasis 戶外足湯區",
+          "imageCredit": "來源：TheSmartLocal 介紹頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://thesmartlocal.com/read/clubd-oasis-water-park-spa-busan/",
+          "imageLicenseUrl": "https://thesmartlocal.com/read/clubd-oasis-water-park-spa-busan/",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 727,
+          "map": {
+            "keyword": "클럽디 오아시스",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "18:30",
+          "timeEstimated": true,
+          "timeLabel": "預估18:30（時間僅供參考）",
+          "name": "晚餐：碳烤豬肋排（₩20,000）",
+          "intro": "團體包含餐。原文餐標 ₩20,000／人；餐廳由領隊安排。",
+          "image": "images/busan/pork-ribs.jpg",
+          "imageCaption": "示意：韓式烤豬排（돼지갈비），非指定餐廳",
+          "imageAlt": "示意：韓式烤豬排（돼지갈비），非指定餐廳",
+          "imageCredit": "作者：lazy fri13th／Wikimedia Commons",
+          "imageLicense": "CC BY 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dwaeji-galbi-gui.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 810
+        },
+        {
+          "type": "spot",
+          "time": "19:30",
+          "timeEstimated": true,
+          "timeLabel": "預估19:30（時間僅供參考）",
+          "name": "海雲台廣場＋海雲台小吃街",
+          "intro": "海水浴場前的廣場與傳統市集小巷，有韓國小吃、釜山在地美食與蔬果雜貨。下車參觀。",
+          "image": "images/busan/haeundae-market.jpg",
+          "imageCaption": "海雲台市場（해운대시장）小吃街夜景",
+          "imageAlt": "海雲台市場（해운대시장）小吃街夜景",
+          "imageCredit": "作者：HappyMidnight／Wikimedia Commons",
+          "imageLicense": "CC BY-SA 3.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Haeundae_market_(%ED%95%B4%EC%9A%B4%EB%8C%80%EC%8B%9C%EC%9E%A5).JPG",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 717,
+          "map": {
+            "keyword": "해운대시장",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "21:00",
+          "timeEstimated": true,
+          "timeLabel": "預估21:00（時間僅供參考）",
+          "name": "返回飯店",
+          "intro": "住 Arban City／Cotice／Busan City／Allzip Archive4H／Tower Hill 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。"
+        }
+      ],
+      "tips": "滑雪與汗蒸幕同一天：帶一套乾的貼身衣物與襪子，另備手套、護目鏡。",
+      "transport": "團體遊覽車：草莓園 → 滑雪場 → 海雲台 → 飯店。"
     },
     {
-     "type": "spot",
-     "time": "12:30",
-     "timeEstimated": true,
-     "timeLabel": "預估12:30（時間僅供參考）",
-     "name": "伊甸園山谷滑雪場（午餐自理）",
-     "intro": "門票已含雪橇、雪杖、雪鞋（防風衣依原文）。雪場內午餐自理。需依雪場規定著裝，雪衣褲等配備可現場租借；若因天候關閉，改去釜山樂天世界遊樂園。",
-     "image": "images/busan/eden-valley.jpg",
-     "imageCaption": "伊甸園山谷滑雪場雪道",
-     "imageAlt": "伊甸園山谷滑雪場雪道",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "에덴밸리리조트",
-      "city": "梁山"
-     }
+      "day": 3,
+      "date": "2027-01-31",
+      "weekday": "日",
+      "title": "天空膠囊列車・濱海列車・Luge・Outlet",
+      "items": [
+        {
+          "type": "spot",
+          "time": "09:00",
+          "timeEstimated": true,
+          "timeLabel": "預估09:00（時間僅供參考）",
+          "name": "海雲台天空膠囊列車",
+          "intro": "小型膠囊車廂沿高架軌道看海雲台海岸線。上下車站與搭乘順序依領隊安排。",
+          "image": "images/busan/sky-capsule.jpg",
+          "imageCaption": "海雲台藍線公園天空膠囊列車",
+          "imageAlt": "海雲台藍線公園天空膠囊列車",
+          "imageCredit": "作者：VN.NguyenDucDuy／Wikimedia Commons",
+          "imageLicense": "CC BY-SA 4.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 810,
+          "map": {
+            "keyword": "해운대 블루라인파크 미포정거장",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "10:00",
+          "timeEstimated": true,
+          "timeLabel": "預估10:00（時間僅供參考）",
+          "name": "海雲台濱海列車",
+          "intro": "由舊東海南部線鐵路改造的海岸列車，沿線串起尾浦、青沙浦與松亭。上下車站依領隊安排。",
+          "image": "images/busan/beach-train.jpg",
+          "imageCaption": "海雲台藍線公園濱海列車（해변열차）",
+          "imageAlt": "海雲台藍線公園濱海列車（해변열차）",
+          "imageCredit": "來源：韓國觀光公社 VISITKOREA 景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=34413",
+          "imageLicenseUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=34413",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 940,
+          "imageHeight": 622,
+          "map": {
+            "keyword": "해운대 블루라인파크 청사포정거장",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "10:45",
+          "timeEstimated": true,
+          "timeLabel": "預估10:45（時間僅供參考）",
+          "name": "青沙浦踏石觀景台（天空步道）",
+          "intro": "伸向海面的步道，設有玻璃地板。風大、下雨或維修時可能關閉。下車參觀。",
+          "image": "images/busan/cheongsapo-daritdol.jpg",
+          "imageCaption": "青沙浦踏石觀景台（청사포 다릿돌전망대）",
+          "imageAlt": "青沙浦踏石觀景台（청사포 다릿돌전망대）",
+          "imageCredit": "來源：韓國觀光公社 VISITKOREA 景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=112698",
+          "imageLicenseUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=112698",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 940,
+          "imageHeight": 705,
+          "map": {
+            "keyword": "청사포 다릿돌전망대",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "12:00",
+          "timeEstimated": true,
+          "timeLabel": "預估12:00（時間僅供參考）",
+          "name": "午餐：百年土種人蔘雞（₩14,000）",
+          "intro": "團體包含餐。原文餐標 ₩14,000／人；餐廳由領隊安排。",
+          "image": "images/busan/samgyetang.jpg",
+          "imageCaption": "示意：韓式人蔘雞湯，非指定餐廳",
+          "imageAlt": "示意：韓式人蔘雞湯，非指定餐廳",
+          "imageCredit": "作者：wizdata／Wikimedia Commons",
+          "imageLicense": "CC0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Samgye-tang_2.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 872
+        },
+        {
+          "type": "spot",
+          "time": "13:30",
+          "timeEstimated": true,
+          "timeLabel": "預估13:30（時間僅供參考）",
+          "name": "釜山 Skyline Luge 斜坡滑車",
+          "intro": "含兩次纜車＋兩次滑車。身高 85–110 公分要大人陪同（19 歲以上、150 公分以上）；85 公分以下與孕婦不能搭。",
+          "image": "images/busan/skyline-luge.jpg",
+          "imageCaption": "釜山 Skyline Luge 斜坡滑車賽道",
+          "imageAlt": "釜山 Skyline Luge 斜坡滑車賽道",
+          "imageCredit": "來源：韓國觀光公社 VISITKOREA 景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=187019",
+          "imageLicenseUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=187019",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 940,
+          "imageHeight": 704,
+          "map": {
+            "keyword": "스카이라인루지 부산",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "15:30",
+          "timeEstimated": true,
+          "timeLabel": "預估15:30（時間僅供參考）",
+          "name": "東釜山樂天 Outlet（晚餐發 ₩8,000 自理）",
+          "intro": "以希臘聖托里尼為主題的大型購物中心，有 500 多個品牌、樂天超市與美食區。自由活動，晚餐發韓幣 ₩8,000 自理；集合時間依領隊通知。",
+          "image": "images/busan/lotte-outlet-dongbusan.jpg",
+          "imageCaption": "樂天 Premium Outlet 東釜山店",
+          "imageAlt": "樂天 Premium Outlet 東釜山店",
+          "imageCredit": "來源：NOL World（Yanolja）景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://world.nol.com/en/content/pois/abd31fb9-a7c8-490b-9d75-a55e211e5070",
+          "imageLicenseUrl": "https://world.nol.com/en/content/pois/abd31fb9-a7c8-490b-9d75-a55e211e5070",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 773,
+          "imageHeight": 580,
+          "map": {
+            "keyword": "롯데프리미엄아울렛 동부산점",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "20:00",
+          "timeEstimated": true,
+          "timeLabel": "預估20:00（時間僅供參考）",
+          "name": "返回飯店",
+          "intro": "住 Arban City／Cotice／Busan City／Allzip Archive4H／Tower Hill 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。"
+        }
+      ],
+      "tips": "海邊風大，天空步道與列車月台請穿防風外套。",
+      "transport": "團體遊覽車＋天空膠囊列車＋濱海列車。"
     },
     {
-     "type": "spot",
-     "time": "18:00",
-     "timeEstimated": true,
-     "timeLabel": "預估18:00（時間僅供參考）",
-     "name": "西面鬧區",
-     "intro": "以「西面 1 號街」為中心，酒吧、咖啡館與美食街聚集，晚餐後回飯店休息。",
-     "image": "images/busan/seomyeon.jpg",
-     "imageCaption": "釜山西面街",
-     "imageAlt": "釜山西面街",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "서면 1번가",
-      "city": "釜山"
-     }
+      "day": 4,
+      "date": "2027-02-01",
+      "weekday": "一",
+      "title": "甘川洞・松島海上纜車・龍宮雲橋・國際市場",
+      "items": [
+        {
+          "type": "spot",
+          "time": "09:00",
+          "timeEstimated": true,
+          "timeLabel": "預估09:00（時間僅供參考）",
+          "name": "韓國彩妝店",
+          "intro": "可依需求自由選購；預計停留約 40 分～1 小時。",
+          "image": "images/busan/cosmetics-shop.jpg",
+          "imageCaption": "示意：韓國美妝店（非行程指定店家）",
+          "imageAlt": "示意：韓國美妝店（非行程指定店家）",
+          "imageCredit": "來源：Soda 提供",
+          "imageLicense": "Soda 提供",
+          "imageSourceUrl": "https://soda3752.github.io/trip_schedule/",
+          "imageLicenseUrl": "https://soda3752.github.io/trip_schedule/",
+          "imageRepresentative": true,
+          "imageChanges": "Supplied 800x540; white border trimmed to 772x517.",
+          "imageWidth": 772,
+          "imageHeight": 517
+        },
+        {
+          "type": "spot",
+          "time": "10:30",
+          "timeEstimated": true,
+          "timeLabel": "預估10:30（時間僅供參考）",
+          "name": "甘川洞文化村",
+          "intro": "山坡上的彩色階梯村落，有壁畫、裝置藝術與小王子拍照點。坡道與階梯多，請穿好走的鞋。",
+          "image": "images/busan/gamcheon.jpg",
+          "imageCaption": "甘川洞文化村",
+          "imageAlt": "甘川洞文化村",
+          "imageCredit": "來源：NOL World（Yanolja）景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://world.nol.com/en/content/pois/09ee4020-dc43-4f27-b9a6-c2ec34684764",
+          "imageLicenseUrl": "https://world.nol.com/en/content/pois/09ee4020-dc43-4f27-b9a6-c2ec34684764",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1024,
+          "imageHeight": 768,
+          "map": {
+            "keyword": "감천문화마을",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "12:15",
+          "timeEstimated": true,
+          "timeLabel": "預估12:15（時間僅供參考）",
+          "name": "午餐：明倫進士韓式烤肉吃到飽（₩20,000）",
+          "intro": "團體包含餐。原文餐標 ₩20,000／人；餐廳由領隊安排。",
+          "image": "images/busan/korean-bbq.jpg",
+          "imageCaption": "示意：韓式烤五花肉，非指定餐廳",
+          "imageAlt": "示意：韓式烤五花肉，非指定餐廳",
+          "imageCredit": "作者：by hellochris／Wikimedia Commons",
+          "imageLicense": "CC BY 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Samgyeopsal-01.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 810
+        },
+        {
+          "type": "spot",
+          "time": "13:45",
+          "timeEstimated": true,
+          "timeLabel": "預估13:45（時間僅供參考）",
+          "name": "松島海上纜車",
+          "intro": "橫跨松島海面，全長 1.62 公里，最高約 86 公尺；含一般車廂來回。因天候無法搭乘時現場退費。",
+          "image": "images/busan/songdo-cable-car.jpg",
+          "imageCaption": "松島海上纜車（부산송도해상케이블카）",
+          "imageAlt": "松島海上纜車（부산송도해상케이블카）",
+          "imageCredit": "來源：NOL World（Yanolja）景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://world.nol.com/en/content/pois/664a4797-1a14-4d60-b251-2b72d262fd7a",
+          "imageLicenseUrl": "https://world.nol.com/en/content/pois/664a4797-1a14-4d60-b251-2b72d262fd7a",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1000,
+          "imageHeight": 668,
+          "map": {
+            "keyword": "부산송도해상케이블카",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "14:45",
+          "timeEstimated": true,
+          "timeLabel": "預估14:45（時間僅供參考）",
+          "name": "松島龍宮雲橋",
+          "intro": "全長 127 公尺，連接岩南公園與海上無人島。韓國觀光公社頁面寫每月第一、三個週一公休，2/1 正好是第一個週一，是否開放請向雄獅確認。下車參觀。",
+          "image": "images/busan/songdo-yonggung-bridge.jpg",
+          "imageCaption": "松島龍宮雲橋（송도용궁구름다리）",
+          "imageAlt": "松島龍宮雲橋（송도용궁구름다리）",
+          "imageCredit": "來源：韓國觀光公社 VISITKOREA 景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=34429",
+          "imageLicenseUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=34429",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 940,
+          "imageHeight": 626,
+          "map": {
+            "keyword": "송도용궁구름다리",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "16:00",
+          "timeEstimated": true,
+          "timeLabel": "預估16:00（時間僅供參考）",
+          "name": "南浦洞國際市場",
+          "intro": "韓戰後形成的老市場，服飾、皮件、生活用品與二手商品都有。下車參觀。",
+          "image": "images/busan/gukje-market.jpg",
+          "imageCaption": "國際市場（국제시장）入口",
+          "imageAlt": "國際市場（국제시장）入口",
+          "imageCredit": "來源：NOL World（Yanolja）景點頁",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://world.nol.com/en/content/pois/003385de-d1ca-41cd-8b15-ebcb7e19ac1a",
+          "imageLicenseUrl": "https://world.nol.com/en/content/pois/003385de-d1ca-41cd-8b15-ebcb7e19ac1a",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 809,
+          "map": {
+            "keyword": "국제시장",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "18:00",
+          "timeEstimated": true,
+          "timeLabel": "預估18:00（時間僅供參考）",
+          "name": "晚餐：澤家海鮮鍋（₩20,000）",
+          "intro": "團體包含餐：八爪魚、鮑魚、鮮蝦、貝類、生蠔、刀削麵。原文餐標 ₩20,000／人；分店由領隊安排。",
+          "image": "images/busan/seafood-hotpot.jpg",
+          "imageCaption": "示意：韓式海鮮鍋（해물전골），非指定餐廳",
+          "imageAlt": "示意：韓式海鮮鍋（해물전골），非指定餐廳",
+          "imageCredit": "作者：lazy fri13th／Wikimedia Commons",
+          "imageLicense": "CC BY 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Haemul-jeongol_1.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 810
+        },
+        {
+          "type": "spot",
+          "time": "20:00",
+          "timeEstimated": true,
+          "timeLabel": "預估20:00（時間僅供參考）",
+          "name": "返回飯店",
+          "intro": "住 Arban City／Cotice／Busan City／Allzip Archive4H／Tower Hill 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。"
+        }
+      ],
+      "tips": "甘川洞坡道多、松島海邊風大，穿防滑好走的鞋。明天回程，今晚先整理行李。",
+      "transport": "團體遊覽車＋松島海上纜車（來回）。"
     },
     {
-     "type": "spot",
-     "time": "18:30",
-     "timeEstimated": true,
-     "timeLabel": "預估18:30（時間僅供參考）",
-     "name": "晚餐：明倫進士韓式烤肉吃到飽（₩21,900）",
-     "intro": "團體包含餐。原文價格 ₩21,900 為餐廳參考價；分店由領隊安排。",
-     "image": "images/busan/korean-bbq.jpg",
-     "imageCaption": "示意：明倫進士烤肉（東南行程頁餐食照，僅供參考）",
-     "imageAlt": "示意：明倫進士烤肉（東南行程頁餐食照，僅供參考）",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": true,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600
-    },
-    {
-     "type": "spot",
-     "time": "20:30",
-     "timeEstimated": true,
-     "timeLabel": "預估20:30（時間僅供參考）",
-     "name": "返回飯店",
-     "intro": "前三晚住釜山 GNB／釜山 CONNECT／西面 CENTRAL7／海雲台 SONOMOON 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。",
-     "image": "images/busan/gnb-hotel.jpg",
-     "imageCaption": "釜山 GNB 飯店外觀（前三晚四選一的第一間；實際入住以說明會為準）",
-     "imageAlt": "釜山 GNB 飯店外觀（前三晚四選一的第一間；實際入住以說明會為準）",
-     "imageCredit": "來源：韓國觀光公社（ktriptips 轉載）",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://www.ktriptips.com/kor/stay/2509838",
-     "imageLicenseUrl": "https://www.ktriptips.com/kor/stay/2509838",
-     "imageRepresentative": false,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 700,
-     "imageHeight": 467
+      "day": 5,
+      "date": "2027-02-02",
+      "weekday": "二",
+      "title": "白淺灘文化村・金海機場・返回桃園",
+      "items": [
+        {
+          "type": "spot",
+          "time": "09:00",
+          "timeEstimated": true,
+          "timeLabel": "預估09:00（時間僅供參考）",
+          "name": "白淺灘文化村",
+          "intro": "影島海岸邊的文化村，白色房子沿海崖而建，電影《正義辯護人》等曾在此拍攝。下車參觀。",
+          "image": "images/busan/huinnyeoul.jpg",
+          "imageCaption": "白淺灘文化村",
+          "imageAlt": "白淺灘文化村",
+          "imageCredit": "來源：Wikipedia（ko）條目圖片",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+          "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+          "imageWidth": 1280,
+          "imageHeight": 960,
+          "map": {
+            "keyword": "흰여울문화마을",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "11:00",
+          "timeEstimated": true,
+          "timeLabel": "預估11:00（時間僅供參考）",
+          "name": "午餐：涓豆腐鍋＋釜飯（₩11,000）",
+          "intro": "團體包含餐。原文餐標 ₩11,000／人；餐廳由領隊安排。",
+          "image": "images/busan/sundubu.jpg",
+          "imageCaption": "示意：韓式嫩豆腐鍋（순두부찌개），非指定餐廳",
+          "imageAlt": "示意：韓式嫩豆腐鍋（순두부찌개），非指定餐廳",
+          "imageCredit": "作者：by titanium22／Wikimedia Commons",
+          "imageLicense": "CC BY-SA 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_stew-Sundubu_jjigae-05.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "imageRepresentative": true,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 718
+        },
+        {
+          "type": "spot",
+          "time": "12:45",
+          "timeEstimated": true,
+          "timeLabel": "預估12:45（時間僅供參考）",
+          "name": "抵達金海機場",
+          "intro": "領隊協助辦理出境與託運；起飛前 1 小時停止辦理登機。",
+          "image": "images/busan/gimhae-airport.jpg",
+          "imageCaption": "釜山金海國際機場",
+          "imageAlt": "釜山金海國際機場",
+          "imageCredit": "來源：Wikipedia（en）條目圖片",
+          "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
+          "imageSourceUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+          "imageLicenseUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
+          "imageWidth": 1280,
+          "imageHeight": 960,
+          "map": {
+            "keyword": "김해국제공항",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "15:00",
+          "timeLabel": "韓國 15:00（台灣 14:00）",
+          "name": "BX575 釜山起飛",
+          "intro": "釜山航空 BX575：釜山 PUS 15:00（韓國時間）起飛，預計台灣時間 16:40 抵達桃園。不供機上餐。參考航班，以說明會資料為準；非即時航班狀態。",
+          "image": "images/busan/flight-departure.jpg",
+          "imageCaption": "示意：航班起飛",
+          "imageAlt": "示意：航班起飛",
+          "imageCredit": "來源：Soda 提供",
+          "imageLicense": "Soda 提供",
+          "imageSourceUrl": "https://soda3752.github.io/trip_schedule/",
+          "imageLicenseUrl": "https://soda3752.github.io/trip_schedule/",
+          "imageRepresentative": true,
+          "imageChanges": "Used as supplied (500x340), not resized.",
+          "imageWidth": 500,
+          "imageHeight": 340,
+          "map": {
+            "keyword": "김해국제공항",
+            "city": "釜山"
+          }
+        },
+        {
+          "type": "spot",
+          "time": "17:40",
+          "timeLabel": "台灣 16:40（韓國 17:40）",
+          "name": "抵達桃園國際機場",
+          "intro": "平安返抵桃園，旅程結束。",
+          "image": "images/busan/taoyuan-airport.jpg",
+          "imageCaption": "桃園國際機場第一航廈外觀（報到航廈以說明會為準）",
+          "imageAlt": "桃園國際機場第一航廈外觀（報到航廈以說明會為準）",
+          "imageCredit": "作者：毛貓大少爺／Wikimedia Commons",
+          "imageLicense": "CC BY-SA 2.0",
+          "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_International_Airport_-_Terminal_1.jpg",
+          "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "imageRepresentative": false,
+          "imageChanges": "Resized to maximum 1080 pixels and JPEG compressed.",
+          "imageWidth": 1080,
+          "imageHeight": 810,
+          "map": {
+            "keyword": "桃園國際機場",
+            "city": "桃園"
+          }
+        }
+      ],
+      "tips": "行動電源放手提行李；生鮮蔬果不能帶回台灣。",
+      "transport": "團體遊覽車：飯店 → 白淺灘 → 金海機場。"
     }
-   ],
-   "tips": "滑雪場請自備禦寒衣物並穿球鞋。雪衣褲約 ₩25,000／套、護目鏡約 ₩15,000、安全帽約 ₩15,000 可租借；手套約 ₩25,000／雙只能購買。",
-   "transport": "全日團體遊覽車；天空膠囊列車含單程。"
-  },
-  {
-   "day": 3,
-   "date": "2027-01-27",
-   "weekday": "三",
-   "title": "梵魚寺・SPA LAND 汗蒸幕・樂天 Outlet",
-   "items": [
-    {
-     "type": "spot",
-     "time": "09:00",
-     "timeEstimated": true,
-     "timeLabel": "預估09:00（時間僅供參考）",
-     "name": "梵魚寺",
-     "intro": "678 年創建，與海印寺、通度寺並列嶺南三大寺廟，位於金井山東側山腰。寺院內請放低音量。",
-     "image": "images/busan/beomeosa.jpg",
-     "imageCaption": "梵魚寺",
-     "imageAlt": "梵魚寺",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "범어사",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "11:30",
-     "timeEstimated": true,
-     "timeLabel": "預估11:30（時間僅供參考）",
-     "name": "午餐：馬鈴薯燉豬骨鍋（₩12,000）",
-     "intro": "團體包含餐。原文價格 ₩12,000 為參考價；餐廳由領隊安排。",
-     "image": "images/busan/gamjatang.jpg",
-     "imageCaption": "示意：馬鈴薯燉豬骨鍋（東南行程頁餐食照，僅供參考）",
-     "imageAlt": "示意：馬鈴薯燉豬骨鍋（東南行程頁餐食照，僅供參考）",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": true,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600
-    },
-    {
-     "type": "spot",
-     "time": "13:00",
-     "timeEstimated": true,
-     "timeLabel": "預估13:00（時間僅供參考）",
-     "name": "新世界 SPA LAND 汗蒸幕",
-     "intro": "韓式汗蒸幕與天然溫泉。7 歲以下兒童不可進入（現場退費 ₩20,000／人），8–12 歲需同性別大人陪同。",
-     "image": "images/busan/spa-land.jpg",
-     "imageCaption": "新世界 SPA LAND 汗蒸幕",
-     "imageAlt": "新世界 SPA LAND 汗蒸幕",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "신세계 스파랜드 센텀시티",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "16:00",
-     "timeEstimated": true,
-     "timeLabel": "預估16:00（時間僅供參考）",
-     "name": "樂天 Outlet 東釜山店",
-     "intro": "位於東釜山 OSIRIA 園區，500 多個品牌，另有樂天超市與美食區。",
-     "image": "images/busan/lotte-outlet-dongbusan.jpg",
-     "imageCaption": "樂天 Outlet 東釜山店",
-     "imageAlt": "樂天 Outlet 東釜山店",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "롯데프리미엄아울렛 동부산점",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "18:30",
-     "timeEstimated": true,
-     "timeLabel": "預估18:30（時間僅供參考）",
-     "name": "晚餐：長腳蟹吃到飽＋蟹膏炒飯＋自助吧（₩39,000）",
-     "intro": "團體包含餐。原文價格 ₩39,000 為參考價；餐廳由領隊安排。",
-     "image": "images/busan/king-crab.jpg",
-     "imageCaption": "示意：長腳蟹吃到飽（東南行程頁餐食照，僅供參考）",
-     "imageAlt": "示意：長腳蟹吃到飽（東南行程頁餐食照，僅供參考）",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": true,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600
-    },
-    {
-     "type": "spot",
-     "time": "20:30",
-     "timeEstimated": true,
-     "timeLabel": "預估20:30（時間僅供參考）",
-     "name": "返回飯店",
-     "intro": "前三晚住釜山 GNB／釜山 CONNECT／西面 CENTRAL7／海雲台 SONOMOON 其中一間或同級，實際飯店以行前說明會資料為準；地址與電話見「資訊」分頁。",
-     "image": "images/busan/gnb-hotel.jpg",
-     "imageCaption": "釜山 GNB 飯店外觀（前三晚四選一的第一間；實際入住以說明會為準）",
-     "imageAlt": "釜山 GNB 飯店外觀（前三晚四選一的第一間；實際入住以說明會為準）",
-     "imageCredit": "來源：韓國觀光公社（ktriptips 轉載）",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://www.ktriptips.com/kor/stay/2509838",
-     "imageLicenseUrl": "https://www.ktriptips.com/kor/stay/2509838",
-     "imageRepresentative": false,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 700,
-     "imageHeight": 467
-    }
-   ],
-   "tips": "汗蒸幕可帶一套換洗衣物；7 歲以下兒童不可進入。Outlet 集合時間以領隊通知為準。",
-   "transport": "全日團體遊覽車。"
-  },
-  {
-   "day": 4,
-   "date": "2027-01-28",
-   "weekday": "四",
-   "title": "甘川洞・彩妝店・超市・國際市場與南浦洞",
-   "items": [
-    {
-     "type": "spot",
-     "time": "09:00",
-     "timeEstimated": true,
-     "timeLabel": "預估09:00（時間僅供參考）",
-     "name": "甘川洞彩繪村",
-     "intro": "山坡上的彩色階梯村落，被稱為「釜山的馬丘比丘」。坡道與階梯多，請穿好走的鞋。",
-     "image": "images/busan/gamcheon.jpg",
-     "imageCaption": "甘川洞彩繪村",
-     "imageAlt": "甘川洞彩繪村",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "감천문화마을",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "11:00",
-     "timeEstimated": true,
-     "timeLabel": "預估11:00（時間僅供參考）",
-     "name": "韓流彩妝保養品店",
-     "intro": "店家專人介紹與試用，可依需求自由選購；預計停留約 1～1.5 小時。",
-     "image": "images/busan/cosmetics-shop.jpg",
-     "imageCaption": "示意：韓國美妝店（非行程指定店家）",
-     "imageAlt": "示意：韓國美妝店（非行程指定店家）",
-     "imageCredit": "來源：Soda 提供",
-     "imageLicense": "Soda 提供",
-     "imageSourceUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageLicenseUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageRepresentative": true,
-     "imageChanges": "Supplied 800x540; white border trimmed to 772x517.",
-     "imageWidth": 772,
-     "imageHeight": 517
-    },
-    {
-     "type": "spot",
-     "time": "12:30",
-     "timeEstimated": true,
-     "timeLabel": "預估12:30（時間僅供參考）",
-     "name": "午餐：安東粉絲燉雞（₩12,000）",
-     "intro": "團體包含餐。原文價格 ₩12,000 為參考價；餐廳由領隊安排。",
-     "image": "images/busan/jjimdak.jpg",
-     "imageCaption": "示意：安東燉粉絲雞（東南行程頁餐食照，僅供參考）",
-     "imageAlt": "示意：安東燉粉絲雞（東南行程頁餐食照，僅供參考）",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": true,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600
-    },
-    {
-     "type": "spot",
-     "time": "13:30",
-     "timeEstimated": true,
-     "timeLabel": "預估13:30（時間僅供參考）",
-     "name": "超市採購",
-     "intro": "韓式零食、泡麵、伴手禮一次買齊。",
-     "image": "images/busan/supermarket.jpg",
-     "imageCaption": "示意：韓國大型超市（非行程指定店家）",
-     "imageAlt": "示意：韓國大型超市（非行程指定店家）",
-     "imageCredit": "來源：Wikimedia Commons",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Supermarket_in_Seoul_(2001)_-_1.jpg",
-     "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Supermarket_in_Seoul_(2001)_-_1.jpg",
-     "imageRepresentative": true,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 1024,
-     "imageHeight": 768
-    },
-    {
-     "type": "spot",
-     "time": "14:30",
-     "timeEstimated": true,
-     "timeLabel": "預估14:30（時間僅供參考）",
-     "name": "國際市場",
-     "intro": "韓戰後形成的老市場，服飾、皮件、生活用品與小吃都有，價格比一般便宜。",
-     "image": "images/busan/gukje-market.jpg",
-     "imageCaption": "南浦洞商圈・國際市場",
-     "imageAlt": "南浦洞商圈・國際市場",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "국제시장",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "15:30",
-     "timeEstimated": true,
-     "timeLabel": "預估15:30（時間僅供參考）",
-     "name": "南浦洞・光復洞・BIFF 廣場（晚餐自理）",
-     "intro": "光復洞時裝街與 BIFF 國際電影廣場步行可到，可找侯孝賢導演的手印銅盤；晚餐自理，集合時間與地點以領隊通知為準。",
-     "image": "images/busan/biff-square.jpg",
-     "imageCaption": "BIFF 國際電影廣場",
-     "imageAlt": "BIFF 國際電影廣場",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "BIFF광장",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "19:30",
-     "timeEstimated": true,
-     "timeLabel": "預估19:30（時間僅供參考）",
-     "name": "入住 釜山站 RAMADA ENCORE（升等一晚）",
-     "intro": "第四晚升等釜山站 RAMADA ENCORE 或同級，說明會確認。",
-     "image": "images/busan/ramada-encore-busan-station.jpg",
-     "imageCaption": "釜山站 RAMADA ENCORE 飯店外觀",
-     "imageAlt": "釜山站 RAMADA ENCORE 飯店外觀",
-     "imageCredit": "來源：東南旅遊 GFG0000037023 行程頁",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageLicenseUrl": "https://tour.settour.com.tw/product/GFG0000037023",
-     "imageRepresentative": false,
-     "imageChanges": "Downloaded from the tour page (900x600), re-encoded as JPEG.",
-     "imageWidth": 900,
-     "imageHeight": 600,
-     "map": {
-      "keyword": "부산광역시 동구 중앙대로196번길 10",
-      "city": "釜山"
-     }
-    }
-   ],
-   "tips": "晚餐自理，可在南浦洞、BIFF 廣場一帶吃路邊攤。購物後記得集合時間。",
-   "transport": "白天團體遊覽車；南浦洞一帶步行逛街，晚上依領隊安排回飯店。"
-  },
-  {
-   "day": 5,
-   "date": "2027-01-29",
-   "weekday": "五",
-   "title": "白淺灘文化村・金海機場・返回台中",
-   "items": [
-    {
-     "type": "spot",
-     "time": "09:00",
-     "timeEstimated": true,
-     "timeLabel": "預估09:00（時間僅供參考）",
-     "name": "白淺灘文化村",
-     "intro": "影島海岸邊的文化村，由韓戰難民聚落整修成藝術村，可看海景。",
-     "image": "images/busan/huinnyeoul.jpg",
-     "imageCaption": "白淺灘文化村",
-     "imageAlt": "白淺灘文化村",
-     "imageCredit": "來源：Wikipedia（ko）條目圖片",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
-     "imageLicenseUrl": "https://ko.wikipedia.org/wiki/%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
-     "imageRepresentative": false,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 1280,
-     "imageHeight": 960,
-     "map": {
-      "keyword": "흰여울문화마을",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "11:30",
-     "timeEstimated": true,
-     "timeLabel": "預估11:30（時間僅供參考）",
-     "name": "抵達金海機場",
-     "intro": "領隊協助辦理出境與託運。",
-     "image": "images/busan/gimhae-airport.jpg",
-     "imageCaption": "釜山金海國際機場",
-     "imageAlt": "釜山金海國際機場",
-     "imageCredit": "來源：Wikipedia（en）條目圖片",
-     "imageLicense": "未逐一確認（私人行程站，依原始頁面授權；如需下架請聯絡）",
-     "imageSourceUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
-     "imageLicenseUrl": "https://en.wikipedia.org/wiki/Gimhae_International_Airport",
-     "imageRepresentative": false,
-     "imageChanges": "Resized to maximum 1280 pixels and JPEG compressed.",
-     "imageWidth": 1280,
-     "imageHeight": 960,
-     "map": {
-      "keyword": "김해국제공항",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "14:00",
-     "timeLabel": "韓國 14:00（台灣 13:00）",
-     "name": "LJ585 釜山起飛",
-     "intro": "真航空 LJ585：釜山 PUS 14:00（韓國時間）起飛，預計台灣時間 15:15 抵達台中。機上套餐。非即時航班狀態。",
-     "image": "images/busan/flight-departure.jpg",
-     "imageCaption": "示意：航班起飛",
-     "imageAlt": "示意：航班起飛",
-     "imageCredit": "來源：Soda 提供",
-     "imageLicense": "Soda 提供",
-     "imageSourceUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageLicenseUrl": "https://soda3752.github.io/trip_schedule/",
-     "imageRepresentative": true,
-     "imageChanges": "Used as supplied (500x340), not resized.",
-     "imageWidth": 500,
-     "imageHeight": 340,
-     "map": {
-      "keyword": "김해국제공항",
-      "city": "釜山"
-     }
-    },
-    {
-     "type": "spot",
-     "time": "16:15",
-     "timeLabel": "台灣 15:15（韓國 16:15）",
-     "name": "抵達台中清泉崗機場",
-     "intro": "平安返抵台中，旅程結束。",
-     "image": "images/busan/taichung-airport.jpg",
-     "imageCaption": "台中國際機場招牌",
-     "imageAlt": "台中國際機場招牌",
-     "imageCredit": "來源：卡優新聞網 cardu.com.tw（Soda 提供）",
-     "imageLicense": "未逐一確認（Soda 提供；如需下架請聯絡）",
-     "imageSourceUrl": "https://www.cardu.com.tw/",
-     "imageLicenseUrl": "https://www.cardu.com.tw/",
-     "imageRepresentative": false,
-     "imageChanges": "Used as supplied (600x450), not resized.",
-     "imageWidth": 600,
-     "imageHeight": 450,
-     "map": {
-      "keyword": "台中國際機場",
-      "city": "台中"
-     }
-    }
-   ],
-   "tips": "早上退房前檢查護照、轉接插頭（返國時交還領隊）與充電器。",
-   "transport": "團體遊覽車 → 金海機場 → 真航空 LJ585。"
+  ],
+  "info": {
+    "source": "雄獅旅遊 27JK129BXS-T 商品頁（1/29 出發團）；正確行程、班機與飯店以行前說明會資料為準。",
+    "hotelsTitle": "飯店資訊（1/29–2/1 四晚，五選一或同級）",
+    "costsTitle": "費用",
+    "costs": [
+      {
+        "item": "團費（大人）",
+        "amount": "NT$26,900 起／人",
+        "note": "1/29 出發團頁面標價；實際金額以報名確認單為準。"
+      },
+      {
+        "item": "小孩不佔床",
+        "amount": "NT$25,900／人",
+        "note": "頁面標價。"
+      },
+      {
+        "item": "訂金",
+        "amount": "NT$10,000／人",
+        "note": "餘款依旅行社通知。"
+      },
+      {
+        "item": "單人房差",
+        "amount": "NT$7,000／人",
+        "note": "指定單人房，或無法配同性室友時需自付。"
+      },
+      {
+        "item": "領隊、導遊、司機小費",
+        "amount": "依說明會",
+        "note": "商品頁未列金額。"
+      }
+    ],
+    "transportTable": [
+      {
+        "from": "Day 1 桃園 → 釜山",
+        "method": "釜山航空 BX572＋團體遊覽車",
+        "cost": "已含",
+        "note": "桃園 13:25 起飛（台灣時間），釜山 17:00 抵達（韓國時間）。"
+      },
+      {
+        "from": "Day 2 草莓園・滑雪場・海雲台",
+        "method": "團體遊覽車",
+        "cost": "已含",
+        "note": "依領隊安排順序。"
+      },
+      {
+        "from": "Day 3 海雲台・Luge・Outlet",
+        "method": "團體遊覽車＋膠囊列車＋濱海列車",
+        "cost": "已含",
+        "note": "兩種列車的上下車站依領隊安排。"
+      },
+      {
+        "from": "Day 4 甘川洞・松島・南浦洞",
+        "method": "團體遊覽車＋海上纜車",
+        "cost": "已含（纜車來回）",
+        "note": "因天候無法搭乘纜車時現場退費。"
+      },
+      {
+        "from": "Day 5 釜山 → 桃園",
+        "method": "團體遊覽車＋釜山航空 BX575",
+        "cost": "已含",
+        "note": "釜山 15:00 起飛（韓國時間），桃園 16:40 抵達（台灣時間）。"
+      }
+    ],
+    "budgetTitle": "每日餐食（價格為原文餐標）",
+    "budget": [
+      {
+        "item": "Day 1",
+        "perPerson": "晚 ₩10,000",
+        "note": "早、午：自理（機上不供餐）｜晚：釜山豬肉湯飯。"
+      },
+      {
+        "item": "Day 2",
+        "perPerson": "午 ₩12,000・晚 ₩20,000",
+        "note": "早：飯店｜午：馬鈴薯豬骨湯｜晚：碳烤豬肋排。"
+      },
+      {
+        "item": "Day 3",
+        "perPerson": "午 ₩14,000・晚發 ₩8,000",
+        "note": "早：飯店｜午：百年土種人蔘雞｜晚：方便逛街，發韓幣自理。"
+      },
+      {
+        "item": "Day 4",
+        "perPerson": "午 ₩20,000・晚 ₩20,000",
+        "note": "早：飯店｜午：明倫進士韓式烤肉吃到飽｜晚：澤家海鮮鍋。"
+      },
+      {
+        "item": "Day 5",
+        "perPerson": "午 ₩11,000",
+        "note": "早：飯店｜午：涓豆腐鍋＋釜飯；機上不供餐。"
+      }
+    ],
+    "checklist": [
+      "護照正本（效期請自行確認）",
+      "禦寒外套、毛帽、圍巾；防滑好走的鞋",
+      "滑雪手套、護目鏡（或現場租買）",
+      "牙刷、牙膏、洗髮精、沐浴乳、拖鞋（飯店不提供）",
+      "轉接插頭（韓國 C／F 型兩圓腳）",
+      "行動電源最多 2 個，放手提行李",
+      "汗蒸幕與滑雪後替換的貼身衣物、襪子",
+      "個人常備藥（避免攜帶粉狀藥物）",
+      "韓元現金或可海外刷卡的信用卡"
+    ],
+    "transportGuideTitle": "自由活動・返飯店提醒",
+    "didiGuide": [
+      "Day 3 東釜山樂天 Outlet 自由活動，晚餐發 ₩8,000 自理；集合時間與地點以領隊通知為準。",
+      "搭計程車時，把「資訊」分頁或頁首飯店區的韓文地址給司機看。",
+      "四晚飯店五選一或同級，實際入住哪間以說明會資料為準。",
+      "地圖為 Google Maps 關鍵字搜尋；在韓國步行導航可改用 Naver Map。"
+    ],
+    "notesTitle": "釜山冬季注意事項",
+    "notes": [
+      "韓國 UTC+9，比台灣快 1 小時。網站時間以韓國時間判斷，航班另標台灣時間。",
+      "除航班外，行程卡時刻都是依航班推估的「預估」時間，僅供參考，實際依領隊、交通與天候調整。",
+      "行李：託運合計 23 公斤（不限件數，單件三邊和 203 公分內）；手提 1 件 10 公斤（55×40×20 公分內）。每人分開秤，不能合併。",
+      "行動電源每人限帶 2 個，機上全程禁止使用與充電。",
+      "K-ETA：免申請已延長，出發前再到官網確認（連結在本頁「官方資訊」）。",
+      "1 月底釜山白天約 7–10°C、早晚約 0–3°C，海邊風大體感更冷（非官方氣候資料，出發前請看韓國氣象廳預報）。",
+      "冬季路面可能結冰，請穿防滑鞋；皮鞋、高跟鞋不適合。",
+      "飯店不提供牙刷牙膏等備品；插座與台灣不同（220V、兩圓腳），請自備轉接插頭。",
+      "汗蒸幕每人發毛巾與運動服；韓國溫泉為裸湯。",
+      "行程順序可能依天候與交通調整，以行前說明會或最後確認資料為準。"
+    ],
+    "apps": [
+      {
+        "name": "Google Maps",
+        "use": "景點關鍵字搜尋、叫車時給司機看地點。"
+      },
+      {
+        "name": "Naver Map",
+        "use": "韓國當地步行與大眾運輸導航較準。"
+      },
+      {
+        "name": "Papago",
+        "use": "韓文翻譯、拍照翻譯菜單。"
+      }
+    ],
+    "hotels": [
+      {
+        "key": "arban-city",
+        "nights": "五選一",
+        "name": "Arban City 飯店｜Arban City Hotel（아르반시티호텔）",
+        "status": "說明會確認",
+        "address": "부산광역시 연제구 반송로 20",
+        "phone": "+82-51-851-9949",
+        "taxi": "아르반시티호텔로 가 주세요. 주소는 부산광역시 연제구 반송로 20입니다.",
+        "taxiLang": "ko",
+        "source": "https://mom-mom.net/travel/properties/64f80c17acd3f742aa51ade5",
+        "note": "地址與電話來自公開訂房資訊網站，非飯店官網。西面另有一間 Arban Hotel，是不同飯店。"
+      },
+      {
+        "key": "cotice",
+        "nights": "五選一",
+        "name": "Cotice 飯店（코티스）",
+        "status": "哪間分館、地址電話：說明會確認",
+        "note": "釜山有不只一間 Cotice（南浦洞 the Bridge／the Ground、海雲台 Cotice Ambassador），行程頁沒寫是哪一間。地址與電話說明會確認。"
+      },
+      {
+        "key": "busan-city",
+        "nights": "五選一",
+        "name": "Busan City 飯店｜Busan City Hotel（부산시티호텔）",
+        "status": "說明會確認",
+        "address": "부산광역시 연제구 신촌로 19",
+        "phone": "+82-51-851-1122",
+        "taxi": "부산시티호텔로 가 주세요. 주소는 부산광역시 연제구 신촌로 19입니다.",
+        "taxiLang": "ko",
+        "source": "https://bta.or.kr/memberList?keyword=%EC%8B%9C%ED%8B%B0",
+        "note": "地址與電話來自釜山觀光協會會員名冊。"
+      },
+      {
+        "key": "allzip-archive4h",
+        "nights": "五選一",
+        "name": "Allzip Archive4H 飯店｜Archive4H Hotel Busan（올집 아카이브4H）",
+        "status": "說明會確認",
+        "address": "부산광역시 부산진구 자유평화로 15",
+        "phone": "1600-3886",
+        "taxi": "아카이브4H 호텔 부산으로 가 주세요. 주소는 부산광역시 부산진구 자유평화로 15입니다.",
+        "taxiLang": "ko",
+        "source": "https://mom-mom.net/travel/properties/695ba87a7c4b817000c92770",
+        "note": "地址與電話來自公開訂房資訊網站，非飯店官網；1600 開頭為韓國境內代表號，從台灣可能無法直撥。"
+      },
+      {
+        "key": "tower-hill",
+        "nights": "五選一",
+        "name": "Tower Hill 飯店｜Towerhill Hotel（타워힐호텔）",
+        "status": "說明會確認",
+        "address": "부산광역시 중구 백산길 20",
+        "phone": "+82-51-250-6100",
+        "taxi": "타워힐호텔로 가 주세요. 주소는 부산광역시 중구 백산길 20입니다.",
+        "taxiLang": "ko",
+        "source": "http://www.towerhill.co.kr/",
+        "note": "地址與電話來自飯店官網。"
+      }
+    ]
   }
- ],
- "info": {
-  "source": "東南旅遊 GFG0000037023 商品頁（1/25 出發團 SUPP41270125A）；正確行程、班機與飯店以行前說明會資料為準。",
-  "hotelsTitle": "飯店資訊（說明會確認）",
-  "costsTitle": "費用與小費",
-  "costs": [
-   {
-    "item": "團費",
-    "amount": "NT$21,888／人",
-    "note": "1/25 出發團，雙人房兩人一室計價；單人房另加房差。"
-   },
-   {
-    "item": "訂金",
-    "amount": "NT$10,000／人",
-    "note": "報名時支付，餘款依旅行社通知。"
-   },
-   {
-    "item": "服務小費（不含）",
-    "amount": "NT$300 × 5 天 = NT$1,500／人",
-    "note": "團費不含領隊、司機、導遊小費；原文建議每日合計 NT$300。"
-   },
-   {
-    "item": "贈品：5GB 網卡",
-    "amount": "每人一張",
-    "note": "限佔床旅客；另贈行李束帶、文件收納拉鍊袋各一。"
-   },
-   {
-    "item": "贈品：轉接插頭",
-    "amount": "每人一只（借用）",
-    "note": "響應環保，回國時交還領隊；嬰兒、僅機票旅客不適用。"
-   },
-   {
-    "item": "保險",
-    "amount": "已含",
-    "note": "旅行業責任保險 500 萬＋意外醫療 20 萬；生病不屬責任險理賠範圍。"
-   }
-  ],
-  "transportTable": [
-   {
-    "from": "Day 1 台中 → 釜山",
-    "method": "真航空 LJ586＋團體遊覽車",
-    "cost": "已含",
-    "note": "台中 16:15 起飛（台灣時間），釜山 19:35 抵達（韓國時間）。"
-   },
-   {
-    "from": "Day 2 海雲台・滑雪場・西面",
-    "method": "團體遊覽車＋天空膠囊列車",
-    "cost": "已含（列車單程）",
-    "note": "天候不佳改搭海雲台海岸列車。"
-   },
-   {
-    "from": "Day 3 梵魚寺・SPA LAND・Outlet",
-    "method": "團體遊覽車",
-    "cost": "已含",
-    "note": "依領隊安排順序。"
-   },
-   {
-    "from": "Day 4 甘川洞・南浦洞",
-    "method": "團體遊覽車＋步行",
-    "cost": "已含",
-    "note": "南浦洞一帶自由逛、晚餐自理；集合時間依領隊通知。"
-   },
-   {
-    "from": "Day 5 釜山 → 台中",
-    "method": "團體遊覽車＋真航空 LJ585",
-    "cost": "已含",
-    "note": "釜山 14:00 起飛（韓國時間），台中 15:15 抵達（台灣時間）。"
-   }
-  ],
-  "budgetTitle": "每日餐食（含價格為原文參考價）",
-  "budget": [
-   {
-    "item": "Day 1",
-    "perPerson": "宵夜：炸雞＋飲料",
-    "note": "每房一份，品牌不指定；機場前餐食自理。"
-   },
-   {
-    "item": "Day 2",
-    "perPerson": "晚餐 ₩21,900",
-    "note": "早：飯店｜午：雪場自理｜晚：明倫進士韓式烤肉吃到飽。"
-   },
-   {
-    "item": "Day 3",
-    "perPerson": "午 ₩12,000・晚 ₩39,000",
-    "note": "早：飯店｜午：馬鈴薯燉豬骨鍋｜晚：長腳蟹吃到飽＋蟹膏炒飯＋自助吧。"
-   },
-   {
-    "item": "Day 4",
-    "perPerson": "午 ₩12,000・晚自理",
-    "note": "早：飯店｜午：安東粉絲燉雞｜晚：方便逛街自理。"
-   },
-   {
-    "item": "Day 5",
-    "perPerson": "機上套餐",
-    "note": "早：飯店｜午：機上套餐。"
-   }
-  ],
-  "checklist": [
-   "護照正本（效期請自行確認）",
-   "禦寒外套、毛帽、圍巾；滑雪日穿球鞋或防水橡膠底鞋",
-   "防水手套（雪場手套只能購買，約 ₩25,000）",
-   "牙刷、牙膏、拖鞋（韓國飯店響應環保多不提供）",
-   "個人常備藥（避免攜帶粉狀藥物）",
-   "充電器、行動電源（隨身攜帶，不可託運）",
-   "汗蒸幕換洗衣物",
-   "韓元現金或可海外刷卡的信用卡"
-  ],
-  "transportGuideTitle": "自由活動・返飯店提醒",
-  "didiGuide": [
-   "Day 4 南浦洞、國際市場、BIFF 廣場一帶自由逛，晚餐自理；集合時間與地點以領隊通知為準。",
-   "搭計程車時，把「資訊」分頁或頁首飯店區的韓文地址給司機看。",
-   "前三晚飯店四選一，實際入住哪間以說明會資料為準；第四晚升等釜山站 RAMADA ENCORE。",
-   "地圖為 Google Maps 關鍵字搜尋；在韓國步行導航可改用 Naver Map。"
-  ],
-  "notesTitle": "釜山冬季注意事項",
-  "notes": [
-   "韓國 UTC+9，比台灣快 1 小時。網站時間以韓國時間判斷，航班另標台灣時間。",
-   "除航班外，行程卡時刻都是依航班推估的「預估」時間，僅供參考，實際依領隊、交通與天候調整。",
-   "1 月釜山白天約 7–10°C、早晚約 0–3°C，海邊風大體感更冷（非官方氣候資料，出發前請看韓國氣象廳預報）。",
-   "冬季路面可能結冰，請穿防滑鞋；皮鞋、高跟鞋不適合。",
-   "韓國電壓 220V／60Hz，插頭 C／F 型（兩圓腳）；台灣電器請確認支援 220V。",
-   "韓國渡假村房內多無吹風機，可向櫃台或領隊借用。",
-   "團費不含領隊、司機、導遊服務小費，原文建議每日合計 NT$300。",
-   "行程中安排一站韓流彩妝保養品店，可依需求自由選購。",
-   "行程順序可能依飯店與交通調整，以行前說明會或最後確認資料為準。"
-  ],
-  "apps": [
-   {
-    "name": "Google Maps",
-    "use": "景點關鍵字搜尋、叫車時給司機看地點。"
-   },
-   {
-    "name": "Naver Map",
-    "use": "韓國當地步行與大眾運輸導航較準。"
-   },
-   {
-    "name": "Papago",
-    "use": "韓文翻譯、拍照翻譯菜單。"
-   }
-  ],
-  "hotels": [
-   {
-    "key": "gnb",
-    "nights": "第 1–3 晚（1/25–1/27）四選一",
-    "name": "釜山 GNB 飯店｜GNB Hotel",
-    "status": "說明會確認",
-    "address": "부산광역시 중구 흑교로 19",
-    "phone": "+82-507-1330-5556",
-    "taxi": "지앤비호텔로 가 주세요. 주소는 부산광역시 중구 흑교로 19입니다.",
-    "taxiLang": "ko",
-    "source": "https://www.ktriptips.com/kor/stay/2509838",
-    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。",
-    "image": "images/busan/gnb-hotel.jpg",
-    "imageAlt": "釜山 GNB 飯店外觀"
-   },
-   {
-    "key": "connect",
-    "nights": "第 1–3 晚（1/25–1/27）四選一",
-    "name": "釜山 CONNECT 飯店｜Connect Busan Hotel & Residence",
-    "status": "說明會確認",
-    "address": "부산광역시 중구 대교로 115-1",
-    "phone": "+82-51-466-7890",
-    "taxi": "커넥트 호텔로 가 주세요. 주소는 부산광역시 중구 대교로 115-1입니다.",
-    "taxiLang": "ko",
-    "source": "https://mom-mom.net/travel/properties/64f80cf8acd3f742aa51bf38",
-    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
-   },
-   {
-    "key": "central7",
-    "nights": "第 1–3 晚（1/25–1/27）四選一",
-    "name": "西面 CENTRAL7 飯店｜Central Seven Hotel by Kwon Busan Seomyeon",
-    "status": "說明會確認",
-    "address": "부산광역시 부산진구 중앙대로 777",
-    "phone": "+82-51-930-1100",
-    "taxi": "센트럴세븐호텔로 가 주세요. 주소는 부산광역시 부산진구 중앙대로 777입니다.",
-    "taxiLang": "ko",
-    "source": "https://mom-mom.net/travel/properties/64f80bacacd3f742aa51a65e",
-    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
-   },
-   {
-    "key": "sonomoon",
-    "nights": "第 1–3 晚（1/25–1/27）四選一",
-    "name": "海雲台 SONOMOON（Sono Moon）｜Sono Moon Haeundae",
-    "status": "說明會確認",
-    "address": "부산광역시 해운대구 해운대해변로237번길 12",
-    "phone": "+82-51-772-7001",
-    "taxi": "소노문 해운대로 가 주세요. 주소는 부산광역시 해운대구 해운대해변로237번길 12입니다.",
-    "taxiLang": "ko",
-    "source": "https://www.ktriptips.com/kor/stay/3543041",
-    "homepage": "https://www.sonohotelsresorts.com",
-    "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
-   },
-   {
-    "key": "ramada",
-    "nights": "第 4 晚（1/28）",
-    "name": "釜山站 RAMADA ENCORE｜Ramada Encore by Wyndham Busan Station",
-    "status": "升等一晚・說明會確認",
-    "address": "부산광역시 동구 중앙대로196번길 10",
-    "phone": "+82-51-922-0000",
-    "taxi": "라마다 앙코르 부산역으로 가 주세요. 주소는 부산광역시 동구 중앙대로196번길 10입니다.",
-    "taxiLang": "ko",
-    "source": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
-    "homepage": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
-    "note": "地址與電話來自飯店官網。",
-    "image": "images/busan/ramada-encore-busan-station.jpg",
-    "imageAlt": "釜山站 RAMADA ENCORE 飯店外觀"
-   }
-  ]
- }
 }

@@ -2,120 +2,113 @@
  "hotelSummary": "飯店・電話・地址（說明會確認）",
  "hotels": [
   {
-   "key": "gnb",
-   "nights": "第 1–3 晚（1/25–1/27）四選一",
-   "name": "釜山 GNB 飯店｜GNB Hotel",
+   "key": "arban-city",
+   "nights": "五選一",
+   "name": "Arban City 飯店｜Arban City Hotel（아르반시티호텔）",
    "status": "說明會確認",
-   "address": "부산광역시 중구 흑교로 19",
-   "phone": "+82-507-1330-5556",
-   "taxi": "지앤비호텔로 가 주세요. 주소는 부산광역시 중구 흑교로 19입니다.",
+   "address": "부산광역시 연제구 반송로 20",
+   "phone": "+82-51-851-9949",
+   "taxi": "아르반시티호텔로 가 주세요. 주소는 부산광역시 연제구 반송로 20입니다.",
    "taxiLang": "ko",
-   "source": "https://www.ktriptips.com/kor/stay/2509838",
-   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。",
-   "image": "images/busan/gnb-hotel.jpg",
-   "imageAlt": "釜山 GNB 飯店外觀"
+   "source": "https://mom-mom.net/travel/properties/64f80c17acd3f742aa51ade5",
+   "note": "地址與電話來自公開訂房資訊網站，非飯店官網。西面另有一間 Arban Hotel，是不同飯店。"
   },
   {
-   "key": "connect",
-   "nights": "第 1–3 晚（1/25–1/27）四選一",
-   "name": "釜山 CONNECT 飯店｜Connect Busan Hotel & Residence",
-   "status": "說明會確認",
-   "address": "부산광역시 중구 대교로 115-1",
-   "phone": "+82-51-466-7890",
-   "taxi": "커넥트 호텔로 가 주세요. 주소는 부산광역시 중구 대교로 115-1입니다.",
-   "taxiLang": "ko",
-   "source": "https://mom-mom.net/travel/properties/64f80cf8acd3f742aa51bf38",
-   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   "key": "cotice",
+   "nights": "五選一",
+   "name": "Cotice 飯店（코티스）",
+   "status": "哪間分館、地址電話：說明會確認",
+   "note": "釜山有不只一間 Cotice（南浦洞 the Bridge／the Ground、海雲台 Cotice Ambassador），行程頁沒寫是哪一間。地址與電話說明會確認。"
   },
   {
-   "key": "central7",
-   "nights": "第 1–3 晚（1/25–1/27）四選一",
-   "name": "西面 CENTRAL7 飯店｜Central Seven Hotel by Kwon Busan Seomyeon",
+   "key": "busan-city",
+   "nights": "五選一",
+   "name": "Busan City 飯店｜Busan City Hotel（부산시티호텔）",
    "status": "說明會確認",
-   "address": "부산광역시 부산진구 중앙대로 777",
-   "phone": "+82-51-930-1100",
-   "taxi": "센트럴세븐호텔로 가 주세요. 주소는 부산광역시 부산진구 중앙대로 777입니다.",
+   "address": "부산광역시 연제구 신촌로 19",
+   "phone": "+82-51-851-1122",
+   "taxi": "부산시티호텔로 가 주세요. 주소는 부산광역시 연제구 신촌로 19입니다.",
    "taxiLang": "ko",
-   "source": "https://mom-mom.net/travel/properties/64f80bacacd3f742aa51a65e",
-   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   "source": "https://bta.or.kr/memberList?keyword=%EC%8B%9C%ED%8B%B0",
+   "note": "地址與電話來自釜山觀光協會會員名冊。"
   },
   {
-   "key": "sonomoon",
-   "nights": "第 1–3 晚（1/25–1/27）四選一",
-   "name": "海雲台 SONOMOON（Sono Moon）｜Sono Moon Haeundae",
+   "key": "allzip-archive4h",
+   "nights": "五選一",
+   "name": "Allzip Archive4H 飯店｜Archive4H Hotel Busan（올집 아카이브4H）",
    "status": "說明會確認",
-   "address": "부산광역시 해운대구 해운대해변로237번길 12",
-   "phone": "+82-51-772-7001",
-   "taxi": "소노문 해운대로 가 주세요. 주소는 부산광역시 해운대구 해운대해변로237번길 12입니다.",
+   "address": "부산광역시 부산진구 자유평화로 15",
+   "phone": "1600-3886",
+   "taxi": "아카이브4H 호텔 부산으로 가 주세요. 주소는 부산광역시 부산진구 자유평화로 15입니다.",
    "taxiLang": "ko",
-   "source": "https://www.ktriptips.com/kor/stay/3543041",
-   "homepage": "https://www.sonohotelsresorts.com",
-   "note": "地址與電話來自公開旅遊資訊網站，非飯店官網；出發前請以說明會資料或撥打確認。"
+   "source": "https://mom-mom.net/travel/properties/695ba87a7c4b817000c92770",
+   "note": "地址與電話來自公開訂房資訊網站，非飯店官網；1600 開頭為韓國境內代表號，從台灣可能無法直撥。"
   },
   {
-   "key": "ramada",
-   "nights": "第 4 晚（1/28）",
-   "name": "釜山站 RAMADA ENCORE｜Ramada Encore by Wyndham Busan Station",
-   "status": "升等一晚・說明會確認",
-   "address": "부산광역시 동구 중앙대로196번길 10",
-   "phone": "+82-51-922-0000",
-   "taxi": "라마다 앙코르 부산역으로 가 주세요. 주소는 부산광역시 동구 중앙대로196번길 10입니다.",
+   "key": "tower-hill",
+   "nights": "五選一",
+   "name": "Tower Hill 飯店｜Towerhill Hotel（타워힐호텔）",
+   "status": "說明會確認",
+   "address": "부산광역시 중구 백산길 20",
+   "phone": "+82-51-250-6100",
+   "taxi": "타워힐호텔로 가 주세요. 주소는 부산광역시 중구 백산길 20입니다.",
    "taxiLang": "ko",
-   "source": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
-   "homepage": "https://www.wyndhamhotels.com/ramada/busan-south-korea/ramada-encore-busan-station/overview",
-   "note": "地址與電話來自飯店官網。",
-   "image": "images/busan/ramada-encore-busan-station.jpg",
-   "imageAlt": "釜山站 RAMADA ENCORE 飯店外觀"
+   "source": "http://www.towerhill.co.kr/",
+   "note": "地址與電話來自飯店官網。"
   }
  ],
- "mealSource": "東南旅遊 GFG0000037023 參考行程；價格為原文參考價，實際依領隊確認。",
+ "mealSource": "雄獅旅遊 27JK129BXS-T 參考行程；價格為原文餐標，實際依領隊確認。",
  "days": [
   {
    "day": 1,
-   "meals": "早餐：自理｜午餐：自理｜晚餐：自理｜宵夜：每房一份炸雞＋飲料",
+   "meals": "早餐：自理｜午餐：自理｜晚餐：釜山豬肉湯飯 ₩10,000",
    "reminders": [
-    "LJ586：1/25 台灣 16:15 起飛、韓國 19:35 抵達；非即時航班狀態。",
+    "BX572：1/29 台灣 13:25 起飛、韓國 17:00 抵達；參考航班，以說明會為準，非即時航班狀態。",
+    "不供機上餐；要加購須在團體開票前向雄獅提出。",
+    "託運合計 23 公斤（不限件數）、手提 1 件 10 公斤；起飛前 1 小時停止辦理登機。",
+    "行動電源每人限 2 個，機上禁用、禁充電。",
     "機場集合時間為預估，以說明會與領隊通知為準。",
     "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
    ]
   },
   {
    "day": 2,
-   "meals": "早餐：飯店｜午餐：雪場自理｜晚餐：明倫進士韓式烤肉吃到飽 ₩21,900",
+   "meals": "早餐：飯店｜午餐：馬鈴薯豬骨湯 ₩12,000｜晚餐：碳烤豬肋排 ₩20,000",
    "reminders": [
-    "滑雪場請自備禦寒衣物並穿球鞋。",
-    "門票已含雪橇、雪杖、雪鞋。",
-    "租借：雪衣＋雪褲約 ₩25,000／套、護目鏡約 ₩15,000、安全帽約 ₩15,000；手套約 ₩25,000，只能購買不可租借。",
-    "若天候因素滑雪場關閉，改去釜山樂天世界遊樂園。",
-    "天空膠囊列車遇天候不佳、公休等因素，改搭海雲台海岸列車。",
+    "採草莓：天候不佳無法採果時，改吃當季水果。",
+    "滑雪：手套、護目鏡自備或現場租買；請穿保暖防水衣物與包鞋。",
+    "行程標題寫含雪衣褲與安全帽，內文寫法不同，請向雄獅確認。",
+    "Club D Oasis：只含 5、6 樓三溫暖、汗蒸幕、清水堂、露天足湯，不含 4 樓水上樂園。",
     "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
    ]
   },
   {
    "day": 3,
-   "meals": "早餐：飯店｜午餐：馬鈴薯燉豬骨鍋 ₩12,000｜晚餐：長腳蟹吃到飽＋蟹膏炒飯＋自助吧 ₩39,000",
+   "meals": "早餐：飯店｜午餐：百年土種人蔘雞 ₩14,000｜晚餐：發 ₩8,000 自理",
    "reminders": [
-    "SPA LAND 汗蒸幕：7 歲以下兒童不可進入（現場退 ₩20,000／人），8–12 歲需同性別大人陪同。",
-    "Outlet 集合時間以領隊通知為準。",
+    "天空步道遇風大、下雨或維修可能關閉。",
+    "Luge：身高 85–110 公分要大人陪同；85 公分以下與孕婦不能搭。含兩次纜車＋兩次滑車。",
+    "Outlet 自由活動，集合時間以領隊通知為準。",
     "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
    ]
   },
   {
    "day": 4,
-   "meals": "早餐：飯店｜午餐：安東粉絲燉雞 ₩12,000｜晚餐：自理（方便逛街）",
+   "meals": "早餐：飯店｜午餐：明倫進士韓式烤肉吃到飽 ₩20,000｜晚餐：澤家海鮮鍋 ₩20,000",
    "reminders": [
-    "彩妝保養品店預計停留約 1～1.5 小時，可自由選購。",
-    "南浦洞一帶晚餐自理；集合時間與地點以領隊通知為準。",
-    "第四晚升等釜山站 RAMADA ENCORE 或同級（說明會確認）。",
+    "彩妝店預計停留約 40 分～1 小時，可自由選購。",
+    "松島海上纜車含一般車廂來回；因天候無法搭乘時現場退費。",
+    "龍宮雲橋每月第一、三個週一公休（韓國觀光公社頁面），2/1 是第一個週一，是否開放請向雄獅確認。",
     "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
    ]
   },
   {
    "day": 5,
-   "meals": "早餐：飯店｜午餐：機上套餐｜晚餐：—",
+   "meals": "早餐：飯店｜午餐：涓豆腐鍋＋釜飯 ₩11,000｜晚餐：自理",
    "reminders": [
-    "LJ585：1/29 韓國 14:00 起飛、台灣 15:15 抵達；非即時航班狀態。",
-    "轉接插頭返國時交還領隊。",
+    "BX575：2/2 韓國 15:00 起飛、台灣 16:40 抵達；參考航班，以說明會為準，非即時航班狀態。",
+    "不供機上餐；託運合計 23 公斤、手提 1 件 10 公斤。",
+    "行動電源放手提行李，每人限 2 個；生鮮蔬果不能帶回台灣。",
     "行程卡的預估時刻皆為韓國時間，時間僅供參考；實際依領隊通知與天候調整。"
    ]
   }
@@ -130,8 +123,12 @@
    "url": "https://data.kma.go.kr/climate/average30Years/selectAverage30YearsList.do"
   },
   {
-   "label": "真航空 出到達/航班動態（繁中）",
-   "url": "https://www.jinair.com/ready/flightInquiry?snsLang=zh_TW&ctrCd=TWN"
+   "label": "釜山航空 官網（航班動態請進站查詢）",
+   "url": "https://www.airbusan.com/"
+  },
+  {
+   "label": "K-ETA 官網（出發前確認免申請期限）",
+   "url": "https://www.k-eta.go.kr/portal/newapply/index.do?locale=TW"
   },
   {
    "label": "韓國觀光公社 中文（簡體）",

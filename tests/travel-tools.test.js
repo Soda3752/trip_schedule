@@ -21,7 +21,7 @@ test('hotel navigation targets its full address in directions rather than bookin
  const guide=JSON.parse(fs.readFileSync(path.join(root,'data/travel-guide.json'),'utf8'));
  const tool=api(); assert.equal(typeof tool.hotelNavigationUrl,'function');
  assert.equal(tool.hotelList(guide).length,5);
- for(const hotel of tool.hotelList(guide)){
+ for(const hotel of tool.hotelList(guide).filter(h=>h.address)){
  const url=new URL(tool.hotelNavigationUrl(hotel));
  assert.equal(url.pathname,'/maps/dir/');assert.equal(url.searchParams.get('api'),'1');
  assert.equal(url.searchParams.get('destination'),hotel.address);
@@ -50,7 +50,7 @@ test('standalone public fixture integrates hotel, five days, info and reload/cro
  const beforeToggle=await page.evaluate(()=>window.synced);
  await page.locator('#trip-hotel summary').click();
  await page.waitForFunction(before=>window.synced>before,beforeToggle);
- assert.match(await page.locator('#trip-hotel').innerText(),/\+82-51-922-0000/);
+ assert.match(await page.locator('#trip-hotel').innerText(),/\+82-51-250-6100/);
  const colors=await page.locator('#trip-hotel').evaluate(el=>({text:getComputedStyle(el).color,link:getComputedStyle(el.querySelector('.trip-actions a')).color,bg:getComputedStyle(el.querySelector('.trip-actions a')).backgroundColor}));
  assert.equal(colors.text,'rgb(255, 255, 255)');
  assert.equal(colors.link,'rgb(23, 58, 107)');
@@ -64,11 +64,11 @@ test('standalone public fixture integrates hotel, five days, info and reload/cro
  assert.equal(await page.locator('[data-trip-panel] details').evaluate(el=>el.open),false);
  await page.locator('[data-trip-panel] summary').click();
  }
- assert.match(await page.locator('[data-trip-panel]').innerText(),/LJ585.*14:00.*15:15/s);
+ assert.match(await page.locator('[data-trip-panel]').innerText(),/BX575.*15:00.*16:40/s);
  await page.evaluate(()=>display(2));await page.waitForSelector('[data-trip-panel]');await page.locator('[data-trip-panel] summary').click();
- assert.match(await page.locator('[data-trip-panel]').innerText(),/7 歲以下.*不可進入/s);
+ assert.match(await page.locator('[data-trip-panel]').innerText(),/85–110 公分.*大人陪同/s);
  await page.evaluate(()=>display(3));await page.waitForSelector('[data-trip-panel]');await page.locator('[data-trip-panel] summary').click();
- assert.match(await page.locator('[data-trip-panel]').innerText(),/彩妝.*1～1\.5 小時.*晚餐自理/s);
+ assert.match(await page.locator('[data-trip-panel]').innerText(),/彩妝.*40 分～1 小時.*現場退費/s);
  await page.evaluate(()=>display('info'));await page.waitForSelector('[data-trip-panel]');
  assert.match(await page.locator('[data-trip-panel]').innerText(),/112.*119.*1330/s);
  await page.locator('.checklist input').check();
@@ -80,7 +80,7 @@ test('standalone public fixture integrates hotel, five days, info and reload/cro
  await second.locator('[data-clear-checks]').click();
  await page.waitForFunction(()=>!document.querySelector('.checklist input').checked);
  const beforeCopy=await page.evaluate(()=>window.synced);
- await page.locator('[data-copy-address]').click();
+ await page.locator('[data-copy-address]').first().click();
  await page.waitForFunction(before=>window.synced>before,beforeCopy);
  assert.match(await page.locator('[data-copy-status]').innerText(),/複製|手動/);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);

@@ -2,18 +2,18 @@
 
 ## 專案本質
 
-手機優先的釜山冬季 5 日靜態行程網站，日期 **2027-01-25 至 2027-01-29**（台中出發，真航空 LJ586／LJ585）。純 HTML、CSS、原生 JavaScript，無框架、無 npm 依賴。沿用原沖繩站的時間軸、分頁、翻牌時鐘、「回到現在」、版本更新及 GitHub Pages 部署，主題改為冬季冷色（深藍／雪白）。改之前的沖繩版在 tag `okinawa-final`。
+手機優先的釜山冬季 5 日靜態行程網站，日期 **2027-01-29 至 2027-02-02**（桃園出發，釜山航空 BX572／BX575）。純 HTML、CSS、原生 JavaScript，無框架、無 npm 依賴。沿用原沖繩站的時間軸、分頁、翻牌時鐘、「回到現在」、版本更新及 GitHub Pages 部署，主題改為冬季冷色（深藍／雪白）。改之前的沖繩版在 tag `okinawa-final`，改團前的釜山版在本機 tag `busan-tset-final`。
 
 ## 內容與來源
 
-`data/itinerary.json` 是公開內容的唯一權威資料檔，依東南旅遊 GFG0000037023 商品頁（1/25 出發團）整理；實際行程以行前說明會、領隊、天候與航空公司通知為準。
+`data/itinerary.json` 是公開內容的唯一權威資料檔，依雄獅旅遊 27JK129BXS-T 商品頁（1/29 出發團）整理；實際行程以行前說明會、領隊、天候與航空公司通知為準。
 
 - 不加入旅客姓名、私人電話、房間分配；韓國 e-Arrival、購物站提醒不在範圍。
-- 前三晚飯店四選一（GNB／CONNECT／西面 CENTRAL7／海雲台 SONOMOON 或同級），第四晚升等釜山站 RAMADA ENCORE，全部標「說明會確認」。前三晚未定，行程卡不放猜測的飯店導航。
+- 四晚飯店五選一或同級（Arban City／Cotice／Busan City／Allzip Archive4H／Tower Hill），全部標「說明會確認」；行程卡不放猜測的飯店導航與照片。Cotice 分不出分館，不列地址電話。
 - 除航班外的時刻都是推估：`timeEstimated: true`，`timeLabel` 含「預估」與「時間僅供參考」。
 - 餐廳分店未指定，餐食卡不放導航；價格寫原文參考價（韓元）。
 - 韓國 UTC+9：`meta.timezone: "+09:00"`、`meta.clockName: "韓國"`；台灣端時刻存韓國等值並在 `timeLabel` 標台灣時間。
-- 照片只用 Wikimedia Commons 可授權來源，代表性照片 caption 寫「示意」；`data/photo-sources.json` 與 `photo-credits.html` 同步。
+- 照片用 Wikimedia Commons、韓國觀光公社、NOL World 等公開頁面或 Soda 提供的圖，出處與授權照實記錄；不用別的地點冒充，代表性照片 caption 寫「示意」。`data/photo-sources.json` 與 `photo-credits.html` 同步，不再使用的照片要刪掉。
 
 ## 資料契約補充
 
@@ -47,7 +47,7 @@ for file in js/*.js; do node --check "$file"; done
 node --test tests/*.test.js
 ```
 
-覆寫範例：`http://localhost:8000/?now=2027-01-26T13:00`。測試使用 Node 內建 `assert`／`vm`，無需 npm。驗證五個日期、UTC+9 跨午夜、台灣／韓國航班換算、旅程前中後，以及預估與自由日自選標籤。另檢查 390px 五天與資訊分頁、無水平溢出或 console 例外、全部地圖為 Google HTTPS 搜尋、無未知人數顯示及無敏感內容。
+覆寫範例：`http://localhost:8000/?now=2027-01-30T13:00`。測試使用 Node 內建 `assert`／`vm`，無需 npm。驗證五個日期、UTC+9 跨午夜、台灣／韓國航班換算、旅程前中後，以及預估與自由日自選標籤。另檢查 390px 五天與資訊分頁、無水平溢出或 console 例外、全部地圖為 Google HTTPS 搜尋、無未知人數顯示及無敏感內容。
 
 ## 部署與變更範圍
 
